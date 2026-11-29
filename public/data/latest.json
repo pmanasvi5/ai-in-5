@@ -1,10 +1,121 @@
 {
-  "digestDate": "2026-11-28",
+  "digestDate": "2026-11-29",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-11-28T13:59:10.899945+00:00",
-  "lastSuccessfulUpdate": "2026-11-28T13:59:10.899955+00:00",
-  "status": "partial",
+  "generatedAt": "2026-11-29T14:03:09.199306+00:00",
+  "lastSuccessfulUpdate": "2026-11-29T14:03:09.199316+00:00",
+  "status": "ok",
   "stories": [
+    {
+      "id": "the-download-better-bionic-hands-and-ai-s-natural-gas-boom",
+      "headline": "The Download: Better bionic hands and AI\u2019s natural-gas boom",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
+      "category": "New Models",
+      "publishedAt": "2026-11-26T13:10:00+00:00",
+      "fetchedAt": "2026-11-29T14:01:54.074224+00:00",
+      "quickScoop": "The next generation of bionic hands is here\u2014and they can feel Avi Davidson lost his left hand as a teenager. Since then, he\u2019s cycled through a few prosthetics.",
+      "summary": [
+        "But his latest is different\u2014it\u2019s wired up to nerves in his forearm and allows him to\u2026",
+        "For the first time in years, he can handle delicate objects like grapes, eggs, or a\u2026",
+        "Davidson is the ninth person to have this experimental device implanted, but he\u2019s the first to\u2026",
+        "Researchers hope his experiences will reveal how useful the technology really is in day-to-day life, and\u2026",
+        "Just 18 months later, I\u2019ve lost count of how many times he\u2019s been proven right."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Since then, he\u2019s cycled through a few prosthetics."
+    },
+    {
+      "id": "ai-is-straining-america-s-open-records-systems",
+      "headline": "AI is straining America\u2019s open records systems",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-11-25T10:00:00+00:00",
+      "fetchedAt": "2026-11-29T14:01:54.077242+00:00",
+      "quickScoop": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town\u2019s zoning supervisor and presiding elections officer.",
+      "summary": [
+        "During morning office hours at the town hall\u2014a wood-frame structure built as a church in 1858\u2014he\u2026",
+        "Recently, he got rather busy.",
+        "Panton used to get a request every year or so from a company called SmartProcure for\u2026",
+        "Last year, those requests started coming quarterly.",
+        "Then different companies began making more specific requests, like records of every purchase related to emergency\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all."
+    },
+    {
+      "id": "the-download-ai-swamping-open-records-and-firefighting-for-p",
+      "headline": "The Download: AI swamping open records, and firefighting for permafrost",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+      "category": "New Models",
+      "publishedAt": "2026-11-25T13:10:00+00:00",
+      "fetchedAt": "2026-11-29T14:01:54.076116+00:00",
+      "quickScoop": "AI is straining America\u2019s open records systems AI has intensified investors\u2019 interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered\u2026",
+      "summary": [
+        "At the same time, chatbots are making it easier for individuals to file requests.",
+        "As agencies struggle to tell whether they\u2019re dealing with a citizen, a chatbot, or a sales\u2026",
+        "That could potentially make public offices less transparent.",
+        "Five years later, we followed researchers into the forest to investigate how fighting fires could help\u2026",
+        "Their probe revealed an escalating problem: As climate change fuels more frequent and severe fires, they\u2019re\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "chatbot"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "AI is straining America\u2019s open records systems AI has intensified investors\u2019 interest in public records."
+    },
+    {
+      "id": "the-download-ai-s-gas-power-boom-and-a-consciousness-reality",
+      "headline": "The Download: AI\u2019s gas power boom and a consciousness reality check",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
+      "category": "New Models",
+      "publishedAt": "2026-11-24T13:10:00+00:00",
+      "fetchedAt": "2026-11-29T14:01:54.077826+00:00",
+      "quickScoop": "Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that could last as long as a decade.",
+      "summary": [
+        "Some developers won\u2019t wait and are instead building their own off-grid gas power plants to fuel\u2026",
+        "As of October 2026, developers had announced plans for more than 100 such gas power plants\u2026",
+        "But bypassing the grid brings its own problems, from worsening climate emissions to potentially higher energy\u2026",
+        "But that stance came under fire from an inconvenient source: one of the philosophers who helped\u2026",
+        "Thomas Nagel, best known for his essay about what it\u2019s like to be a bat, was\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "data-centers-are-getting-their-own-natural-gas-power-plants",
+      "headline": "Data centers are getting their own natural gas power plants",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-11-24T11:00:00+00:00",
+      "fetchedAt": "2026-11-29T14:01:54.078477+00:00",
+      "quickScoop": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid\u2014a wait that could last as long as a decade.",
+      "summary": [
+        "Some developers aren\u2019t willing to wait and are instead opting to build their own off-grid, or\u2026",
+        "At the time, that facility was a rarity, and it faced scrutiny from regulators.",
+        "It remains the subject of ongoing legal battles.",
+        "But the strategy of going off-grid for power has since become a lot more common.",
+        "As of October 2026, data center developers have announced plans for more than 100 behind-the-meter gas\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "moreStories": [
     {
       "id": "the-download-innovators-under-35-nominations-are-open-and-a",
       "headline": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
@@ -12,7 +123,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
       "category": "Research",
       "publishedAt": "2026-11-27T13:00:00+00:00",
-      "fetchedAt": "2026-11-28T13:59:10.700870+00:00",
+      "fetchedAt": "2026-11-29T14:01:54.073129+00:00",
       "quickScoop": "Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world\u2019s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.",
       "summary": [
         "And starting today, our 2027 competition is officially open for nominations.",
@@ -24,50 +135,32 @@
       "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
       "keyTerms": [],
       "readingTimeMinutes": 3
-    },
-    {
-      "id": "android-s-diy-widgets-are-a-bit-of-vibe-coding-fun",
-      "headline": "Android\u2019s DIY widgets are a bit of vibe-coding fun",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-11-27T14:00:00+00:00",
-      "fetchedAt": "2026-11-28T13:59:10.514697+00:00",
-      "quickScoop": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.",
-      "summary": [
-        "What I need is a widget.",
-        "It needs to tell me real-time arrivals for the bus stop near my house.",
-        "Tapping around on my phone screen to open the right app and select my stop will\u2026",
-        "I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out\u2026",
-        "It hasn't, to my disappointment, but I still had a good time cooking up other widgets."
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3
     }
   ],
-  "moreStories": [],
-  "termOfTheDayCandidateIds": [],
+  "termOfTheDayCandidateIds": [
+    "chatbot",
+    "data-center"
+  ],
   "dailyChallenge": {
-    "id": "challenge-2026-11-28",
-    "digestDate": "2026-11-28",
-    "question": "Which of these is the best definition of \"AI Hallucination\"?",
+    "id": "challenge-2026-11-29",
+    "digestDate": "2026-11-29",
+    "question": "Which of these is the best definition of \"Data Center\"?",
     "choices": [
-      "When an AI system confidently states information that is false, made up, or not actually supported by its sources.",
-      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
-      "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns.",
-      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions."
+      "An AI assistant built into a piece of software to help a person complete tasks faster, while the person stays in control.",
+      "The process of an already-trained AI model actually being used to produce an answer, as opposed to the earlier process of training it.",
+      "Running AI models directly on a local device, like a phone or camera, instead of sending data to a remote server.",
+      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models."
     ],
-    "correctIndex": 0,
-    "explanation": "When an AI system confidently states information that is false, made up, or not actually supported by its sources. Hallucinations are a key reason experts recommend double-checking important facts an AI gives you.",
-    "sourceTermId": "ai-hallucination"
+    "correctIndex": 3,
+    "explanation": "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models. The massive data center construction boom driven by AI is reshaping energy use, local economies, and environmental debates worldwide.",
+    "sourceTermId": "data-center"
   },
   "dailyActivity": {
-    "id": "plan-a-study-schedule",
-    "title": "Plan a study schedule that actually fits your week",
-    "learningObjective": "How to turn a vague study goal into a concrete plan.",
-    "tryThis": "I have [exam/topic] in [X days] and about [Y hours] a week free. Break this into a day-by-day study plan with specific tasks.",
-    "whyItWorks": "AI is good at breaking a big, fuzzy goal into small, scheduled steps once you give it real constraints.",
-    "category": "school"
+    "id": "explain-anything-simply",
+    "title": "Make AI explain anything simply",
+    "learningObjective": "How to make difficult topics easier to understand.",
+    "tryThis": "Explain [topic] like I'm completely new to it. Use one simple analogy and one everyday example.",
+    "whyItWorks": "Giving AI clearer instructions about your level of knowledge helps it tailor the explanation instead of defaulting to jargon.",
+    "category": "everyday"
   }
 }
