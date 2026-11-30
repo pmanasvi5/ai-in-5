@@ -1,0 +1,160 @@
+{
+  "digestDate": "2026-11-30",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-11-30T16:42:45.701598+00:00",
+  "lastSuccessfulUpdate": "2026-11-30T16:42:45.701605+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "greater-zurich-a-frontier-lab-for-physical-ai",
+      "headline": "Greater Zurich: A frontier lab for physical AI",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "category": "Health & Education",
+      "publishedAt": "2026-11-30T13:00:00+00:00",
+      "fetchedAt": "2026-11-30T16:42:45.541512+00:00",
+      "quickScoop": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf.",
+      "summary": [
+        "Their bet is giving robots a sense of touch.",
+        "A robot can recognize a drinking glass in a split second, but knowing how to grip\u2026",
+        "That is where Greater Zurich comes in.",
+        "Many regions do robotics research, but few close the loop.",
+        "In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a\u2026"
+      ],
+      "whyItMatters": "AI in health and education can directly touch care and learning for a huge number of people.",
+      "keyTerms": [
+        "robotics"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "amazon-launches-ai-office-apps-to-challenge-microsoft-and-go",
+      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "category": "New Models",
+      "publishedAt": "2026-11-30T13:14:30+00:00",
+      "fetchedAt": "2026-11-30T16:42:45.460581+00:00",
+      "quickScoop": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+      "summary": [
+        "The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on\u2026",
+        "The new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "the-download-ai-s-prediction-revolution-and-starlink-s-iran",
+      "headline": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-11-30T13:10:00+00:00",
+      "fetchedAt": "2026-11-30T16:42:45.541142+00:00",
+      "quickScoop": "How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter Grace Huckins explores whether we will ever gain new insights from neural networks\u2014or\u2026",
+      "summary": [
+        "Even if we do manage to extract fundamental physical laws from neural networks, that knowledge still\u2026",
+        "What happens if the methods and solutions that neural networks learn don\u2019t make any sense to\u2026",
+        "Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding\u2026",
+        "Read the full excerpt ahead of the book\u2019s publication on Thursday.",
+        "The must-reads I\u2019ve combed the internet to find you today\u2019s most fun/important/scary/fascinating stories about technology."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "How can we learn from AI?"
+    },
+    {
+      "id": "now-jensen-huang-says-nvidia-will-get-tough-on-ai-export-con",
+      "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "category": "Company News",
+      "publishedAt": "2026-11-30T15:03:11+00:00",
+      "fetchedAt": "2026-11-30T16:42:45.460530+00:00",
+      "quickScoop": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.",
+      "summary": [
+        "Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of\u2026",
+        "The compliance exec will report to both the CEO and the board of directors, while the\u2026",
+        "In the press relea..."
+      ],
+      "whyItMatters": "Moves by major AI companies shape which products get built, funded, and widely adopted next.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-11-24",
+          "headline": "Nvidia CEO Jensen Huang is back. What happens next?",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang"
+        }
+      ],
+      "followUpLabel": "Major Announcement",
+      "threadId": "nvidia-ceo-jensen-huang-is-back-what-happens-next"
+    },
+    {
+      "id": "ai-learns-from-us-how-can-we-learn-from-ai",
+      "headline": "AI learns from us. How can we learn from AI?",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "category": "Research",
+      "publishedAt": "2026-11-30T10:00:00+00:00",
+      "fetchedAt": "2026-11-30T16:42:45.542049+00:00",
+      "quickScoop": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science.",
+      "summary": [
+        "The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on\u2026",
+        "In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural\u2026",
+        "But even if we do manage to extract fundamental physical laws from neural networks, that knowledge\u2026",
+        "What happens if the methods and solutions that neural networks learn don\u2019t make any sense to\u2026",
+        "Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "anthropic-s-ceo-is-still-calling-for-someone-to-put-the-brak",
+      "headline": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "category": "New Models",
+      "publishedAt": "2026-11-30T15:10:04+00:00",
+      "fetchedAt": "2026-11-30T16:42:45.460476+00:00",
+      "quickScoop": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
+      "summary": [
+        "In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which\u2026",
+        "Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "robotics"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-11-30",
+    "digestDate": "2026-11-30",
+    "question": "Which of these is the best definition of \"Robotics\"?",
+    "choices": [
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world.",
+      "A type of AI trained on huge amounts of text so it can understand and generate human-like language.",
+      "When an AI system confidently states information that is false, made up, or not actually supported by its sources."
+    ],
+    "correctIndex": 1,
+    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
+    "sourceTermId": "robotics"
+  },
+  "dailyActivity": {
+    "id": "explain-anything-simply",
+    "title": "Make AI explain anything simply",
+    "learningObjective": "How to make difficult topics easier to understand.",
+    "tryThis": "Explain [topic] like I'm completely new to it. Use one simple analogy and one everyday example.",
+    "whyItWorks": "Giving AI clearer instructions about your level of knowledge helps it tailor the explanation instead of defaulting to jargon.",
+    "category": "everyday"
+  }
+}

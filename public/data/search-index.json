@@ -474,5 +474,61 @@
     "category": "Research",
     "keyTerms": [],
     "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+  },
+  {
+    "id": "greater-zurich-a-frontier-lab-for-physical-ai",
+    "digestDate": "2026-11-30",
+    "headline": "Greater Zurich: A frontier lab for physical AI",
+    "source": "MIT Technology Review",
+    "category": "Health & Education",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+  },
+  {
+    "id": "amazon-launches-ai-office-apps-to-challenge-microsoft-and-go",
+    "digestDate": "2026-11-30",
+    "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+  },
+  {
+    "id": "the-download-ai-s-prediction-revolution-and-starlink-s-iran",
+    "digestDate": "2026-11-30",
+    "headline": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
+  },
+  {
+    "id": "now-jensen-huang-says-nvidia-will-get-tough-on-ai-export-con",
+    "digestDate": "2026-11-30",
+    "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "source": "The Verge",
+    "category": "Company News",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
+  },
+  {
+    "id": "ai-learns-from-us-how-can-we-learn-from-ai",
+    "digestDate": "2026-11-30",
+    "headline": "AI learns from us. How can we learn from AI?",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+  },
+  {
+    "id": "anthropic-s-ceo-is-still-calling-for-someone-to-put-the-brak",
+    "digestDate": "2026-11-30",
+    "headline": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
   }
 ]
