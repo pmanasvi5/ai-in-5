@@ -1,10 +1,176 @@
 {
-  "digestDate": "2026-11-30",
+  "digestDate": "2026-12-01",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-11-30T16:42:45.701598+00:00",
-  "lastSuccessfulUpdate": "2026-11-30T16:42:45.701605+00:00",
+  "generatedAt": "2026-12-01T23:38:09.174741+00:00",
+  "lastSuccessfulUpdate": "2026-12-01T23:38:09.174746+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "the-download-ai-s-impacts-on-cryptography-and-medicine",
+      "headline": "The Download: AI\u2019s impacts on cryptography and medicine",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-01T13:10:00+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.826749+00:00",
+      "quickScoop": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks.",
+      "summary": [
+        "The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids.",
+        "It has attracted growing interest as a way to protect data against future quantum computers.",
+        "The news will come as something of a relief to those fearing an immediate risk to\u2026",
+        "The findings do, however, raise questions about the long-term security of some post-quantum cryptography.",
+        "For a closer look, read the latest instalment of MIT Technology Review Explains, our series untangling\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza",
+      "headline": "Raising the stakes for enterprise networks with AI modernization",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-01T12:00:00+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.827056+00:00",
+      "quickScoop": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
+      "summary": [
+        "Now, agentic AI is adding to the load.",
+        "Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks\u2026",
+        "As AI inference shifts from hyperscale training clouds\u2014the huge centralized data centers where raw AI models\u2026",
+        "As a result, the gap between enterprise networks that are ready to support AI and those\u2026",
+        "As few as half of enterprises believe their current networks can handle AI\u2019s bandwidth and latency\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "artificial-intelligence",
+        "inference"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Enterprise networks are under severe strain."
+    },
+    {
+      "id": "securing-the-enterprise-with-ai-detection-and-response",
+      "headline": "Securing the enterprise with AI detection and response",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "category": "New Models",
+      "publishedAt": "2026-12-01T13:00:00+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.826868+00:00",
+      "quickScoop": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+      "summary": [
+        "The results look credible, but no one can explain which files, identities, applications, or permissions the\u2026",
+        "DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data\u2026",
+        "A single request made to an agent running on an endpoint sets off a chain of\u2026",
+        "The shift is already taking place.",
+        "In McKinsey\u2019s August 2026 survey, 40% of respondents at organizations with more than $1 billion in\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-agent"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "A sales manager asks an AI agent to prepare a customer briefing."
+    },
+    {
+      "id": "nvidia-reveals-ai-servers-designed-for-spacex-satellites-tha",
+      "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "category": "New Models",
+      "publishedAt": "2026-12-01T14:55:32+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.539230+00:00",
+      "quickScoop": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
+      "summary": [
+        "They say it fits the same compute density of servers made to operate on the ground\u2026",
+        "After receiving approval from the Federal Communications Commis..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "google-will-allow-you-to-opt-out-of-ai-training-without-losi",
+      "headline": "Google will allow you to opt out of AI training without losing your search history",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "category": "New Models",
+      "publishedAt": "2026-12-01T22:15:33+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.539012+00:00",
+      "quickScoop": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch.",
+      "summary": [
+        "It's a reversal of a policy change from earlier this year, which required you to switch\u2026",
+        "Here's how Google explained the change: We're introducing a new setting that gives you more granular\u2026",
+        "With this update, you can keep your Search Services History on and opt out of having\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f",
+      "headline": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-01T10:25:16+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.827284+00:00",
+      "quickScoop": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+      "summary": [
+        "The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d\u2026",
+        "The lab\u2019s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy\u2026",
+        "It has attracted renewed interest in recent years as part of a move toward cryptography that\u2026",
+        "This has been driven by the concern that these theoretical computers will be able to solve\u2026",
+        "That would render useless widely used cryptography systems like RSA, which rely on the difficulty of\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "headline": "AI has helped crack the No. 1 problem in math. What now?",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "category": "Business & Work",
+      "publishedAt": "2026-11-30T18:19:07+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.827591+00:00",
+      "quickScoop": "At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alp\u00f6ge\u2026",
+      "summary": [
+        "And yet after a summer of shock and awe, he admitted to feeling a little numb\u2026",
+        "Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt\u2026",
+        "1 problem, that line of progression has maybe reached its end,\u201d he said. \u201cIt\u2019s not clear\u2026",
+        "The internet is awash with wild-eyed speculation.",
+        "In one current argument, this year\u2019s rapid drumbeat of superhuman breakthroughs in math is a sure\u2026"
+      ],
+      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "muse-charm-launches-this-week-and-it-s-going-on-sale-today",
+      "headline": "Muse Charm launches this week, and it\u2019s going on sale today",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "category": "New Models",
+      "publishedAt": "2026-12-01T17:34:13+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.539148+00:00",
+      "quickScoop": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent.",
+      "summary": [
+        "It will launch in Meta's stores on Thursday, according to Bloomberg.",
+        "The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused\u2026",
+        "The idea is that you use the gadget to chat with your Muse AI agent instead\u2026",
+        "The Muse Charm is compatible with iPhone and Android.",
+        "However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-agent"
+      ],
+      "readingTimeMinutes": 3
+    },
     {
       "id": "greater-zurich-a-frontier-lab-for-physical-ai",
       "headline": "Greater Zurich: A frontier lab for physical AI",
@@ -12,7 +178,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
       "category": "Health & Education",
       "publishedAt": "2026-11-30T13:00:00+00:00",
-      "fetchedAt": "2026-11-30T16:42:45.541512+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.828549+00:00",
       "quickScoop": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf.",
       "summary": [
         "Their bet is giving robots a sense of touch.",
@@ -28,133 +194,51 @@
       "readingTimeMinutes": 3
     },
     {
-      "id": "amazon-launches-ai-office-apps-to-challenge-microsoft-and-go",
-      "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "id": "anthropic-seemed-poised-to-end-privacy-then-its-research-dro",
+      "headline": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
       "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "category": "New Models",
-      "publishedAt": "2026-11-30T13:14:30+00:00",
-      "fetchedAt": "2026-11-30T16:42:45.460581+00:00",
-      "quickScoop": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+      "publishedAt": "2026-12-01T21:07:43+00:00",
+      "fetchedAt": "2026-12-01T23:38:08.539062+00:00",
+      "quickScoop": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
       "summary": [
-        "The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on\u2026",
-        "The new tools are being added to AWS Quick, Amazon's AI-native workspace for businesses, and provide\u2026"
+        "High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital\u2026",
+        "With the release of new research, however, Anthropic says the standard underpinning the internet as we\u2026",
+        "Instead, internal AI models have flagged a gap in the armor of post-quantum computing, a system\u2026",
+        "That's not exactly a good result..."
       ],
       "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "the-download-ai-s-prediction-revolution-and-starlink-s-iran",
-      "headline": "The Download: AI\u2019s prediction revolution and Starlink\u2019s Iran controversy",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-11-30T13:10:00+00:00",
-      "fetchedAt": "2026-11-30T16:42:45.541142+00:00",
-      "quickScoop": "How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter Grace Huckins explores whether we will ever gain new insights from neural networks\u2014or\u2026",
-      "summary": [
-        "Even if we do manage to extract fundamental physical laws from neural networks, that knowledge still\u2026",
-        "What happens if the methods and solutions that neural networks learn don\u2019t make any sense to\u2026",
-        "Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding\u2026",
-        "Read the full excerpt ahead of the book\u2019s publication on Thursday.",
-        "The must-reads I\u2019ve combed the internet to find you today\u2019s most fun/important/scary/fascinating stories about technology."
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "How can we learn from AI?"
-    },
-    {
-      "id": "now-jensen-huang-says-nvidia-will-get-tough-on-ai-export-con",
-      "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "category": "Company News",
-      "publishedAt": "2026-11-30T15:03:11+00:00",
-      "fetchedAt": "2026-11-30T16:42:45.460530+00:00",
-      "quickScoop": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips.",
-      "summary": [
-        "Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of\u2026",
-        "The compliance exec will report to both the CEO and the board of directors, while the\u2026",
-        "In the press relea..."
-      ],
-      "whyItMatters": "Moves by major AI companies shape which products get built, funded, and widely adopted next.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "previousMentions": [
-        {
-          "date": "2026-11-24",
-          "headline": "Nvidia CEO Jensen Huang is back. What happens next?",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang"
-        }
-      ],
-      "followUpLabel": "Major Announcement",
-      "threadId": "nvidia-ceo-jensen-huang-is-back-what-happens-next"
-    },
-    {
-      "id": "ai-learns-from-us-how-can-we-learn-from-ai",
-      "headline": "AI learns from us. How can we learn from AI?",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "category": "Research",
-      "publishedAt": "2026-11-30T10:00:00+00:00",
-      "fetchedAt": "2026-11-30T16:42:45.542049+00:00",
-      "quickScoop": "\u201cIs data failing us?\u201d That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science.",
-      "summary": [
-        "The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on\u2026",
-        "In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural\u2026",
-        "But even if we do manage to extract fundamental physical laws from neural networks, that knowledge\u2026",
-        "What happens if the methods and solutions that neural networks learn don\u2019t make any sense to\u2026",
-        "Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding\u2026"
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
       "keyTerms": [],
       "readingTimeMinutes": 3
     }
   ],
-  "moreStories": [
-    {
-      "id": "anthropic-s-ceo-is-still-calling-for-someone-to-put-the-brak",
-      "headline": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "category": "New Models",
-      "publishedAt": "2026-11-30T15:10:04+00:00",
-      "fetchedAt": "2026-11-30T16:42:45.460476+00:00",
-      "quickScoop": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
-      "summary": [
-        "In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which\u2026",
-        "Amodei says the speed limit would help prevent something called recursive self-improvement, or when an AI\u2026"
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    }
-  ],
   "termOfTheDayCandidateIds": [
+    "artificial-intelligence",
+    "inference",
+    "ai-agent",
     "robotics"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-11-30",
-    "digestDate": "2026-11-30",
-    "question": "Which of these is the best definition of \"Robotics\"?",
+    "id": "challenge-2026-12-01",
+    "digestDate": "2026-12-01",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
     "choices": [
-      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
-      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world.",
+      "Small pieces of text, often parts of words, that an AI language model reads and generates one at a time.",
       "A type of AI trained on huge amounts of text so it can understand and generate human-like language.",
-      "When an AI system confidently states information that is false, made up, or not actually supported by its sources."
+      "The branch of AI focused on helping computers understand, interpret, and generate human language.",
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions."
     ],
-    "correctIndex": 1,
-    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
-    "sourceTermId": "robotics"
+    "correctIndex": 3,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
   },
   "dailyActivity": {
-    "id": "explain-anything-simply",
-    "title": "Make AI explain anything simply",
-    "learningObjective": "How to make difficult topics easier to understand.",
-    "tryThis": "Explain [topic] like I'm completely new to it. Use one simple analogy and one everyday example.",
-    "whyItWorks": "Giving AI clearer instructions about your level of knowledge helps it tailor the explanation instead of defaulting to jargon.",
-    "category": "everyday"
+    "id": "plan-a-study-schedule",
+    "title": "Plan a study schedule that actually fits your week",
+    "learningObjective": "How to turn a vague study goal into a concrete plan.",
+    "tryThis": "I have [exam/topic] in [X days] and about [Y hours] a week free. Break this into a day-by-day study plan with specific tasks.",
+    "whyItWorks": "AI is good at breaking a big, fuzzy goal into small, scheduled steps once you give it real constraints.",
+    "category": "school"
   }
 }

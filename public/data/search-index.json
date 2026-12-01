@@ -530,5 +530,104 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+  },
+  {
+    "id": "the-download-ai-s-impacts-on-cryptography-and-medicine",
+    "digestDate": "2026-12-01",
+    "headline": "The Download: AI\u2019s impacts on cryptography and medicine",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+  },
+  {
+    "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza",
+    "digestDate": "2026-12-01",
+    "headline": "Raising the stakes for enterprise networks with AI modernization",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "artificial-intelligence",
+      "inference"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+  },
+  {
+    "id": "securing-the-enterprise-with-ai-detection-and-response",
+    "digestDate": "2026-12-01",
+    "headline": "Securing the enterprise with AI detection and response",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-agent"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+  },
+  {
+    "id": "nvidia-reveals-ai-servers-designed-for-spacex-satellites-tha",
+    "digestDate": "2026-12-01",
+    "headline": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+  },
+  {
+    "id": "google-will-allow-you-to-opt-out-of-ai-training-without-losi",
+    "digestDate": "2026-12-01",
+    "headline": "Google will allow you to opt out of AI training without losing your search history",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+  },
+  {
+    "id": "anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-f",
+    "digestDate": "2026-12-01",
+    "headline": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+  },
+  {
+    "id": "ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+    "digestDate": "2026-12-01",
+    "headline": "AI has helped crack the No. 1 problem in math. What now?",
+    "source": "MIT Technology Review",
+    "category": "Business & Work",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+  },
+  {
+    "id": "muse-charm-launches-this-week-and-it-s-going-on-sale-today",
+    "digestDate": "2026-12-01",
+    "headline": "Muse Charm launches this week, and it\u2019s going on sale today",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-agent"
+    ],
+    "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+  },
+  {
+    "id": "greater-zurich-a-frontier-lab-for-physical-ai",
+    "digestDate": "2026-12-01",
+    "headline": "Greater Zurich: A frontier lab for physical AI",
+    "source": "MIT Technology Review",
+    "category": "Health & Education",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+  },
+  {
+    "id": "anthropic-seemed-poised-to-end-privacy-then-its-research-dro",
+    "digestDate": "2026-12-01",
+    "headline": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
   }
 ]
