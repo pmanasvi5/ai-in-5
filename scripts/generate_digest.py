@@ -20,6 +20,7 @@ import summarize_news
 from glossary_discovery import discover_and_update_glossary
 from story_linking import link_stories
 from enrichment import add_simpler_explanations, build_daily_challenge, select_daily_activity
+from audio_briefing import generate_audio_briefing
 from search_index import write_search_index
 from common import ARCHIVE_DIR, DATA_DIR, EDITORIAL_TZ, editorial_today_str, load_glossary, now_iso
 
@@ -139,6 +140,15 @@ def main():
         print("Daily activity selection failed (non-fatal):", file=sys.stderr)
         traceback.print_exc()
 
+    audio_briefing_segments = None
+    try:
+        audio_briefing_segments = generate_audio_briefing(primary, today)
+        if audio_briefing_segments:
+            print(f"  [audio-briefing] generated {len(audio_briefing_segments)} audio segments")
+    except Exception:
+        print("Audio briefing generation failed (non-fatal):", file=sys.stderr)
+        traceback.print_exc()
+
     status = "ok" if len(primary) >= PRIMARY_STORY_COUNT else "partial"
     digest = {
         "digestDate": today,
@@ -151,6 +161,7 @@ def main():
         "termOfTheDayCandidateIds": candidate_term_ids,
         "dailyChallenge": daily_challenge,
         "dailyActivity": daily_activity,
+        "audioBriefingSegments": audio_briefing_segments,
     }
 
     write_json(LATEST_PATH, digest)

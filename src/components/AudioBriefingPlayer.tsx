@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Headphones, Play, Pause, Square, SkipBack, SkipForward, AlertTriangle } from 'lucide-react'
 import type { DailyDigest } from '../types'
 import { useSpeechBriefing } from '../hooks/useSpeechBriefing'
+import { useAudioFileBriefing } from '../hooks/useAudioFileBriefing'
 import { isIos, isStandaloneDisplayMode } from '../utils/platform'
 
 const SPEEDS = [0.75, 1, 1.25, 1.5]
@@ -12,13 +13,24 @@ interface AudioBriefingPlayerProps {
 
 export function AudioBriefingPlayer({ digest }: AudioBriefingPlayerProps) {
   const [expanded, setExpanded] = useState(false)
-  const player = useSpeechBriefing(digest)
-  // Apple's WebKit sandboxes installed Home Screen apps so text-to-speech
+  // Prefer real pre-generated audio files when today's digest has them --
+  // plain <audio> playback works everywhere, including iOS Home Screen apps.
+  // Both hooks always run (rules of hooks); whichever isn't active gets a
+  // null digest and stays idle.
+  const hasFileAudio = !!digest.audioBriefingSegments?.length
+  const filePlayer = useAudioFileBriefing(hasFileAudio ? digest : null)
+  const speechPlayer = useSpeechBriefing(hasFileAudio ? null : digest)
+  const player = hasFileAudio ? filePlayer : speechPlayer
+
+  // Apple's WebKit sandboxes installed Home Screen apps so speechSynthesis
   // produces no audio at all, even though the API itself runs without
-  // error -- a long-standing platform limitation, not something fixable
-  // here. Warn rather than leave the feature silently broken.
+  // error -- a long-standing platform limitation, not fixable from here.
+  // Only relevant to the speechSynthesis fallback: real audio files play
+  // fine in that same standalone mode.
   const iosStandaloneAudioBlocked =
-    isIos(window.navigator.userAgent, 'MSStream' in window) && isStandaloneDisplayMode(window.navigator)
+    !hasFileAudio &&
+    isIos(window.navigator.userAgent, 'MSStream' in window) &&
+    isStandaloneDisplayMode(window.navigator)
 
   if (!player.supported) return null
 

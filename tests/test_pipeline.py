@@ -242,5 +242,43 @@ class TestEnrichment(unittest.TestCase):
         self.assertIsNone(_extractive_simplify("Just one sentence here."))
 
 
+class TestAudioBriefing(unittest.TestCase):
+    STORIES = [
+        {"headline": "OpenAI launches GPT-6", "quickScoop": "It is faster and cheaper.", "whyItMatters": "Costs could drop."},
+        {"headline": "Google ships Gemini 4", "quickScoop": "", "whyItMatters": "This could reshape search."},
+    ]
+
+    def test_build_segments_has_intro_one_per_story_and_closing(self):
+        from audio_briefing import build_segments
+
+        segments = build_segments(self.STORIES, "2026-01-01")
+        self.assertEqual(len(segments), len(self.STORIES) + 2)
+        self.assertIn("briefing for", segments[0])
+        self.assertIn("2 stories", segments[0])
+        self.assertIn("Stay curious", segments[-1])
+
+    def test_build_segments_uses_conversational_openers_not_raw_labels(self):
+        from audio_briefing import build_segments
+
+        segments = build_segments(self.STORIES, "2026-01-01")
+        self.assertTrue(segments[1].startswith("First up:"))
+        self.assertTrue(segments[2].startswith("Next:"))
+        self.assertNotIn("Story 1", segments[1])
+
+    def test_build_segments_omits_empty_quick_scoop(self):
+        from audio_briefing import build_segments
+
+        segments = build_segments(self.STORIES, "2026-01-01")
+        # The second story has no quickScoop; its segment should still read
+        # cleanly (headline, then straight to why-it-matters).
+        self.assertIn("Google ships Gemini 4", segments[2])
+        self.assertIn("Here's why it matters", segments[2])
+
+    def test_generate_audio_briefing_returns_none_for_no_stories(self):
+        from audio_briefing import generate_audio_briefing
+
+        self.assertIsNone(generate_audio_briefing([], "2026-01-01"))
+
+
 if __name__ == "__main__":
     unittest.main()

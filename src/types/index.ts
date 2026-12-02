@@ -73,6 +73,11 @@ export interface DailyDigest {
   termOfTheDayCandidateIds: string[] // glossary IDs surfaced by this digest's stories
   dailyChallenge?: DailyChallenge
   dailyActivity?: DailyActivity
+  // Digest-relative URLs for pre-generated "Listen to Your 5" audio, one per
+  // spoken segment (intro, each story, closing). Absent/empty means no
+  // audio was generated for this digest; the player falls back to the
+  // browser's own Web Speech synthesis in that case.
+  audioBriefingSegments?: string[]
 }
 
 export interface GlossaryTerm {
