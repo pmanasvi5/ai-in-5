@@ -58,6 +58,10 @@ export function useSpeechBriefing(digest: DailyDigest | null) {
   const segmentsRef = useRef<string[]>([])
   const rateRef = useRef(1)
   rateRef.current = rate
+  // iOS/WebKit can garbage-collect a SpeechSynthesisUtterance that has no
+  // other live reference, silently killing playback before or right after
+  // it starts. Holding one here keeps it alive for the duration of speech.
+  const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null)
 
   useEffect(() => {
     segmentsRef.current = digest ? buildSegments(digest) : []
@@ -88,6 +92,7 @@ export function useSpeechBriefing(digest: DailyDigest | null) {
       utterance.rate = rateRef.current
       const voice = pickVoice()
       if (voice) utterance.voice = voice
+      utteranceRef.current = utterance
       utterance.onend = () => {
         setSegmentIndex((prev) => {
           const next = prev + 1
