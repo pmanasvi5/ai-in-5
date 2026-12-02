@@ -1,8 +1,8 @@
 {
   "digestDate": "2026-12-01",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-02T02:22:40.291057+00:00",
-  "lastSuccessfulUpdate": "2026-12-02T02:22:40.291070+00:00",
+  "generatedAt": "2026-12-02T02:25:49.665556+00:00",
+  "lastSuccessfulUpdate": "2026-12-02T02:25:49.665567+00:00",
   "status": "ok",
   "stories": [
     {
@@ -12,7 +12,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
       "category": "Safety & Security",
       "publishedAt": "2026-12-01T13:10:00+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.772328+00:00",
+      "fetchedAt": "2026-12-02T02:25:49.190254+00:00",
       "quickScoop": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks.",
       "summary": [
         "The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids.",
@@ -32,7 +32,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-01T12:00:00+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.772866+00:00",
+      "fetchedAt": "2026-12-02T02:25:49.190822+00:00",
       "quickScoop": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
       "summary": [
         "Now, agentic AI is adding to the load.",
@@ -56,7 +56,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
       "category": "New Models",
       "publishedAt": "2026-12-01T13:00:00+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.772537+00:00",
+      "fetchedAt": "2026-12-02T02:25:49.190487+00:00",
       "quickScoop": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
       "summary": [
         "The results look credible, but no one can explain which files, identities, applications, or permissions the\u2026",
@@ -79,7 +79,7 @@
       "originalUrl": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
       "category": "New Models",
       "publishedAt": "2026-12-01T14:55:32+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.538532+00:00",
+      "fetchedAt": "2026-12-02T02:25:48.981655+00:00",
       "quickScoop": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
       "summary": [
         "They say it fits the same compute density of servers made to operate on the ground\u2026",
@@ -96,7 +96,7 @@
       "originalUrl": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
       "category": "New Models",
       "publishedAt": "2026-12-01T22:15:33+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.538145+00:00",
+      "fetchedAt": "2026-12-02T02:25:48.981256+00:00",
       "quickScoop": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch.",
       "summary": [
         "It's a reversal of a policy change from earlier this year, which required you to switch\u2026",
@@ -116,7 +116,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "category": "Safety & Security",
       "publishedAt": "2026-12-01T10:25:16+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.773264+00:00",
+      "fetchedAt": "2026-12-02T02:25:49.191236+00:00",
       "quickScoop": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
       "summary": [
         "The news, which comes after days of speculation among AI and security researchers about a \u201cbombshell\u201d\u2026",
@@ -136,7 +136,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "category": "Business & Work",
       "publishedAt": "2026-11-30T18:19:07+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.773803+00:00",
+      "fetchedAt": "2026-12-02T02:25:49.191776+00:00",
       "quickScoop": "At a conference in the UK\u2019s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alp\u00f6ge\u2026",
       "summary": [
         "And yet after a summer of shock and awe, he admitted to feeling a little numb\u2026",
@@ -156,7 +156,7 @@
       "originalUrl": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
       "category": "New Models",
       "publishedAt": "2026-12-01T17:34:13+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.538393+00:00",
+      "fetchedAt": "2026-12-02T02:25:48.981510+00:00",
       "quickScoop": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent.",
       "summary": [
         "It will launch in Meta's stores on Thursday, according to Bloomberg.",
@@ -178,7 +178,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
       "category": "Health & Education",
       "publishedAt": "2026-11-30T13:00:00+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.775501+00:00",
+      "fetchedAt": "2026-12-02T02:25:49.193502+00:00",
       "quickScoop": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf.",
       "summary": [
         "Their bet is giving robots a sense of touch.",
@@ -200,7 +200,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
       "category": "New Models",
       "publishedAt": "2026-12-01T21:07:43+00:00",
-      "fetchedAt": "2026-12-02T02:22:39.538243+00:00",
+      "fetchedAt": "2026-12-02T02:25:48.981340+00:00",
       "quickScoop": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
       "summary": [
         "High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital\u2026",
