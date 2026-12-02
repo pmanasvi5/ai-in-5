@@ -1,18 +1,46 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { DailyDigest } from '../types'
+import { formatDigestDate } from '../utils/date'
 
 export type PlaybackState = 'idle' | 'playing' | 'paused'
 
+// Conversational openers for each story, so the briefing flows like someone
+// talking you through their day rather than reading out a numbered list.
+const STORY_OPENERS = ['First up', 'Next', 'Then', 'After that', 'And finally']
+
 function buildSegments(digest: DailyDigest): string[] {
-  const intro = `Here's your AI in 5 briefing for ${digest.digestDate}. ${digest.stories.length} stories today.`
+  const intro = `Here's your AI in 5 briefing for ${formatDigestDate(digest.digestDate)}. ${digest.stories.length} stories today.`
   const storySegments = digest.stories.map((story, i) => {
-    const parts = [`Story ${i + 1}. ${story.headline}.`]
+    const opener = STORY_OPENERS[i] ?? 'Also'
+    const parts = [`${opener}: ${story.headline}.`]
     if (story.quickScoop) parts.push(story.quickScoop)
-    parts.push(`Why it matters: ${story.whyItMatters}`)
+    if (story.whyItMatters) parts.push(`Here's why it matters. ${story.whyItMatters}`)
     return parts.join(' ')
   })
   const closing = "That's your five for today. Stay curious."
   return [intro, ...storySegments, closing]
+}
+
+// The OS/browser's default voice is often the lowest-quality one installed.
+// Pick the best-sounding English voice actually available instead of leaving
+// it to that default, preferring natural/enhanced/neural-labeled voices and
+// Google's network voices (noticeably more natural than most local ones).
+function pickVoice(): SpeechSynthesisVoice | null {
+  const voices = window.speechSynthesis.getVoices()
+  if (voices.length === 0) return null
+  const english = voices.filter((v) => v.lang.toLowerCase().startsWith('en'))
+  const pool = english.length > 0 ? english : voices
+  const byNamePattern = (pattern: RegExp) => pool.find((v) => pattern.test(v.name))
+  return (
+    byNamePattern(/natural/i) ??
+    byNamePattern(/neural/i) ??
+    byNamePattern(/enhanced/i) ??
+    byNamePattern(/premium/i) ??
+    pool.find((v) => v.name.includes('Google') && v.lang === 'en-US') ??
+    pool.find((v) => v.localService) ??
+    pool[0] ??
+    null
+  )
 }
 
 /**
@@ -39,6 +67,14 @@ export function useSpeechBriefing(digest: DailyDigest | null) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [digest])
 
+  // Voice lists load asynchronously in most browsers; priming it here means
+  // a good voice is already available by the time the user hits play.
+  useEffect(() => {
+    if (!supported) return
+    window.speechSynthesis.getVoices()
+    window.speechSynthesis.addEventListener('voiceschanged', () => window.speechSynthesis.getVoices())
+  }, [supported])
+
   const speakFrom = useCallback(
     (index: number) => {
       if (!supported) return
@@ -50,6 +86,8 @@ export function useSpeechBriefing(digest: DailyDigest | null) {
       window.speechSynthesis.cancel()
       const utterance = new SpeechSynthesisUtterance(segments[index])
       utterance.rate = rateRef.current
+      const voice = pickVoice()
+      if (voice) utterance.voice = voice
       utterance.onend = () => {
         setSegmentIndex((prev) => {
           const next = prev + 1
