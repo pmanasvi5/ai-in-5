@@ -62,11 +62,33 @@ export function useSpeechBriefing(digest: DailyDigest | null) {
   // other live reference, silently killing playback before or right after
   // it starts. Holding one here keeps it alive for the duration of speech.
   const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null)
+  // Chrome has a long-standing bug where it silently stops speaking after
+  // ~15s unless nudged; pausing and immediately resuming resets its internal
+  // timer without audibly interrupting playback.
+  const watchdogRef = useRef<ReturnType<typeof setInterval> | null>(null)
+
+  const clearWatchdog = useCallback(() => {
+    if (watchdogRef.current) {
+      clearInterval(watchdogRef.current)
+      watchdogRef.current = null
+    }
+  }, [])
+
+  const startWatchdog = useCallback(() => {
+    clearWatchdog()
+    watchdogRef.current = setInterval(() => {
+      if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {
+        window.speechSynthesis.pause()
+        window.speechSynthesis.resume()
+      }
+    }, 10000)
+  }, [clearWatchdog])
 
   useEffect(() => {
     segmentsRef.current = digest ? buildSegments(digest) : []
     return () => {
       if (supported) window.speechSynthesis.cancel()
+      clearWatchdog()
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [digest])
@@ -100,38 +122,49 @@ export function useSpeechBriefing(digest: DailyDigest | null) {
             speakFrom(next)
             return next
           }
+          clearWatchdog()
           setState('idle')
           return 0
         })
       }
-      utterance.onerror = () => setState('idle')
+      utterance.onerror = () => {
+        clearWatchdog()
+        setState('idle')
+      }
       setSegmentIndex(index)
       setState('playing')
-      window.speechSynthesis.speak(utterance)
+      // Chrome/WebKit can silently drop a speak() issued in the same tick as
+      // the cancel() above -- the engine hasn't finished clearing its queue
+      // yet. A short delay lets that settle before the new utterance is sent.
+      setTimeout(() => window.speechSynthesis.speak(utterance), 50)
+      startWatchdog()
     },
-    [supported],
+    [supported, startWatchdog, clearWatchdog],
   )
 
   const play = useCallback(() => speakFrom(0), [speakFrom])
 
   const pause = useCallback(() => {
     if (!supported) return
+    clearWatchdog()
     window.speechSynthesis.pause()
     setState('paused')
-  }, [supported])
+  }, [supported, clearWatchdog])
 
   const resume = useCallback(() => {
     if (!supported) return
     window.speechSynthesis.resume()
     setState('playing')
-  }, [supported])
+    startWatchdog()
+  }, [supported, startWatchdog])
 
   const stop = useCallback(() => {
     if (!supported) return
+    clearWatchdog()
     window.speechSynthesis.cancel()
     setSegmentIndex(0)
     setState('idle')
-  }, [supported])
+  }, [supported, clearWatchdog])
 
   const nextStory = useCallback(() => {
     // Segment 0 is the intro, so story N is at index N; clamp to the last story.
