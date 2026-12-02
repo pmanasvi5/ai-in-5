@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { Headphones, Play, Pause, Square, SkipBack, SkipForward } from 'lucide-react'
+import { Headphones, Play, Pause, Square, SkipBack, SkipForward, AlertTriangle } from 'lucide-react'
 import type { DailyDigest } from '../types'
 import { useSpeechBriefing } from '../hooks/useSpeechBriefing'
+import { isIos, isStandaloneDisplayMode } from '../utils/platform'
 
 const SPEEDS = [0.75, 1, 1.25, 1.5]
 
@@ -12,6 +13,12 @@ interface AudioBriefingPlayerProps {
 export function AudioBriefingPlayer({ digest }: AudioBriefingPlayerProps) {
   const [expanded, setExpanded] = useState(false)
   const player = useSpeechBriefing(digest)
+  // Apple's WebKit sandboxes installed Home Screen apps so text-to-speech
+  // produces no audio at all, even though the API itself runs without
+  // error -- a long-standing platform limitation, not something fixable
+  // here. Warn rather than leave the feature silently broken.
+  const iosStandaloneAudioBlocked =
+    isIos(window.navigator.userAgent, 'MSStream' in window) && isStandaloneDisplayMode(window.navigator)
 
   if (!player.supported) return null
 
@@ -31,6 +38,15 @@ export function AudioBriefingPlayer({ digest }: AudioBriefingPlayerProps) {
 
       {expanded && (
         <div className="flex flex-col gap-3 mt-3 animate-fade-up">
+          {iosStandaloneAudioBlocked && (
+            <div className="flex items-start gap-2 rounded-xl bg-amber-light dark:bg-amber/10 px-4 py-3 text-sm">
+              <AlertTriangle size={16} className="shrink-0 mt-0.5" />
+              <span>
+                iPhone blocks audio playback in apps installed to the Home Screen. Open this site in Safari
+                instead to use Listen to Your 5.
+              </span>
+            </div>
+          )}
           <div className="flex items-center justify-center gap-2">
             <button
               type="button"
