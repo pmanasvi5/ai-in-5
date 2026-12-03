@@ -1,0 +1,205 @@
+{
+  "digestDate": "2026-12-02",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-03T04:46:36.334773+00:00",
+  "lastSuccessfulUpdate": "2026-12-03T04:46:36.334783+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-nvidia-s-chip-smuggling-admission-and-the-noise",
+      "headline": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "category": "New Models",
+      "publishedAt": "2026-12-02T13:10:00+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.730428+00:00",
+      "quickScoop": "Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia\u2019s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred.",
+      "summary": [
+        "Huang\u2019s admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out\u2026",
+        "Last month, MIT Technology Review revealed that the company had privately confirmed it could track its\u2026",
+        "The issue could threaten the future of open-source AI.",
+        "As we recently reported, evidence that Nvidia chips have reached China, alongside a new Commerce Department\u2026",
+        "The allegations also highlight the broader geopolitical stakes."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "open-source-ai"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "openai-just-dropped-the-cost-of-dots-by-80-a-month",
+      "headline": "OpenAI just dropped the cost of Dots by $80 a month",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "category": "New Models",
+      "publishedAt": "2026-12-02T14:30:00+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.392916+00:00",
+      "quickScoop": "Screenshots of the new activity tracker coming to OpenAI\u2019s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
+      "summary": [
+        "OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which\u2026",
+        "Dots are also coming to the European Economic Area, the UK, and Switzerland, and the ChatGPT\u2026",
+        "Dots are personal AI assistants that are designed to be always-on agents that you can hand\u2026",
+        "My colleague Allison Johnson, who tested Dots shortly after they were released, said..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Screenshots of the new activity tracker coming to OpenAI\u2019s Dots."
+    },
+    {
+      "id": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-s",
+      "headline": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "category": "New Models",
+      "publishedAt": "2026-12-02T19:01:43+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.392753+00:00",
+      "quickScoop": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.",
+      "summary": [
+        "As part of this update, Google is rolling out a \"proactive video\" option to developers, which\u2026",
+        "Google says Aira, a service that connects blind or low-vision users with people who can remotely\u2026",
+        "The feature is currently av..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "instagram-bans-unlabeled-realistic-ai-content-from-recommend",
+      "headline": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-02T16:00:00+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.392837+00:00",
+      "quickScoop": "Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled.",
+      "summary": [
+        "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images\u2026",
+        "The new image labeling rule joins existing requirements for Instagram creators to disclose any photorealistic video\u2026",
+        "This is Meta's latest attempt to tackle rising numbers of AI influencers, copycat content, and deepfaked\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "google-makes-it-easier-to-find-your-favorite-websites-in-sea",
+      "headline": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-02T12:27:57+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.393000+00:00",
+      "quickScoop": "Favorite sources will be marked with a blue tick badge in Google\u2019s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see\u2026",
+      "summary": [
+        "One of the changes is a unified \"Favorites\" feature, which allows you to see more content\u2026",
+        "Favorites builds on the Preferred Sources feature Google launched last year, which lets you choose the\u2026",
+        "Google says Preferred Sources usage has increased sevenfold this year, and that people are twice as\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "the-download-ai-s-impacts-on-cryptography-and-medicine",
+      "headline": "The Download: AI\u2019s impacts on cryptography and medicine",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-01T13:10:00+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.731668+00:00",
+      "quickScoop": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks.",
+      "summary": [
+        "The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids.",
+        "It has attracted growing interest as a way to protect data against future quantum computers.",
+        "The news will come as something of a relief to those fearing an immediate risk to\u2026",
+        "The findings do, however, raise questions about the long-term security of some post-quantum cryptography.",
+        "For a closer look, read the latest instalment of MIT Technology Review Explains, our series untangling\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "roundtables-what-s-working-what-s-changing-what-s-next-in-20",
+      "headline": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "category": "Research",
+      "publishedAt": "2026-12-02T10:00:00+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.730508+00:00",
+      "quickScoop": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what\u2019s coming in 2027?",
+      "summary": [
+        "Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart\u2026",
+        "Going live at 17:30 GMT / 12:30pm EST / 9:30am PST Register Now Related Story: 10\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "And what\u2019s coming in 2027?"
+    },
+    {
+      "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza",
+      "headline": "Raising the stakes for enterprise networks with AI modernization",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-01T12:00:00+00:00",
+      "fetchedAt": "2026-12-03T04:46:23.732134+00:00",
+      "quickScoop": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network.",
+      "summary": [
+        "Now, agentic AI is adding to the load.",
+        "Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks\u2026",
+        "As AI inference shifts from hyperscale training clouds\u2014the huge centralized data centers where raw AI models\u2026",
+        "As a result, the gap between enterprise networks that are ready to support AI and those\u2026",
+        "As few as half of enterprises believe their current networks can handle AI\u2019s bandwidth and latency\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "artificial-intelligence",
+        "inference"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Enterprise networks are under severe strain."
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "open-source-ai",
+    "artificial-intelligence",
+    "inference"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-02",
+    "digestDate": "2026-12-02",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
+    "choices": [
+      "Running AI models directly on a local device, like a phone or camera, instead of sending data to a remote server.",
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "A computer system made of many simple, connected parts that work together to recognize patterns, loosely modeled on how brain cells connect to each other.",
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling."
+    ],
+    "correctIndex": 1,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
+  },
+  "dailyActivity": {
+    "id": "prep-for-interview",
+    "title": "Prepare for a job interview",
+    "learningObjective": "How to rehearse answers to common interview questions.",
+    "tryThis": "I'm interviewing for [role] at a [type of company]. Ask me 5 common interview questions for this role, one at a time, and give feedback on my answers.",
+    "whyItWorks": "Practicing out loud with feedback helps more than just reading generic interview tips.",
+    "category": "work"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-02/0.mp3",
+    "data/audio/2026-12-02/1.mp3",
+    "data/audio/2026-12-02/2.mp3",
+    "data/audio/2026-12-02/3.mp3",
+    "data/audio/2026-12-02/4.mp3",
+    "data/audio/2026-12-02/5.mp3",
+    "data/audio/2026-12-02/6.mp3"
+  ]
+}

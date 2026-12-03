@@ -629,5 +629,82 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  {
+    "id": "the-download-nvidia-s-chip-smuggling-admission-and-the-noise",
+    "digestDate": "2026-12-02",
+    "headline": "The Download: Nvidia\u2019s chip smuggling admission and the noise hurting animals",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "open-source-ai"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
+  },
+  {
+    "id": "openai-just-dropped-the-cost-of-dots-by-80-a-month",
+    "digestDate": "2026-12-02",
+    "headline": "OpenAI just dropped the cost of Dots by $80 a month",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+  },
+  {
+    "id": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-s",
+    "digestDate": "2026-12-02",
+    "headline": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+  },
+  {
+    "id": "instagram-bans-unlabeled-realistic-ai-content-from-recommend",
+    "digestDate": "2026-12-02",
+    "headline": "Instagram bans \u2018unlabeled realistic AI content\u2019 from recommendations",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+  },
+  {
+    "id": "google-makes-it-easier-to-find-your-favorite-websites-in-sea",
+    "digestDate": "2026-12-02",
+    "headline": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+  },
+  {
+    "id": "the-download-ai-s-impacts-on-cryptography-and-medicine",
+    "digestDate": "2026-12-02",
+    "headline": "The Download: AI\u2019s impacts on cryptography and medicine",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+  },
+  {
+    "id": "roundtables-what-s-working-what-s-changing-what-s-next-in-20",
+    "digestDate": "2026-12-02",
+    "headline": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+  },
+  {
+    "id": "raising-the-stakes-for-enterprise-networks-with-ai-moderniza",
+    "digestDate": "2026-12-02",
+    "headline": "Raising the stakes for enterprise networks with AI modernization",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "artificial-intelligence",
+      "inference"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
   }
 ]
