@@ -706,5 +706,86 @@
       "inference"
     ],
     "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+  },
+  {
+    "id": "the-download-a-renewables-power-couple-and-encryption-alarm",
+    "digestDate": "2026-12-04",
+    "headline": "The Download: A renewables power couple and encryption alarm bells",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+  },
+  {
+    "id": "the-head-of-zocdoc-is-preparing-for-a-world-without-websites",
+    "digestDate": "2026-12-04",
+    "headline": "The head of Zocdoc is preparing for a world without websites",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps"
+  },
+  {
+    "id": "building-for-two-complementary-modes-of-ai-work",
+    "digestDate": "2026-12-04",
+    "headline": "Building for two complementary modes of AI work",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+  },
+  {
+    "id": "silicon-valley-is-this-your-king",
+    "digestDate": "2026-12-04",
+    "headline": "Silicon Valley, is this your king?",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+  },
+  {
+    "id": "google-has-a-new-game-making-tool-for-co-creation-with-ai",
+    "digestDate": "2026-12-04",
+    "headline": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+  },
+  {
+    "id": "my-ai-shopping-agent-failed-me-on-black-friday",
+    "digestDate": "2026-12-04",
+    "headline": "My AI shopping agent failed me on Black Friday",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+  },
+  {
+    "id": "bitcoin-prices-plunge-after-warnings-of-ai-cryptography-risk",
+    "digestDate": "2026-12-04",
+    "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+  },
+  {
+    "id": "rumors-of-the-encryption-ai-apocalypse-keep-coming",
+    "digestDate": "2026-12-04",
+    "headline": "Rumors of the encryption AI apocalypse keep coming",
+    "source": "The Verge",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+  },
+  {
+    "id": "openai-slapped-with-a-human-rights-complaint-over-its-climat",
+    "digestDate": "2026-12-04",
+    "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
   }
 ]
