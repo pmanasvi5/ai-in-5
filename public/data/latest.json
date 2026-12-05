@@ -1,71 +1,71 @@
 {
-  "digestDate": "2026-12-04",
+  "digestDate": "2026-12-05",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-04T05:49:49.516309+00:00",
-  "lastSuccessfulUpdate": "2026-12-04T05:49:49.516316+00:00",
-  "status": "ok",
+  "generatedAt": "2026-12-05T14:07:50.598977+00:00",
+  "lastSuccessfulUpdate": "2026-12-05T14:07:50.598986+00:00",
+  "status": "partial",
   "stories": [
     {
-      "id": "the-download-a-renewables-power-couple-and-encryption-alarm",
-      "headline": "The Download: A renewables power couple and encryption alarm bells",
+      "id": "the-download-air-breathing-satellites-and-ai-s-drug-industry",
+      "headline": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
       "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-03T13:10:00+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.240402+00:00",
-      "quickScoop": "How renewables can work together for cheaper power \u2014Casey Crownhart A partnership can be a beautiful thing, especially when each member\u2019s strengths complement the other\u2019s.",
+      "originalUrl": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "category": "New Models",
+      "publishedAt": "2026-12-04T13:10:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:36.204202+00:00",
+      "quickScoop": "Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere.",
       "summary": [
-        "I\u2019m thinking peanut butter and jelly, Thelma and Louise, and\u2014of course\u2014wind and solar power.",
-        "The sun doesn\u2019t always shine and the wind doesn\u2019t always blow, so neither resource produces electricity\u2026",
-        "But wind and solar operate on different daily and seasonal cycles, so pairing them can help\u2026",
-        "The trick is meeting demand during extended periods of low wind and solar output, such as\u2026",
-        "Here\u2019s what it will take to make the partnership between wind and solar work."
+        "It\u2019s uncrowded, and satellites there could provide faster communications networks and sharper images of Earth\u2019s surface.",
+        "But there\u2019s one big problem: atmospheric drag, which causes satellites to spiral ever lower until they\u2026",
+        "A DARPA program aims to solve it with an air-breathing electric engine, which would use the\u2026",
+        "But DARPA faces competition from Europe, India, and China, all vying to launch the first satellites\u2026",
+        "See who\u2019s leading the race to use thin air. \u2014David Hambling Here\u2019s how AI is hijacking\u2026"
       ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
       "readingTimeMinutes": 3
     },
     {
-      "id": "the-head-of-zocdoc-is-preparing-for-a-world-without-websites",
-      "headline": "The head of Zocdoc is preparing for a world without websites",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "category": "New Models",
-      "publishedAt": "2026-12-03T15:00:00+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.005978+00:00",
-      "quickScoop": "Today, I\u2019m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments.",
-      "summary": [
-        "I last talked to Oliver a little over a year ago, and he told me back\u2026",
-        "I\u2019ve referenced that conversation a lot as agents start to do more things \u2014 Oliver\u2019s attitude\u2026",
-        "Oliver is actually so confident in the value of Zocdoc\u2019s platform that he\u2019s actually all in\u2026",
-        "At the same time, I really wanted to press Oliver on how Zocdoc\u2019s brand can stay\u2026",
-        "You\u2019ll hear him make the argument that what we\u2019re really talking about here is trust and\u2026"
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "Today, I\u2019m talking with Dr."
-    },
-    {
-      "id": "building-for-two-complementary-modes-of-ai-work",
-      "headline": "Building for two complementary modes of AI work",
+      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "headline": "Here\u2019s how AI is hijacking the drug industry from the inside",
       "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "originalUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "category": "Safety & Security",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.240150+00:00",
-      "quickScoop": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more\u2026",
+      "publishedAt": "2026-12-04T10:00:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:36.204468+00:00",
+      "quickScoop": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock\u2026",
       "summary": [
-        "Consider, for example, a customer opening a support chat with a simple request to change how\u2026",
-        "The way that ask is handled is informed by a deliberate workflow design choice: Should the\u2026",
-        "Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should\u2026",
-        "Bashir summarizes the difference between the two: \u201cAn AI teammate answers your questions and analyzes; it\u2019s\u2026",
-        "An AI operator takes actions, and it\u2019s focused on driving outcomes.\u201d Improving service via AI means\u2026"
+        "Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence\u2026",
+        "On their face, these claims are doubtful.",
+        "Typically, a new drug spends seven years in human testing, a process that can\u2019t be skipped\u2026",
+        "That alone means curing all of humanity\u2019s ills in the same time frame is more than\u2026",
+        "What\u2019s more, the tech industry has never created a successful drug company."
       ],
       "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "ai-video-can-now-reframe-reality-making-it-harder-than-ever",
+      "headline": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "category": "Business & Work",
+      "publishedAt": "2026-12-04T12:00:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:35.910422+00:00",
+      "quickScoop": "Bo Moore, the author of this story, accurately depicted in his living room \u2014 from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real.",
+      "summary": [
+        "But how would you feel about a video that started with real footage, showed you real\u2026",
+        "In 2026, that's not a hypothetical idea.",
+        "The latest video tools can use actual footage shot in the real world to anchor the\u2026",
+        "One guy with an iPhone can now shoot selfie video from a tripod, toss it into\u2026",
+        "For better and for worse, these videos feel a lot more real than something..."
+      ],
+      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
       "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more\u2026"
+      "readingTimeMinutes": 3
     },
     {
       "id": "silicon-valley-is-this-your-king",
@@ -74,7 +74,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-03T23:15:00+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.002834+00:00",
+      "fetchedAt": "2026-12-05T14:07:35.910481+00:00",
       "quickScoop": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do\u2026",
       "summary": [
         "And what I saw in the Senate Banking Committee testimony was a man who professed to\u2026",
@@ -85,140 +85,40 @@
       "keyTerms": [],
       "readingTimeMinutes": 2,
       "simplerExplanation": "This guy is a genius?"
-    },
-    {
-      "id": "google-has-a-new-game-making-tool-for-co-creation-with-ai",
-      "headline": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "category": "New Models",
-      "publishedAt": "2026-12-03T18:00:00+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.002956+00:00",
-      "quickScoop": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and\u2026",
-      "summary": [
-        "Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and\u2026",
-        "Here's what's available with Pillowfort today, per Google: Start with a plan, your own art, or\u2026"
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "previousMentions": [
-        {
-          "date": "2026-12-02",
-          "headline": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
-          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-        }
-      ],
-      "followUpLabel": "Major Announcement",
-      "threadId": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-s",
-      "simplerExplanation": "Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and\u2026"
     }
   ],
-  "moreStories": [
-    {
-      "id": "my-ai-shopping-agent-failed-me-on-black-friday",
-      "headline": "My AI shopping agent failed me on Black Friday",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "category": "New Models",
-      "publishedAt": "2026-12-03T17:42:52+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.002992+00:00",
-      "quickScoop": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf.",
-      "summary": [
-        "The promise is that AI could search for items, go through the checkout process on retailers'\u2026",
-        "This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex\u2026",
-        "The New York Times reported that orders from agents using Link, a digital wallet developed by\u2026"
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "bitcoin-prices-plunge-after-warnings-of-ai-cryptography-risk",
-      "headline": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "category": "Safety & Security",
-      "publishedAt": "2026-12-03T15:16:24+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.003102+00:00",
-      "quickScoop": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks.",
-      "summary": [
-        "On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier\u2026",
-        "The joint statement came just after the NSA called on agencies to speed up their transition\u2026"
-      ],
-      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "rumors-of-the-encryption-ai-apocalypse-keep-coming",
-      "headline": "Rumors of the encryption AI apocalypse keep coming",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "category": "Research",
-      "publishedAt": "2026-12-03T22:59:14+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.002878+00:00",
-      "quickScoop": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing... it's probably over for [Bitcoin],\" read a popular X post.",
-      "summary": [
-        "More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of\u2026",
-        "Rumors of the end of encryption don't seem to be dying down.",
-        "Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech.",
-        "It turned out that things weren't so immediately catastrophic.",
-        "But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and..."
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "The warnings have become dire. \"Do not ignore this."
-    },
-    {
-      "id": "openai-slapped-with-a-human-rights-complaint-over-its-climat",
-      "headline": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "category": "Safety & Security",
-      "publishedAt": "2026-12-03T20:22:46+00:00",
-      "fetchedAt": "2026-12-04T05:49:34.002916+00:00",
-      "quickScoop": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-      "summary": [
-        "The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or\u2026",
-        "The complaint, filed by international..."
-      ],
-      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    }
+  "moreStories": [],
+  "termOfTheDayCandidateIds": [
+    "artificial-intelligence"
   ],
-  "termOfTheDayCandidateIds": [],
   "dailyChallenge": {
-    "id": "challenge-2026-12-04",
-    "digestDate": "2026-12-04",
-    "question": "Which of these is the best definition of \"Dataset\"?",
+    "id": "challenge-2026-12-05",
+    "digestDate": "2026-12-05",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
     "choices": [
-      "A technique that lets an AI model weigh which parts of the input are most relevant when producing each part of its output.",
-      "AI models or tools whose underlying code or weights are shared publicly, so anyone can inspect, use, or build on them.",
-      "A large collection of information, like text, images, or numbers, that is used to train or test an AI model.",
-      "A type of neural network design, introduced in 2017, that is especially good at understanding relationships between words in a sentence, no matter how far apart they are."
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
+      "Small pieces of text, often parts of words, that an AI language model reads and generates one at a time.",
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task."
     ],
-    "correctIndex": 2,
-    "explanation": "A large collection of information, like text, images, or numbers, that is used to train or test an AI model. The quality and diversity of a dataset strongly shapes how accurate and fair an AI system turns out to be.",
-    "sourceTermId": "dataset"
+    "correctIndex": 0,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
   },
   "dailyActivity": {
-    "id": "brainstorm-creative-ideas",
-    "title": "Brainstorm past your first five ideas",
-    "learningObjective": "How to use AI to get unstuck during brainstorming.",
-    "tryThis": "Give me 10 different directions for [project/idea], including at least 3 that are unusual or unexpected.",
-    "whyItWorks": "Asking for quantity and variety up front pushes past the obvious first few ideas everyone thinks of.",
-    "category": "creative"
+    "id": "improve-an-email",
+    "title": "Make an awkward email sound right",
+    "learningObjective": "How to adjust tone without losing your point.",
+    "tryThis": "Rewrite this email to sound more [professional/friendly/concise], but keep the same key points: [paste email].",
+    "whyItWorks": "Specifying the tone you want gives AI a clear target, instead of a vague 'make this better.'",
+    "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-04/0.mp3",
-    "data/audio/2026-12-04/1.mp3",
-    "data/audio/2026-12-04/2.mp3",
-    "data/audio/2026-12-04/3.mp3",
-    "data/audio/2026-12-04/4.mp3",
-    "data/audio/2026-12-04/5.mp3",
-    "data/audio/2026-12-04/6.mp3"
+    "data/audio/2026-12-05/0.mp3",
+    "data/audio/2026-12-05/1.mp3",
+    "data/audio/2026-12-05/2.mp3",
+    "data/audio/2026-12-05/3.mp3",
+    "data/audio/2026-12-05/4.mp3",
+    "data/audio/2026-12-05/5.mp3"
   ]
 }

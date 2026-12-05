@@ -787,5 +787,43 @@
     "category": "Safety & Security",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  },
+  {
+    "id": "the-download-air-breathing-satellites-and-ai-s-drug-industry",
+    "digestDate": "2026-12-05",
+    "headline": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+  },
+  {
+    "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+    "digestDate": "2026-12-05",
+    "headline": "Here\u2019s how AI is hijacking the drug industry from the inside",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+  },
+  {
+    "id": "ai-video-can-now-reframe-reality-making-it-harder-than-ever",
+    "digestDate": "2026-12-05",
+    "headline": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+    "source": "The Verge",
+    "category": "Business & Work",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+  },
+  {
+    "id": "silicon-valley-is-this-your-king",
+    "digestDate": "2026-12-05",
+    "headline": "Silicon Valley, is this your king?",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
   }
 ]

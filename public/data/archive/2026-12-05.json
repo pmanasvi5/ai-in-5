@@ -1,0 +1,124 @@
+{
+  "digestDate": "2026-12-05",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-05T14:07:50.598977+00:00",
+  "lastSuccessfulUpdate": "2026-12-05T14:07:50.598986+00:00",
+  "status": "partial",
+  "stories": [
+    {
+      "id": "the-download-air-breathing-satellites-and-ai-s-drug-industry",
+      "headline": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "category": "New Models",
+      "publishedAt": "2026-12-04T13:10:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:36.204202+00:00",
+      "quickScoop": "Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s atmosphere.",
+      "summary": [
+        "It\u2019s uncrowded, and satellites there could provide faster communications networks and sharper images of Earth\u2019s surface.",
+        "But there\u2019s one big problem: atmospheric drag, which causes satellites to spiral ever lower until they\u2026",
+        "A DARPA program aims to solve it with an air-breathing electric engine, which would use the\u2026",
+        "But DARPA faces competition from Europe, India, and China, all vying to launch the first satellites\u2026",
+        "See who\u2019s leading the race to use thin air. \u2014David Hambling Here\u2019s how AI is hijacking\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "here-s-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "headline": "Here\u2019s how AI is hijacking the drug industry from the inside",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-04T10:00:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:36.204468+00:00",
+      "quickScoop": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock\u2026",
+      "summary": [
+        "Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence\u2026",
+        "On their face, these claims are doubtful.",
+        "Typically, a new drug spends seven years in human testing, a process that can\u2019t be skipped\u2026",
+        "That alone means curing all of humanity\u2019s ills in the same time frame is more than\u2026",
+        "What\u2019s more, the tech industry has never created a successful drug company."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "ai-video-can-now-reframe-reality-making-it-harder-than-ever",
+      "headline": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "category": "Business & Work",
+      "publishedAt": "2026-12-04T12:00:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:35.910422+00:00",
+      "quickScoop": "Bo Moore, the author of this story, accurately depicted in his living room \u2014 from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real.",
+      "summary": [
+        "But how would you feel about a video that started with real footage, showed you real\u2026",
+        "In 2026, that's not a hypothetical idea.",
+        "The latest video tools can use actual footage shot in the real world to anchor the\u2026",
+        "One guy with an iPhone can now shoot selfie video from a tripod, toss it into\u2026",
+        "For better and for worse, these videos feel a lot more real than something..."
+      ],
+      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "silicon-valley-is-this-your-king",
+      "headline": "Silicon Valley, is this your king?",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-03T23:15:00+00:00",
+      "fetchedAt": "2026-12-05T14:07:35.910481+00:00",
+      "quickScoop": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do\u2026",
+      "summary": [
+        "And what I saw in the Senate Banking Committee testimony was a man who professed to\u2026",
+        "Buying leather jackets?",
+        "Kissing President Donald Trump's ass?"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "This guy is a genius?"
+    }
+  ],
+  "moreStories": [],
+  "termOfTheDayCandidateIds": [
+    "artificial-intelligence"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-05",
+    "digestDate": "2026-12-05",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
+    "choices": [
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
+      "Small pieces of text, often parts of words, that an AI language model reads and generates one at a time.",
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task."
+    ],
+    "correctIndex": 0,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
+  },
+  "dailyActivity": {
+    "id": "improve-an-email",
+    "title": "Make an awkward email sound right",
+    "learningObjective": "How to adjust tone without losing your point.",
+    "tryThis": "Rewrite this email to sound more [professional/friendly/concise], but keep the same key points: [paste email].",
+    "whyItWorks": "Specifying the tone you want gives AI a clear target, instead of a vague 'make this better.'",
+    "category": "work"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-05/0.mp3",
+    "data/audio/2026-12-05/1.mp3",
+    "data/audio/2026-12-05/2.mp3",
+    "data/audio/2026-12-05/3.mp3",
+    "data/audio/2026-12-05/4.mp3",
+    "data/audio/2026-12-05/5.mp3"
+  ]
+}
