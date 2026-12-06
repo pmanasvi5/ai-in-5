@@ -825,5 +825,23 @@
     "category": "Policy & Regulation",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+  },
+  {
+    "id": "how-to-train-your-robot-with-odyssey-ceo-oliver-cameron",
+    "digestDate": "2026-12-06",
+    "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+  },
+  {
+    "id": "openai-and-anthropic-found-weaknesses-in-internet-cryptograp",
+    "digestDate": "2026-12-06",
+    "headline": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
   }
 ]

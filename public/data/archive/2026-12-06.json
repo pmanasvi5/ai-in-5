@@ -1,0 +1,78 @@
+{
+  "digestDate": "2026-12-06",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-06T14:16:06.655667+00:00",
+  "lastSuccessfulUpdate": "2026-12-06T14:16:06.655675+00:00",
+  "status": "partial",
+  "stories": [
+    {
+      "id": "how-to-train-your-robot-with-odyssey-ceo-oliver-cameron",
+      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "category": "New Models",
+      "publishedAt": "2026-12-05T15:00:00+00:00",
+      "fetchedAt": "2026-12-06T14:16:01.146772+00:00",
+      "quickScoop": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control\u2026",
+      "summary": [
+        "Oliver spent years working on self-driving cars, and you\u2019ll hear him say he thinks the industry\u2026",
+        "And world models trained on vast amounts of video would be much more robust, the same\u2026",
+        "As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the\u2026",
+        "After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video\u2026",
+        "It was a remarkable scene."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control\u2026"
+    },
+    {
+      "id": "openai-and-anthropic-found-weaknesses-in-internet-cryptograp",
+      "headline": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "category": "New Models",
+      "publishedAt": "2026-12-05T19:49:32+00:00",
+      "fetchedAt": "2026-12-06T14:16:01.144046+00:00",
+      "quickScoop": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
+      "summary": [
+        "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they\u2026",
+        "Their joint statement begins: In recent months, while testing unreleased models, researchers at OpenAI and Anthropic\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "These flaws are baked into the mathematics of our current cryptographic systems."
+    }
+  ],
+  "moreStories": [],
+  "termOfTheDayCandidateIds": [],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-06",
+    "digestDate": "2026-12-06",
+    "question": "Which of these is the best definition of \"Deep Learning\"?",
+    "choices": [
+      "A type of AI trained on huge amounts of text so it can understand and generate human-like language.",
+      "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want.",
+      "Laws and government rules that set requirements or limits on how AI systems can be built, sold, or used.",
+      "A type of machine learning that uses many layers of connected calculations, loosely inspired by how neurons in the brain pass signals, to find patterns in large amounts of data."
+    ],
+    "correctIndex": 3,
+    "explanation": "A type of machine learning that uses many layers of connected calculations, loosely inspired by how neurons in the brain pass signals, to find patterns in large amounts of data. Deep learning is what made today's most capable AI, including chatbots and image generators, possible.",
+    "sourceTermId": "deep-learning"
+  },
+  "dailyActivity": {
+    "id": "understand-a-spreadsheet-formula",
+    "title": "Decode a spreadsheet formula you didn't write",
+    "learningObjective": "How to get a plain-English breakdown of complex formulas.",
+    "tryThis": "Explain what this formula does, step by step, in plain English: [paste formula].",
+    "whyItWorks": "Breaking a formula into its logical steps is often clearer than reading the raw syntax.",
+    "category": "work"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-06/0.mp3",
+    "data/audio/2026-12-06/1.mp3",
+    "data/audio/2026-12-06/2.mp3",
+    "data/audio/2026-12-06/3.mp3"
+  ]
+}
