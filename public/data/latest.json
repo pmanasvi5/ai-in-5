@@ -1,31 +1,111 @@
 {
-  "digestDate": "2026-12-06",
+  "digestDate": "2026-12-07",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-06T14:16:06.655667+00:00",
-  "lastSuccessfulUpdate": "2026-12-06T14:16:06.655675+00:00",
-  "status": "partial",
+  "generatedAt": "2026-12-07T16:47:22.267116+00:00",
+  "lastSuccessfulUpdate": "2026-12-07T16:47:22.267145+00:00",
+  "status": "ok",
   "stories": [
     {
-      "id": "how-to-train-your-robot-with-odyssey-ceo-oliver-cameron",
-      "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "category": "New Models",
-      "publishedAt": "2026-12-05T15:00:00+00:00",
-      "fetchedAt": "2026-12-06T14:16:01.146772+00:00",
-      "quickScoop": "We have a fun episode of Decoder today \u2014 a live taping we did at the AWS re:Invent conference with Oliver Cameron. He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control\u2026",
+      "id": "the-download-openai-s-chief-scientist-has-an-ai-slowdown-pla",
+      "headline": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "category": "Research",
+      "publishedAt": "2026-12-07T13:10:00+00:00",
+      "fetchedAt": "2026-12-07T16:47:03.790905+00:00",
+      "quickScoop": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most\u2026",
       "summary": [
-        "Oliver spent years working on self-driving cars, and you\u2019ll hear him say he thinks the industry\u2026",
-        "And world models trained on vast amounts of video would be much more robust, the same\u2026",
-        "As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the\u2026",
-        "After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video\u2026",
-        "It was a remarkable scene."
+        "To avoid it, he has a big new idea for enforcing an AI slowdown between rival\u2026",
+        "Here\u2019s how it would work, and why he thinks setting limits is so urgent.",
+        "What\u2019s working, what\u2019s changing, what\u2019s next in 2027?",
+        "What were the biggest storylines in AI and climate tech in 2026?",
+        "And what should we expect in the year ahead?"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "openai-s-chief-scientist-we-must-establish-a-stopping-point",
+      "headline": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "New Models",
+      "publishedAt": "2026-12-07T11:21:08+00:00",
+      "fetchedAt": "2026-12-07T16:47:03.791952+00:00",
+      "quickScoop": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d\u2026",
+      "summary": [
+        "This summer it went electric.",
+        "Both Pachocki\u2019s employer, OpenAI, and its rival Anthropic have published a series of blog posts in\u2026",
+        "Pachocki typically avoids the limelight and gives few interviews.",
+        "But he now wants to get a message out: Without cooperation and coordination between companies, at\u2026",
+        "I caught up with him via video call to talk about a new idea he has\u2026"
       ],
       "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "He\u2019s the CEO of Odyssey, an AI company building what are known as world models that can control\u2026"
+      "readingTimeMinutes": 3
     },
+    {
+      "id": "welcome-to-the-age-of-ai-paranoia",
+      "headline": "Welcome to the age of AI paranoia",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-07T12:30:00+00:00",
+      "fetchedAt": "2026-12-07T16:47:03.475884+00:00",
+      "quickScoop": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology.",
+      "summary": [
+        "But that opaqueness is feeding into a culture of paranoia where people are seeing AI that\u2026",
+        "Last week, DreamWorks dropped a new teaser for its upcoming Shrek 5 animated movie.",
+        "The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave\u2026",
+        "But the teaser also left some viewers with..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "apple-could-build-an-app-store-for-ai-agents",
+      "headline": "Apple could build an App Store for AI agents",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-06T19:11:59+00:00",
+      "fetchedAt": "2026-12-07T16:47:03.475954+00:00",
+      "quickScoop": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+      "summary": [
+        "But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an\u2026",
+        "This would let Apple update its model for the AI age without fully abandoning the App\u2026",
+        "But Gurman suggests that might not be enough to help the company catch up, calling it\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [
+        "chatbot"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "There had been speculation that those third-party extensions could get their own section of the App Store."
+    },
+    {
+      "id": "youtube-is-demonetizing-ai-music",
+      "headline": "YouTube is demonetizing AI music",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "category": "New Models",
+      "publishedAt": "2026-12-06T16:21:15+00:00",
+      "fetchedAt": "2026-12-07T16:47:03.476011+00:00",
+      "quickScoop": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+      "summary": [
+        "It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices.",
+        "YouTube already had likeness detection for videos, but now it will cover singing voices too.",
+        "In a blog post announcing the move, Universal Music Group's Chief Digital Officer Michael Nash, said\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "YouTube is demonetizing AI-generated music across its platforms."
+    }
+  ],
+  "moreStories": [
     {
       "id": "openai-and-anthropic-found-weaknesses-in-internet-cryptograp",
       "headline": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
@@ -33,7 +113,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "category": "New Models",
       "publishedAt": "2026-12-05T19:49:32+00:00",
-      "fetchedAt": "2026-12-06T14:16:01.144046+00:00",
+      "fetchedAt": "2026-12-07T16:47:03.476139+00:00",
       "quickScoop": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems.",
       "summary": [
         "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they\u2026",
@@ -45,34 +125,38 @@
       "simplerExplanation": "These flaws are baked into the mathematics of our current cryptographic systems."
     }
   ],
-  "moreStories": [],
-  "termOfTheDayCandidateIds": [],
+  "termOfTheDayCandidateIds": [
+    "chatbot"
+  ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-06",
-    "digestDate": "2026-12-06",
-    "question": "Which of these is the best definition of \"Deep Learning\"?",
+    "id": "challenge-2026-12-07",
+    "digestDate": "2026-12-07",
+    "question": "Which of these is the best definition of \"Chatbot\"?",
     "choices": [
-      "A type of AI trained on huge amounts of text so it can understand and generate human-like language.",
-      "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want.",
-      "Laws and government rules that set requirements or limits on how AI systems can be built, sold, or used.",
-      "A type of machine learning that uses many layers of connected calculations, loosely inspired by how neurons in the brain pass signals, to find patterns in large amounts of data."
+      "A software program designed to hold a conversation with a person, often using text or voice.",
+      "A type of machine learning that uses many layers of connected calculations, loosely inspired by how neurons in the brain pass signals, to find patterns in large amounts of data.",
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "A large, general-purpose AI model trained on broad data, which can then be adapted or fine-tuned for many different specific tasks."
     ],
-    "correctIndex": 3,
-    "explanation": "A type of machine learning that uses many layers of connected calculations, loosely inspired by how neurons in the brain pass signals, to find patterns in large amounts of data. Deep learning is what made today's most capable AI, including chatbots and image generators, possible.",
-    "sourceTermId": "deep-learning"
+    "correctIndex": 0,
+    "explanation": "A software program designed to hold a conversation with a person, often using text or voice. Chatbots are one of the most common, everyday ways people directly interact with AI today.",
+    "sourceTermId": "chatbot"
   },
   "dailyActivity": {
-    "id": "understand-a-spreadsheet-formula",
-    "title": "Decode a spreadsheet formula you didn't write",
-    "learningObjective": "How to get a plain-English breakdown of complex formulas.",
-    "tryThis": "Explain what this formula does, step by step, in plain English: [paste formula].",
-    "whyItWorks": "Breaking a formula into its logical steps is often clearer than reading the raw syntax.",
-    "category": "work"
+    "id": "learn-a-new-skill-roadmap",
+    "title": "Get a beginner roadmap for a new skill",
+    "learningObjective": "How to turn 'I want to learn X' into actual first steps.",
+    "tryThis": "I want to learn [skill] starting from zero. Give me the first 5 things to focus on, in order, and one small practice exercise for each.",
+    "whyItWorks": "A concrete first-steps list is more actionable than a huge list of everything there is to know.",
+    "category": "everyday"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-06/0.mp3",
-    "data/audio/2026-12-06/1.mp3",
-    "data/audio/2026-12-06/2.mp3",
-    "data/audio/2026-12-06/3.mp3"
+    "data/audio/2026-12-07/0.mp3",
+    "data/audio/2026-12-07/1.mp3",
+    "data/audio/2026-12-07/2.mp3",
+    "data/audio/2026-12-07/3.mp3",
+    "data/audio/2026-12-07/4.mp3",
+    "data/audio/2026-12-07/5.mp3",
+    "data/audio/2026-12-07/6.mp3"
   ]
 }

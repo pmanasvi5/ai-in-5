@@ -843,5 +843,61 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+    "id": "the-download-openai-s-chief-scientist-has-an-ai-slowdown-pla",
+    "digestDate": "2026-12-07",
+    "headline": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+  },
+  {
+    "id": "openai-s-chief-scientist-we-must-establish-a-stopping-point",
+    "digestDate": "2026-12-07",
+    "headline": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+  },
+  {
+    "id": "welcome-to-the-age-of-ai-paranoia",
+    "digestDate": "2026-12-07",
+    "headline": "Welcome to the age of AI paranoia",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
+  },
+  {
+    "id": "apple-could-build-an-app-store-for-ai-agents",
+    "digestDate": "2026-12-07",
+    "headline": "Apple could build an App Store for AI agents",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [
+      "chatbot"
+    ],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+  },
+  {
+    "id": "youtube-is-demonetizing-ai-music",
+    "digestDate": "2026-12-07",
+    "headline": "YouTube is demonetizing AI music",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+  },
+  {
+    "id": "openai-and-anthropic-found-weaknesses-in-internet-cryptograp",
+    "digestDate": "2026-12-07",
+    "headline": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
   }
 ]
