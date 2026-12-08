@@ -1,0 +1,204 @@
+{
+  "digestDate": "2026-12-08",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-08T16:27:48.641785+00:00",
+  "lastSuccessfulUpdate": "2026-12-08T16:27:48.641793+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-the-retro-tech-revival-and-ai-s-communication-p",
+      "headline": "The Download: The retro tech revival and AI\u2019s communication problem",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-08T13:10:00+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.220112+00:00",
+      "quickScoop": "Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year, it\u2019s everywhere.",
+      "summary": [
+        "DVD and Blu-ray sales are surging.",
+        "It suddenly feels as if everyone\u2019s using wired headphones, and instant cameras and dumb phones have\u2026",
+        "Graying consumers are naturally looking back, while nearly half of Gen Zers say they would prefer\u2026",
+        "What binds their behaviors together seems to be a search for comfort and control in crazy\u2026",
+        "Explore the retro tech going mainstream, from cassette players to mechanical keyboards, and what\u2019s driving the\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "why-nostalgia-and-retro-tech-went-mainstream-this-year",
+      "headline": "Why nostalgia and retro tech went mainstream this year",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "category": "New Models",
+      "publishedAt": "2026-12-08T09:40:15+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.221720+00:00",
+      "quickScoop": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe.",
+      "summary": [
+        "But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up.",
+        "Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to\u2026",
+        "As befits a streamer whose setup looks like what you\u2019d get if a tech lab exploded\u2026",
+        "Videos like this, she says, introduce younger generations to tech they\u2019ve never seen before and engage\u2026",
+        "Most of her uploads trigger nostalgia ripples that extend beyond her immediate audience, kick-starting conversations among\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Kari Lawler isn\u2019t your typical twentysomething."
+    },
+    {
+      "id": "ai-s-cryptography-scare-exposed-a-communication-problem-that",
+      "headline": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-07T18:28:21+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.222201+00:00",
+      "quickScoop": "Cryptography\u2014which hides sensitive data like bank information and state secrets behind exceedingly difficult math\u2014is something you rarely hear about when it\u2019s working properly. But last week, it seemed to be all anyone in AI could talk about.",
+      "summary": [
+        "A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders\u2026",
+        "How well can the industry and the US government communicate with the public when AI threatens\u2026",
+        "As dress rehearsals go, it was a disaster.",
+        "And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat.",
+        "The saga began when he hosted a closed-door meeting at MIT in November where top researchers\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "But last week, it seemed to be all anyone in AI could talk about."
+    },
+    {
+      "id": "nothing-s-ear-note-is-a-meeting-recorder-in-a-nice-pair-of-h",
+      "headline": "Nothing\u2019s Ear Note is a meeting recorder in a nice pair of headphones",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "category": "Business & Work",
+      "publishedAt": "2026-12-08T16:00:00+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.104702+00:00",
+      "quickScoop": "The Ear Note\u2019s headphones and case are equally important. | Image: Nothing The AI gadget era might still be a ways off, but there is one type of product that's already a hit.",
+      "summary": [
+        "It goes by many names: Plaud, Pocket, Notta, HiDock.",
+        "Its job is to record your life, or at least your meetings, and help you remember\u2026",
+        "It's not the sexiest idea about AI hardware, but so far it's about the only one\u2026",
+        "Most of these recorders are dedicated, credit card-shaped devices designed to either sit on the table\u2026",
+        "Nothing's new product, called the Ear Note, is something much more elegant."
+      ],
+      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-download-openai-s-chief-scientist-has-an-ai-slowdown-pla",
+      "headline": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "category": "Research",
+      "publishedAt": "2026-12-07T13:10:00+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.222665+00:00",
+      "quickScoop": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most\u2026",
+      "summary": [
+        "To avoid it, he has a big new idea for enforcing an AI slowdown between rival\u2026",
+        "Here\u2019s how it would work, and why he thinks setting limits is so urgent.",
+        "What\u2019s working, what\u2019s changing, what\u2019s next in 2027?",
+        "What were the biggest storylines in AI and climate tech in 2026?",
+        "And what should we expect in the year ahead?"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "the-verge-s-2026-in-review",
+      "headline": "The Verge\u2019s 2026 in review",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-08T13:35:49+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.104812+00:00",
+      "quickScoop": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters\u2019 reflections on the last 12 months of tech, political, and cultural trends.",
+      "summary": [
+        "If you\u2019ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO\u2026",
+        "Plus, if that all gets to be a little much, we\u2019ll have roundups of the year\u2019s\u2026",
+        "A little Grand Theft Auto love story makes everything go down more easily.",
+        "As we approach 2027, here\u2019s a chance to think back on 2026 and remember the wild\u2026",
+        "2026 was the make-or-break year for foldable phones The biggest game of the year is made\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "2026 was a year worth remembering, for better or worse."
+    },
+    {
+      "id": "openai-s-chief-scientist-we-must-establish-a-stopping-point",
+      "headline": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "New Models",
+      "publishedAt": "2026-12-07T11:21:08+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.223915+00:00",
+      "quickScoop": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d\u2026",
+      "summary": [
+        "This summer it went electric.",
+        "Both Pachocki\u2019s employer, OpenAI, and its rival Anthropic have published a series of blog posts in\u2026",
+        "Pachocki typically avoids the limelight and gives few interviews.",
+        "But he now wants to get a message out: Without cooperation and coordination between companies, at\u2026",
+        "I caught up with him via video call to talk about a new idea he has\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "new-york-times-sues-spacex-over-grok-copyright-infringement",
+      "headline": "New York Times sues SpaceX over Grok copyright infringement",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-08T11:35:34+00:00",
+      "fetchedAt": "2026-12-08T16:27:32.104892+00:00",
+      "quickScoop": "Elon Musk in Washington, DC, on September 29, 2026. | Photo: AFP / Getty Images The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its\u2026",
+      "summary": [
+        "The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as\u2026",
+        "It includes examples of Grok producing verbatim extracts from Times articles, which it says diverts web\u2026",
+        "If individuals can access its content without having to pay or visit the website directly, \"many\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "termOfTheDayCandidateIds": [],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-08",
+    "digestDate": "2026-12-08",
+    "question": "Which of these is the best definition of \"Retrieval-Augmented Generation\"?",
+    "choices": [
+      "A way of turning words, sentences, or images into lists of numbers that capture their meaning, so a computer can compare how similar two things are.",
+      "A technique where an AI model looks up relevant information from an outside source before answering, instead of relying only on what it memorized during training.",
+      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models.",
+      "The branch of AI focused on helping computers understand and interpret images and video."
+    ],
+    "correctIndex": 1,
+    "explanation": "A technique where an AI model looks up relevant information from an outside source before answering, instead of relying only on what it memorized during training. This technique helps AI give more accurate, up-to-date answers and reduces made-up information.",
+    "sourceTermId": "retrieval-augmented-generation"
+  },
+  "dailyActivity": {
+    "id": "compare-options-before-deciding",
+    "title": "Compare your options side by side",
+    "learningObjective": "How to lay out a decision clearly instead of going in circles.",
+    "tryThis": "I'm deciding between [option A] and [option B] for [goal]. List the real trade-offs of each, not just generic pros and cons.",
+    "whyItWorks": "Asking specifically for trade-offs tied to your actual goal avoids generic, unhelpful lists.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-08/0.mp3",
+    "data/audio/2026-12-08/1.mp3",
+    "data/audio/2026-12-08/2.mp3",
+    "data/audio/2026-12-08/3.mp3",
+    "data/audio/2026-12-08/4.mp3",
+    "data/audio/2026-12-08/5.mp3",
+    "data/audio/2026-12-08/6.mp3"
+  ]
+}
