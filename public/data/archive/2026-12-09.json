@@ -1,0 +1,276 @@
+{
+  "digestDate": "2026-12-09",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-09T18:46:06.634010+00:00",
+  "lastSuccessfulUpdate": "2026-12-09T18:46:06.634021+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it",
+      "headline": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "category": "New Models",
+      "publishedAt": "2026-12-09T14:54:05+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.491988+00:00",
+      "quickScoop": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called \u201c AI 2027,\u201d which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
+      "summary": [
+        "Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, \u201cWhat\u2026",
+        "It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, \u201cchoose your\u2026",
+        "Emily Bender, a linguist and noted AI critic who is a professor at the University of\u2026",
+        "Is that the case with \u201cAI 2027\u201d?",
+        "Our analysis shows that the report has been broadly correct at predicting the numbers\u2014revenue for the\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "robotics"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-download-ai-maps-the-world-and-reverse-game-theory",
+      "headline": "The Download: AI maps the world, and reverse game theory",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "category": "New Models",
+      "publishedAt": "2026-12-09T13:10:00+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.492693+00:00",
+      "quickScoop": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much\u2026",
+      "summary": [
+        "The company is a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go.",
+        "Unlike generative \u201cworld models,\u201d which predict what a place might look like, Vega builds a constantly\u2026",
+        "It managed to reconstruct San Francisco in a weekend.",
+        "Here\u2019s how the model could help both humans and robots find their way around. \u2014Amit Katwala\u2026",
+        "While game theory predicts how rational actors behave under particular rules, reverse game theory designs rules\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "new-york-governor-says-she-made-over-500-reforms-with-the-he",
+      "headline": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-09T12:00:00+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.191764+00:00",
+      "quickScoop": "New York Governor Kathy Hochul. | AFP via Getty Images New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using\u2026",
+      "summary": [
+        "In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across\u2026",
+        "Among the antiquated requirements slated for modern..."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "matthew-prince-s-security-warning-has-turned-x-into-crypto-v",
+      "headline": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "category": "Company News",
+      "publishedAt": "2026-12-09T18:20:18+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.191537+00:00",
+      "quickScoop": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi.",
+      "summary": [
+        "Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the\u2026",
+        "Prince chimed in to add, \"And it won't even require a quantum computer it turns out...\"\u2026",
+        "And it won't even require a quantum computer it t..."
+      ],
+      "whyItMatters": "Moves by major AI companies shape which products get built, funded, and widely adopted next.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "On Tuesday, Prince quote-posted X user Sami Ferahi."
+    },
+    {
+      "id": "google-s-nano-banana-3-ai-image-generator-can-match-your-cus",
+      "headline": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "category": "New Models",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.192112+00:00",
+      "quickScoop": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3. Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.",
+      "summary": [
+        "As part of the changes, you can now build a \"custom style\" to use with images\u2026",
+        "One big change with Nano Banana 3 is that the new model lets you edit single\u2026",
+        "You can make backgrounds transparent and make your images work for different aspect ratios.",
+        "Google also says that Nano Banana 3 has improved multi-turn consistenc..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "previousMentions": [
+        {
+          "date": "2026-12-04",
+          "headline": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        }
+      ],
+      "followUpLabel": "Major Announcement",
+      "threadId": "google-says-its-new-gemini-4-voice-model-is-faster-and-can-s",
+      "simplerExplanation": "Google worked with creators to create custom styles you can use with Gemini and Nano Banana 3."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "fraud-prevention-as-a-catalyst-for-growth",
+      "headline": "Fraud prevention as a catalyst for growth",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-09T14:22:13+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.492150+00:00",
+      "quickScoop": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently.",
+      "summary": [
+        "It was struggling to scale, however.",
+        "New applicants had to go through a cumbersome process of uploading documents, leading many to abandon\u2026",
+        "To address these challenges, Fundwell adopted direct access to verified financial data.",
+        "As a result, Fundwell saw its mobile application completion rate increase from 53% to 83%.",
+        "DOWNLOAD THE REPORT In today\u2019s environment\u2014especially with the rise of AI agents\u2014businesses need to make rapid\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-download-the-retro-tech-revival-and-ai-s-communication-p",
+      "headline": "The Download: The retro tech revival and AI\u2019s communication problem",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-08T13:10:00+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.493762+00:00",
+      "quickScoop": "Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year, it\u2019s everywhere.",
+      "summary": [
+        "DVD and Blu-ray sales are surging.",
+        "It suddenly feels as if everyone\u2019s using wired headphones, and instant cameras and dumb phones have\u2026",
+        "Graying consumers are naturally looking back, while nearly half of Gen Zers say they would prefer\u2026",
+        "What binds their behaviors together seems to be a search for comfort and control in crazy\u2026",
+        "Explore the retro tech going mainstream, from cassette players to mechanical keyboards, and what\u2019s driving the\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "google-is-rolling-out-its-gemini-ai-agent-for-work",
+      "headline": "Google is rolling out its Gemini AI agent for work",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "category": "New Models",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.191690+00:00",
+      "quickScoop": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\"\u2026",
+      "summary": [
+        "The Gemini agent runs in the cloud, meaning you can give it a task on one\u2026",
+        "Because it's connected to your Google Workspace, it can pull information from things like your email\u2026",
+        "With Minis, you can create AI agents with dedicated functions a..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-agent"
+      ],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-04",
+          "headline": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        },
+        {
+          "date": "2026-12-02",
+          "headline": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        }
+      ],
+      "followUpLabel": "Major Announcement",
+      "threadId": "amazon-launches-ai-office-apps-to-challenge-microsoft-and-go"
+    },
+    {
+      "id": "why-nostalgia-and-retro-tech-went-mainstream-this-year",
+      "headline": "Why nostalgia and retro tech went mainstream this year",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "category": "New Models",
+      "publishedAt": "2026-12-08T09:40:15+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.495224+00:00",
+      "quickScoop": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe.",
+      "summary": [
+        "But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up.",
+        "Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to\u2026",
+        "As befits a streamer whose setup looks like what you\u2019d get if a tech lab exploded\u2026",
+        "Videos like this, she says, introduce younger generations to tech they\u2019ve never seen before and engage\u2026",
+        "Most of her uploads trigger nostalgia ripples that extend beyond her immediate audience, kick-starting conversations among\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Kari Lawler isn\u2019t your typical twentysomething."
+    },
+    {
+      "id": "the-transition-to-post-quantum-cryptography-is-urgent-but-co",
+      "headline": "The transition to post-quantum cryptography is urgent but confusing",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-09T17:34:17+00:00",
+      "fetchedAt": "2026-12-09T18:45:54.191620+00:00",
+      "quickScoop": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the\u2026",
+      "summary": [
+        "Experts tell The Verge there are still a lot of unanswered questions about the nature of\u2026",
+        "The confusion and panic o..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the\u2026"
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "robotics",
+    "ai-agent"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-09",
+    "digestDate": "2026-12-09",
+    "question": "Which of these is the best definition of \"AI Agent\"?",
+    "choices": [
+      "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions.",
+      "A type of AI trained on huge amounts of text so it can understand and generate human-like language.",
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "A large collection of information, like text, images, or numbers, that is used to train or test an AI model."
+    ],
+    "correctIndex": 0,
+    "explanation": "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions. AI agents can help people automate tasks that would otherwise require several manual steps.",
+    "sourceTermId": "ai-agent"
+  },
+  "dailyActivity": {
+    "id": "practice-a-language",
+    "title": "Practice a conversation in a new language",
+    "learningObjective": "How to get low-pressure speaking/writing practice anytime.",
+    "tryThis": "Let's have a simple conversation in [language] about [everyday topic]. Correct my mistakes gently after each message.",
+    "whyItWorks": "On-demand, judgment-free practice partners are hard to find otherwise, especially for beginners.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-09/0.mp3",
+    "data/audio/2026-12-09/1.mp3",
+    "data/audio/2026-12-09/2.mp3",
+    "data/audio/2026-12-09/3.mp3",
+    "data/audio/2026-12-09/4.mp3",
+    "data/audio/2026-12-09/5.mp3",
+    "data/audio/2026-12-09/6.mp3"
+  ]
+}

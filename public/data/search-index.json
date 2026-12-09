@@ -971,5 +971,99 @@
     "category": "Policy & Regulation",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+  },
+  {
+    "id": "a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it",
+    "digestDate": "2026-12-09",
+    "headline": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  },
+  {
+    "id": "the-download-ai-maps-the-world-and-reverse-game-theory",
+    "digestDate": "2026-12-09",
+    "headline": "The Download: AI maps the world, and reverse game theory",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+  },
+  {
+    "id": "new-york-governor-says-she-made-over-500-reforms-with-the-he",
+    "digestDate": "2026-12-09",
+    "headline": "New York governor says she made \u2018over 500\u2019 reforms with the help of AI",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+  },
+  {
+    "id": "matthew-prince-s-security-warning-has-turned-x-into-crypto-v",
+    "digestDate": "2026-12-09",
+    "headline": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+    "source": "The Verge",
+    "category": "Company News",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+  },
+  {
+    "id": "google-s-nano-banana-3-ai-image-generator-can-match-your-cus",
+    "digestDate": "2026-12-09",
+    "headline": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  {
+    "id": "fraud-prevention-as-a-catalyst-for-growth",
+    "digestDate": "2026-12-09",
+    "headline": "Fraud prevention as a catalyst for growth",
+    "source": "MIT Technology Review",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+  },
+  {
+    "id": "the-download-the-retro-tech-revival-and-ai-s-communication-p",
+    "digestDate": "2026-12-09",
+    "headline": "The Download: The retro tech revival and AI\u2019s communication problem",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+  },
+  {
+    "id": "google-is-rolling-out-its-gemini-ai-agent-for-work",
+    "digestDate": "2026-12-09",
+    "headline": "Google is rolling out its Gemini AI agent for work",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-agent"
+    ],
+    "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+  },
+  {
+    "id": "why-nostalgia-and-retro-tech-went-mainstream-this-year",
+    "digestDate": "2026-12-09",
+    "headline": "Why nostalgia and retro tech went mainstream this year",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/"
+  },
+  {
+    "id": "the-transition-to-post-quantum-cryptography-is-urgent-but-co",
+    "digestDate": "2026-12-09",
+    "headline": "The transition to post-quantum cryptography is urgent but confusing",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
   }
 ]
