@@ -1065,5 +1065,99 @@
     "category": "Safety & Security",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
+  },
+  {
+    "id": "the-download-an-ai-doomsday-forecast-and-the-end-of-gas-stat",
+    "digestDate": "2026-12-10",
+    "headline": "The Download: An AI doomsday forecast and the end of gas stations",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+  },
+  {
+    "id": "meet-the-man-who-designed-anthropic-s-wild-corporate-structu",
+    "digestDate": "2026-12-10",
+    "headline": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+  },
+  {
+    "id": "roundtables-what-s-working-what-s-changing-what-s-next-in-20",
+    "digestDate": "2026-12-10",
+    "headline": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+  },
+  {
+    "id": "google-s-new-gemini-transcription-models-are-built-right-int",
+    "digestDate": "2026-12-10",
+    "headline": "Google\u2019s new Gemini transcription models are built right into the app",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+  },
+  {
+    "id": "cryptography-for-normies",
+    "digestDate": "2026-12-10",
+    "headline": "Cryptography for normies",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+  },
+  {
+    "id": "a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it",
+    "digestDate": "2026-12-10",
+    "headline": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+  },
+  {
+    "id": "the-download-ai-maps-the-world-and-reverse-game-theory",
+    "digestDate": "2026-12-10",
+    "headline": "The Download: AI maps the world, and reverse game theory",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/"
+  },
+  {
+    "id": "i-wore-google-s-trendy-new-ai-glasses-for-a-week",
+    "digestDate": "2026-12-10",
+    "headline": "I wore Google\u2019s trendy new AI glasses for a week",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+  },
+  {
+    "id": "openai-says-chatgpt-has-new-interventions-for-conversations",
+    "digestDate": "2026-12-10",
+    "headline": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+  },
+  {
+    "id": "matthew-prince-s-security-warning-has-turned-x-into-crypto-v",
+    "digestDate": "2026-12-10",
+    "headline": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+    "source": "The Verge",
+    "category": "Company News",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
   }
 ]

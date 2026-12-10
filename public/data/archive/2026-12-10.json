@@ -1,0 +1,281 @@
+{
+  "digestDate": "2026-12-10",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-10T20:43:14.669354+00:00",
+  "lastSuccessfulUpdate": "2026-12-10T20:43:14.669362+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-an-ai-doomsday-forecast-and-the-end-of-gas-stat",
+      "headline": "The Download: An AI doomsday forecast and the end of gas stations",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-10T13:10:00+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.684238+00:00",
+      "quickScoop": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track In April 2025, the AI Futures Project released \u201cAI 2027,\u201d an influential report that attempted to predict, in extreme detail, exactly how AI might develop.",
+      "summary": [
+        "Its lead author, a former OpenAI researcher, had previously anticipated the rise of chatbots and AI\u2026",
+        "The report makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, \u201cchoose\u2026",
+        "What happens to gas stations?",
+        "Imagine a future where most drivers have switched to EVs, and there are just a handful\u2026",
+        "Those holdouts will still need to fuel up, but they certainly won\u2019t need all the gas\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "robotics"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "A landmark report forecast AI doom by 2030."
+    },
+    {
+      "id": "meet-the-man-who-designed-anthropic-s-wild-corporate-structu",
+      "headline": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-10T15:00:00+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.520934+00:00",
+      "quickScoop": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock\u2026",
+      "summary": [
+        "All of this was designed to keep Anthropic\u2019s safety mission from being swallowed by profit motives.",
+        "And now that the company has gone public, we\u2019re about to see if any of it\u2026",
+        "This might be the most Decoder episode in the history of Decoder.",
+        "Noah has a fascinating r\u00e9sum\u00e9 for this kind of work.",
+        "He started out in constitutional design, advising on the Iraqi and Tunisian constitutions."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "roundtables-what-s-working-what-s-changing-what-s-next-in-20",
+      "headline": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "category": "Research",
+      "publishedAt": "2026-12-10T10:00:00+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.684910+00:00",
+      "quickScoop": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech?",
+      "summary": [
+        "And what\u2019s coming in 2027?",
+        "Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart\u2026",
+        "Going live at 17:30 GMT / 12:30pm EST / 9:30am PST Speakers: Niall Firth, Executive Editor\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "google-s-new-gemini-transcription-models-are-built-right-int",
+      "headline": "Google\u2019s new Gemini transcription models are built right into the app",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "category": "New Models",
+      "publishedAt": "2026-12-10T19:29:32+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.514646+00:00",
+      "quickScoop": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add\u2026",
+      "summary": [
+        "Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1: Built for real-time streaming\u2026",
+        "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-09",
+          "headline": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        },
+        {
+          "date": "2026-12-09",
+          "headline": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "followUpLabel": "Major Announcement",
+      "threadId": "google-has-a-new-game-making-tool-for-co-creation-with-ai",
+      "simplerExplanation": "The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add\u2026"
+    },
+    {
+      "id": "cryptography-for-normies",
+      "headline": "Cryptography for normies",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "category": "New Models",
+      "publishedAt": "2026-12-10T17:37:01+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.514725+00:00",
+      "quickScoop": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
+      "summary": [
+        "With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors\u2026",
+        "And it's even harder to understand what the real experts, cryptographers who have spent years, even\u2026",
+        "This is a high-level crash course.",
+        "Symmetric vs. asymmetric cryptograph..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Details have been spotty."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "a-landmark-report-forecast-ai-doom-by-2030-we-checked-if-it",
+      "headline": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "category": "New Models",
+      "publishedAt": "2026-12-09T14:54:05+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.685696+00:00",
+      "quickScoop": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called \u201c AI 2027,\u201d which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
+      "summary": [
+        "Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, \u201cWhat\u2026",
+        "It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, \u201cchoose your\u2026",
+        "Emily Bender, a linguist and noted AI critic who is a professor at the University of\u2026",
+        "Is that the case with \u201cAI 2027\u201d?",
+        "Our analysis shows that the report has been broadly correct at predicting the numbers\u2014revenue for the\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "robotics"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-download-ai-maps-the-world-and-reverse-game-theory",
+      "headline": "The Download: AI maps the world, and reverse game theory",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "category": "New Models",
+      "publishedAt": "2026-12-09T13:10:00+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.686439+00:00",
+      "quickScoop": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much\u2026",
+      "summary": [
+        "The company is a spinout from Niantic, which created the hugely popular mobile game Pok\u00e9mon Go.",
+        "Unlike generative \u201cworld models,\u201d which predict what a place might look like, Vega builds a constantly\u2026",
+        "It managed to reconstruct San Francisco in a weekend.",
+        "Here\u2019s how the model could help both humans and robots find their way around. \u2014Amit Katwala\u2026",
+        "While game theory predicts how rational actors behave under particular rules, reverse game theory designs rules\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "i-wore-google-s-trendy-new-ai-glasses-for-a-week",
+      "headline": "I wore Google\u2019s trendy new AI glasses for a week",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "category": "New Models",
+      "publishedAt": "2026-12-10T14:00:00+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.521027+00:00",
+      "quickScoop": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters. Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini.",
+      "summary": [
+        "The AI assistant, listening in through a pair of Android XR glasses on my head, recommended\u2026",
+        "Its top pick, a La Colombe a short walk away, looked great.",
+        "But as I tried to relay this information to the person I was grabbing coffee with\u2026",
+        "And on our short walk to the cafe, the AI first directed me down the wrong\u2026",
+        "These are the ups and downs of living with Google's fi..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "previousMentions": [
+        {
+          "date": "2026-12-09",
+          "headline": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+        },
+        {
+          "date": "2026-12-09",
+          "headline": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "date": "2026-12-04",
+          "headline": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+        }
+      ],
+      "followUpLabel": "Story Update",
+      "threadId": "google-has-a-new-game-making-tool-for-co-creation-with-ai",
+      "simplerExplanation": "A stranger AND a coworker said I looked like a bad bitch in the Gentle Monsters."
+    },
+    {
+      "id": "openai-says-chatgpt-has-new-interventions-for-conversations",
+      "headline": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-09T23:19:04+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.521114+00:00",
+      "quickScoop": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access.",
+      "summary": [
+        "It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed\u2026",
+        "Families of the victims have accused OpenAI of failing to refer the suspected sh..."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "matthew-prince-s-security-warning-has-turned-x-into-crypto-v",
+      "headline": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "category": "Company News",
+      "publishedAt": "2026-12-09T18:20:18+00:00",
+      "fetchedAt": "2026-12-10T20:43:01.521190+00:00",
+      "quickScoop": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi.",
+      "summary": [
+        "Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the\u2026",
+        "Prince chimed in to add, \"And it won't even require a quantum computer it turns out...\"\u2026",
+        "And it won't even require a quantum computer it t..."
+      ],
+      "whyItMatters": "Moves by major AI companies shape which products get built, funded, and widely adopted next.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "On Tuesday, Prince quote-posted X user Sami Ferahi."
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "robotics"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-10",
+    "digestDate": "2026-12-10",
+    "question": "Which of these is the best definition of \"Robotics\"?",
+    "choices": [
+      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world.",
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "A large collection of information, like text, images, or numbers, that is used to train or test an AI model.",
+      "The branch of AI focused on helping computers understand, interpret, and generate human language."
+    ],
+    "correctIndex": 0,
+    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
+    "sourceTermId": "robotics"
+  },
+  "dailyActivity": {
+    "id": "role-play-a-tough-conversation",
+    "title": "Rehearse a tricky conversation before you have it",
+    "learningObjective": "How to think through a hard conversation calmly in advance.",
+    "tryThis": "Play the role of [person] in a conversation where I need to [bring up a raise / address a conflict / etc.]. React realistically so I can practice.",
+    "whyItWorks": "Rehearsing out loud, even with an AI, reduces anxiety and helps you find the right words before it matters.",
+    "category": "work"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-10/0.mp3",
+    "data/audio/2026-12-10/1.mp3",
+    "data/audio/2026-12-10/2.mp3",
+    "data/audio/2026-12-10/3.mp3",
+    "data/audio/2026-12-10/4.mp3",
+    "data/audio/2026-12-10/5.mp3",
+    "data/audio/2026-12-10/6.mp3"
+  ]
+}
