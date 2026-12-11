@@ -1159,5 +1159,101 @@
     "category": "Company News",
     "keyTerms": [],
     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+  },
+  {
+    "id": "why-dim-software-factories-are-the-way-forward",
+    "digestDate": "2026-12-11",
+    "headline": "Why dim software factories are the way forward",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+  },
+  {
+    "id": "ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helpin",
+    "digestDate": "2026-12-11",
+    "headline": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
+    "source": "MIT Technology Review",
+    "category": "Health & Education",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+  },
+  {
+    "id": "the-download-ai-s-ivf-gamble-and-nvidia-s-anti-smuggling-pla",
+    "digestDate": "2026-12-11",
+    "headline": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+  },
+  {
+    "id": "openai-says-gpt-6-3-astra-now-natively-understands-video-and",
+    "digestDate": "2026-12-11",
+    "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+  },
+  {
+    "id": "the-download-an-ai-doomsday-forecast-and-the-end-of-gas-stat",
+    "digestDate": "2026-12-11",
+    "headline": "The Download: An AI doomsday forecast and the end of gas stations",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+  },
+  {
+    "id": "meet-the-man-who-designed-anthropic-s-wild-corporate-structu",
+    "digestDate": "2026-12-11",
+    "headline": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei"
+  },
+  {
+    "id": "the-homeview-s-first-big-update-lets-you-chat-with-ai-assist",
+    "digestDate": "2026-12-11",
+    "headline": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  {
+    "id": "meta-s-muse-charm-is-a-little-too-cute",
+    "digestDate": "2026-12-11",
+    "headline": "Meta\u2019s Muse Charm is a little too cute",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+  },
+  {
+    "id": "roundtables-what-s-working-what-s-changing-what-s-next-in-20",
+    "digestDate": "2026-12-11",
+    "headline": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+  },
+  {
+    "id": "after-outcry-chamberlain-decides-it-doesn-t-own-your-data",
+    "digestDate": "2026-12-11",
+    "headline": "After outcry, Chamberlain decides it doesn\u2019t own your data",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
   }
 ]
