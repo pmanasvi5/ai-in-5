@@ -1,0 +1,204 @@
+{
+  "digestDate": "2026-12-12",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-12T20:32:18.179054+00:00",
+  "lastSuccessfulUpdate": "2026-12-12T20:32:18.179062+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "why-dim-software-factories-are-the-way-forward",
+      "headline": "Why dim software factories are the way forward",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "category": "New Models",
+      "publishedAt": "2026-12-11T18:23:07+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.662571+00:00",
+      "quickScoop": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn\u2019t quite fit together, and they came off the assembly line still needing work.",
+      "summary": [
+        "Manufacturers were building for volume, with a fix-at-the-end mindset.",
+        "Then, in 1992, Lexus (Toyota\u2019s luxury brand) ran a commercial showing a ball bearing rolling across\u2026",
+        "The ad heralded a shift: Toyota wasn\u2019t simply building in a better inspection at the end\u2026",
+        "It had overhauled its entire factory system, moving from building for volume and fixing what broke\u2026",
+        "Quality wasn\u2019t a tax on speed; it was the source of it."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "In the 1980s, most automobiles were not built as well as they are today."
+    },
+    {
+      "id": "ai-is-infiltrating-ivf-we-don-t-know-if-it-s-actually-helpin",
+      "headline": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "category": "Health & Education",
+      "publishedAt": "2026-12-11T10:00:00+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.664279+00:00",
+      "quickScoop": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans.",
+      "summary": [
+        "And they might even be able to help people have babies.",
+        "That\u2019s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI\u2026",
+        "Babies \u201cconceived via robot\u201d have already been born, and one company is attempting to automate almost\u2026",
+        "There\u2019s a lot at stake here.",
+        "Supporters of the technology hope that AI will make IVF more effective and cheaper, and also\u2026"
+      ],
+      "whyItMatters": "AI in health and education can directly touch care and learning for a huge number of people.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Artificial intelligence is rapidly infiltrating medicine."
+    },
+    {
+      "id": "researchers-derailed-ai-cyberattacks-with-video-games",
+      "headline": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-12T19:13:02+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.526780+00:00",
+      "quickScoop": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+      "summary": [
+        "But the researchers left roadblocks in their way, in the form of games modeled on Tetris\u2026",
+        "They found that some agents could be easily distracted and, in the case of Qwen 3.8\u2026",
+        "While some of the more advanced models seemed able to quickly..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks."
+    },
+    {
+      "id": "ai-fan-films-have-none-of-their-low-budget-predecessors-huma",
+      "headline": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-12T12:00:00+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.526938+00:00",
+      "quickScoop": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced\u2026",
+      "summary": [
+        "But one of the latest series of AI productions to hit the internet appears instead to\u2026",
+        "But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes\u2026",
+        "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated video..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters."
+    },
+    {
+      "id": "the-download-ai-s-ivf-gamble-and-nvidia-s-anti-smuggling-pla",
+      "headline": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "category": "New Models",
+      "publishedAt": "2026-12-11T13:10:00+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.663135+00:00",
+      "quickScoop": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
+      "summary": [
+        "Artificial intelligence is rapidly infiltrating medicine\u2014and it might even be able to help people have babies.",
+        "That\u2019s the hope of doctors and scientists exploring ways to improve IVF using AI and automation\u2026",
+        "Babies \u201cconceived via robot\u201d have already been born, and one company is attempting to automate almost\u2026",
+        "Supporters want AI to make IVF more effective, cheaper, and more consistent.",
+        "The problem is that, as things stand, we don\u2019t really know if AI does improve things."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "AI is infiltrating IVF."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "openai-says-gpt-6-3-astra-now-natively-understands-video-and",
+      "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "category": "New Models",
+      "publishedAt": "2026-12-11T19:00:00+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.527078+00:00",
+      "quickScoop": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+      "summary": [
+        "Now, instead of using tools that broke motion and sound into still images and text transcripts\u2026",
+        "The result is major gains in performance for creative tasks, giving it the ability to detect\u2026",
+        "In a video shared by OpenAI, the company shows how GPT-6.3 Astra reconstructed a tennis rally\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now",
+      "headline": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-11T23:13:05+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.527009+00:00",
+      "quickScoop": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+      "summary": [
+        "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited\u2026",
+        "C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras\u2026",
+        "They can provide details like who produced the file, the specific apps or tools they used\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "the-homeview-s-first-big-update-lets-you-chat-with-ai-assist",
+      "headline": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "category": "New Models",
+      "publishedAt": "2026-12-10T21:59:56+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.527474+00:00",
+      "quickScoop": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
+      "summary": [
+        "As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected\u2026",
+        "You can tap into an app to dive into a conversation, though the apps have to\u2026",
+        "Apple also added a dedicated home screen Siri icon as another way to jump into a..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "artificial-intelligence"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-12",
+    "digestDate": "2026-12-12",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
+    "choices": [
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "A set of step-by-step instructions a computer follows to solve a problem or complete a task.",
+      "An AI assistant built into a piece of software to help a person complete tasks faster, while the person stays in control."
+    ],
+    "correctIndex": 0,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
+  },
+  "dailyActivity": {
+    "id": "explain-a-chart-or-data",
+    "title": "Make sense of a confusing chart or dataset",
+    "learningObjective": "How to pull the actual takeaway out of raw numbers.",
+    "tryThis": "Here's a chart/table I don't fully understand: [describe or paste it]. What's the single most important trend or takeaway here?",
+    "whyItWorks": "Asking for the single most important takeaway, rather than 'explain this,' keeps the answer focused and useful.",
+    "category": "work"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-12/0.mp3",
+    "data/audio/2026-12-12/1.mp3",
+    "data/audio/2026-12-12/2.mp3",
+    "data/audio/2026-12-12/3.mp3",
+    "data/audio/2026-12-12/4.mp3",
+    "data/audio/2026-12-12/5.mp3",
+    "data/audio/2026-12-12/6.mp3"
+  ]
+}

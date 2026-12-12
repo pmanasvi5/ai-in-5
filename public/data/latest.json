@@ -1,8 +1,8 @@
 {
-  "digestDate": "2026-12-11",
+  "digestDate": "2026-12-12",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-11T21:50:18.815562+00:00",
-  "lastSuccessfulUpdate": "2026-12-11T21:50:18.815571+00:00",
+  "generatedAt": "2026-12-12T20:32:18.179054+00:00",
+  "lastSuccessfulUpdate": "2026-12-12T20:32:18.179062+00:00",
   "status": "ok",
   "stories": [
     {
@@ -12,7 +12,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "category": "New Models",
       "publishedAt": "2026-12-11T18:23:07+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.441158+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.662571+00:00",
       "quickScoop": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn\u2019t quite fit together, and they came off the assembly line still needing work.",
       "summary": [
         "Manufacturers were building for volume, with a fix-at-the-end mindset.",
@@ -33,7 +33,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
       "category": "Health & Education",
       "publishedAt": "2026-12-11T10:00:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.442500+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.664279+00:00",
       "quickScoop": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans.",
       "summary": [
         "And they might even be able to help people have babies.",
@@ -50,13 +50,51 @@
       "simplerExplanation": "Artificial intelligence is rapidly infiltrating medicine."
     },
     {
+      "id": "researchers-derailed-ai-cyberattacks-with-video-games",
+      "headline": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-12T19:13:02+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.526780+00:00",
+      "quickScoop": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+      "summary": [
+        "But the researchers left roadblocks in their way, in the form of games modeled on Tetris\u2026",
+        "They found that some agents could be easily distracted and, in the case of Qwen 3.8\u2026",
+        "While some of the more advanced models seemed able to quickly..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks."
+    },
+    {
+      "id": "ai-fan-films-have-none-of-their-low-budget-predecessors-huma",
+      "headline": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-12T12:00:00+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.526938+00:00",
+      "quickScoop": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced\u2026",
+      "summary": [
+        "But one of the latest series of AI productions to hit the internet appears instead to\u2026",
+        "But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes\u2026",
+        "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated video..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters."
+    },
+    {
       "id": "the-download-ai-s-ivf-gamble-and-nvidia-s-anti-smuggling-pla",
       "headline": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
       "source": "MIT Technology Review",
       "originalUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "category": "New Models",
       "publishedAt": "2026-12-11T13:10:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.441616+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.663135+00:00",
       "quickScoop": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
       "summary": [
         "Artificial intelligence is rapidly infiltrating medicine\u2014and it might even be able to help people have babies.",
@@ -71,7 +109,9 @@
       ],
       "readingTimeMinutes": 3,
       "simplerExplanation": "AI is infiltrating IVF."
-    },
+    }
+  ],
+  "moreStories": [
     {
       "id": "openai-says-gpt-6-3-astra-now-natively-understands-video-and",
       "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -79,7 +119,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "category": "New Models",
       "publishedAt": "2026-12-11T19:00:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.263744+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.527078+00:00",
       "quickScoop": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
       "summary": [
         "Now, instead of using tools that broke motion and sound into still images and text transcripts\u2026",
@@ -91,49 +131,22 @@
       "readingTimeMinutes": 2
     },
     {
-      "id": "the-download-an-ai-doomsday-forecast-and-the-end-of-gas-stat",
-      "headline": "The Download: An AI doomsday forecast and the end of gas stations",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-10T13:10:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.442984+00:00",
-      "quickScoop": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track In April 2025, the AI Futures Project released \u201cAI 2027,\u201d an influential report that attempted to predict, in extreme detail, exactly how AI might develop.",
-      "summary": [
-        "Its lead author, a former OpenAI researcher, had previously anticipated the rise of chatbots and AI\u2026",
-        "The report makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, \u201cchoose\u2026",
-        "What happens to gas stations?",
-        "Imagine a future where most drivers have switched to EVs, and there are just a handful\u2026",
-        "Those holdouts will still need to fuel up, but they certainly won\u2019t need all the gas\u2026"
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [
-        "robotics"
-      ],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "A landmark report forecast AI doom by 2030."
-    }
-  ],
-  "moreStories": [
-    {
-      "id": "meet-the-man-who-designed-anthropic-s-wild-corporate-structu",
-      "headline": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+      "id": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now",
+      "headline": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
       "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-10T15:00:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.269674+00:00",
-      "quickScoop": "Today, I\u2019m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic\u2019s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock\u2026",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-11T23:13:05+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.527009+00:00",
+      "quickScoop": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
       "summary": [
-        "All of this was designed to keep Anthropic\u2019s safety mission from being swallowed by profit motives.",
-        "And now that the company has gone public, we\u2019re about to see if any of it\u2026",
-        "This might be the most Decoder episode in the history of Decoder.",
-        "Noah has a fascinating r\u00e9sum\u00e9 for this kind of work.",
-        "He started out in constitutional design, advising on the Iraqi and Tunisian constitutions."
+        "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited\u2026",
+        "C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras\u2026",
+        "They can provide details like who produced the file, the specific apps or tools they used\u2026"
       ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
       "keyTerms": [],
-      "readingTimeMinutes": 3
+      "readingTimeMinutes": 2
     },
     {
       "id": "the-homeview-s-first-big-update-lets-you-chat-with-ai-assist",
@@ -142,7 +155,7 @@
       "originalUrl": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "category": "New Models",
       "publishedAt": "2026-12-10T21:59:56+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.264090+00:00",
+      "fetchedAt": "2026-12-12T20:32:09.527474+00:00",
       "quickScoop": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
       "summary": [
         "As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected\u2026",
@@ -152,98 +165,40 @@
       "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
       "readingTimeMinutes": 3
-    },
-    {
-      "id": "meta-s-muse-charm-is-a-little-too-cute",
-      "headline": "Meta\u2019s Muse Charm is a little too cute",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "category": "Safety & Security",
-      "publishedAt": "2026-12-11T13:00:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.263890+00:00",
-      "quickScoop": "Aw, just look at that guy. The Muse Charm lives up to its name: It is charming.",
-      "summary": [
-        "But after using it for a week, I can't for the life of me tell you\u2026",
-        "I mean, I do know who it's for.",
-        "It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that\u2026",
-        "But as for, like, real people?",
-        "The Muse Charm looks like an oversized smartwatch without a strap, but it doesn't do many\u2026"
-      ],
-      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "Aw, just look at that guy."
-    },
-    {
-      "id": "roundtables-what-s-working-what-s-changing-what-s-next-in-20",
-      "headline": "Roundtables: What\u2019s Working, What\u2019s Changing, What\u2019s Next in 2027",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "category": "Research",
-      "publishedAt": "2026-12-10T10:00:00+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.443499+00:00",
-      "quickScoop": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech?",
-      "summary": [
-        "And what\u2019s coming in 2027?",
-        "Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart\u2026",
-        "Speakers: Niall Firth, Executive Editor, Newsroom; Casey Crownhart, Climate Reporter; and Grace Huckins, AI Reporter Recorded\u2026"
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "after-outcry-chamberlain-decides-it-doesn-t-own-your-data",
-      "headline": "After outcry, Chamberlain decides it doesn\u2019t own your data",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-11T09:07:13+00:00",
-      "fetchedAt": "2026-12-11T21:50:03.264017+00:00",
-      "quickScoop": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain\u2026",
-      "summary": [
-        "But it appears the company has thought better of that.",
-        "It edited the document today to remove a lot - but not all - of the\u2026",
-        "The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does not own\u2026"
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
     }
   ],
   "termOfTheDayCandidateIds": [
-    "artificial-intelligence",
-    "robotics"
+    "artificial-intelligence"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-11",
-    "digestDate": "2026-12-11",
+    "id": "challenge-2026-12-12",
+    "digestDate": "2026-12-12",
     "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
     "choices": [
       "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
-      "A way of turning words, sentences, or images into lists of numbers that capture their meaning, so a computer can compare how similar two things are.",
-      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models.",
-      "The branch of AI focused on helping computers understand, interpret, and generate human language."
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "A set of step-by-step instructions a computer follows to solve a problem or complete a task.",
+      "An AI assistant built into a piece of software to help a person complete tasks faster, while the person stays in control."
     ],
     "correctIndex": 0,
     "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
     "sourceTermId": "artificial-intelligence"
   },
   "dailyActivity": {
-    "id": "plan-a-workout-or-habit",
-    "title": "Build a realistic new habit plan",
-    "learningObjective": "How to make a new habit specific enough to actually stick.",
-    "tryThis": "I want to start [habit] but keep failing at it. Ask me about my actual schedule and obstacles, then suggest a realistic version I could stick to for 2 weeks.",
-    "whyItWorks": "Habits fail most often from being too ambitious \u2014 tailoring to your real constraints helps more than generic advice.",
-    "category": "everyday"
+    "id": "explain-a-chart-or-data",
+    "title": "Make sense of a confusing chart or dataset",
+    "learningObjective": "How to pull the actual takeaway out of raw numbers.",
+    "tryThis": "Here's a chart/table I don't fully understand: [describe or paste it]. What's the single most important trend or takeaway here?",
+    "whyItWorks": "Asking for the single most important takeaway, rather than 'explain this,' keeps the answer focused and useful.",
+    "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-11/0.mp3",
-    "data/audio/2026-12-11/1.mp3",
-    "data/audio/2026-12-11/2.mp3",
-    "data/audio/2026-12-11/3.mp3",
-    "data/audio/2026-12-11/4.mp3",
-    "data/audio/2026-12-11/5.mp3",
-    "data/audio/2026-12-11/6.mp3"
+    "data/audio/2026-12-12/0.mp3",
+    "data/audio/2026-12-12/1.mp3",
+    "data/audio/2026-12-12/2.mp3",
+    "data/audio/2026-12-12/3.mp3",
+    "data/audio/2026-12-12/4.mp3",
+    "data/audio/2026-12-12/5.mp3",
+    "data/audio/2026-12-12/6.mp3"
   ]
 }
