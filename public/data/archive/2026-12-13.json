@@ -1,0 +1,96 @@
+{
+  "digestDate": "2026-12-13",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-13T19:49:10.160430+00:00",
+  "lastSuccessfulUpdate": "2026-12-13T19:49:10.160438+00:00",
+  "status": "partial",
+  "stories": [
+    {
+      "id": "researchers-derailed-ai-cyberattacks-with-video-games",
+      "headline": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-12T19:13:02+00:00",
+      "fetchedAt": "2026-12-13T19:49:00.854809+00:00",
+      "quickScoop": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+      "summary": [
+        "But the researchers left roadblocks in their way, in the form of games modeled on Tetris\u2026",
+        "They found that some agents could be easily distracted and, in the case of Qwen 3.8\u2026",
+        "While some of the more advanced models seemed able to quickly..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks."
+    },
+    {
+      "id": "ai-fan-films-have-none-of-their-low-budget-predecessors-huma",
+      "headline": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-12T12:00:00+00:00",
+      "fetchedAt": "2026-12-13T19:49:00.854950+00:00",
+      "quickScoop": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced\u2026",
+      "summary": [
+        "But one of the latest series of AI productions to hit the internet appears instead to\u2026",
+        "But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes\u2026",
+        "A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated video..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters."
+    },
+    {
+      "id": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now",
+      "headline": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-11T23:13:05+00:00",
+      "fetchedAt": "2026-12-13T19:49:00.855009+00:00",
+      "quickScoop": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+      "summary": [
+        "SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited\u2026",
+        "C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras\u2026",
+        "They can provide details like who produced the file, the specific apps or tools they used\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [],
+  "termOfTheDayCandidateIds": [],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-13",
+    "digestDate": "2026-12-13",
+    "question": "Which of these is the best definition of \"Sentiment Analysis\"?",
+    "choices": [
+      "The branch of AI focused on helping computers understand and interpret images and video.",
+      "The process of an already-trained AI model actually being used to produce an answer, as opposed to the earlier process of training it.",
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world."
+    ],
+    "correctIndex": 2,
+    "explanation": "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling. Sentiment analysis helps businesses and researchers quickly understand large amounts of text-based opinion.",
+    "sourceTermId": "sentiment-analysis"
+  },
+  "dailyActivity": {
+    "id": "turn-research-into-an-outline",
+    "title": "Turn scattered research into an outline",
+    "learningObjective": "How to organize research before you start writing.",
+    "tryThis": "Here's everything I've found on [topic]: [paste notes/links/quotes]. Organize this into a logical outline with headings.",
+    "whyItWorks": "Outlining first, separately from writing, usually produces clearer final work than writing and organizing at the same time.",
+    "category": "school"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-13/0.mp3",
+    "data/audio/2026-12-13/1.mp3",
+    "data/audio/2026-12-13/2.mp3",
+    "data/audio/2026-12-13/3.mp3",
+    "data/audio/2026-12-13/4.mp3"
+  ]
+}

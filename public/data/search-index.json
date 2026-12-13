@@ -1331,5 +1331,32 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+  },
+  {
+    "id": "researchers-derailed-ai-cyberattacks-with-video-games",
+    "digestDate": "2026-12-13",
+    "headline": "Researchers derailed AI cyberattacks with video games",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
+    "id": "ai-fan-films-have-none-of-their-low-budget-predecessors-huma",
+    "digestDate": "2026-12-13",
+    "headline": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+  },
+  {
+    "id": "google-s-synthid-detector-is-checking-for-c2pa-metadata-now",
+    "digestDate": "2026-12-13",
+    "headline": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
   }
 ]
