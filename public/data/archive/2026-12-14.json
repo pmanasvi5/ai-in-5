@@ -1,0 +1,214 @@
+{
+  "digestDate": "2026-12-14",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-14T22:11:57.554362+00:00",
+  "lastSuccessfulUpdate": "2026-12-14T22:11:57.554370+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-ai-clones-of-doctors-and-not-quite-breakthrough",
+      "headline": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "category": "Research",
+      "publishedAt": "2026-12-14T13:10:00+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.286788+00:00",
+      "quickScoop": "Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
+      "summary": [
+        "But a wave of startups is betting pharma will try a cheaper and faster approach: paying\u2026",
+        "The clones are trained on interviews with real doctors.",
+        "Drug companies can then pay to poll them on everything from their preferred cancer treatments to\u2026",
+        "One startup, Brox, charges $2 million a year for its highest tier of access to clones.",
+        "The question is whether the clones capture the individual people\u2019s views faithfully enough to predict how\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "stack-overflow-s-boss-insists-it-isn-t-dying",
+      "headline": "Stack Overflow\u2019s boss insists it isn\u2019t dying",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "category": "New Models",
+      "publishedAt": "2026-12-14T15:00:00+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.138056+00:00",
+      "quickScoop": "Today, I\u2019m talking with Stack Overflow CEO Prashanth Chandrasekar. It\u2019s Prasanth\u2019s third time on the show, and it\u2019s fair to say our conversations about what Stack Overflow is and who it\u2019s for have been radically different every time.",
+      "summary": [
+        "That\u2019s because of AI, of course; agents are now writing an enormous amount of code, and\u2026",
+        "Stack Overflow is going all in on enterprise software and AI, including a new version of\u2026",
+        "That led us to a much bigger question I\u2019ve been chewing on lately: if agents can\u2026",
+        "The company published a blog post in October titled \u201cThe Reports of Stack Overflow\u2019s Death Are\u2026",
+        "Before we get going, a quick heads up: I\u2019ll be in Las Vegas on January 7\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Today, I\u2019m talking with Stack Overflow CEO Prashanth Chandrasekar."
+    },
+    {
+      "id": "doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of",
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "category": "Business & Work",
+      "publishedAt": "2026-12-14T10:00:00+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.287286+00:00",
+      "quickScoop": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to\u2026",
+      "summary": [
+        "The startups interview doctors in various specialties to learn how they make decisions, like how they\u2026",
+        "They use those answers to train AI models designed to respond just as each individual doctor\u2026",
+        "Pharma companies can then pay to poll the clones, which are less expensive and more accessible\u2026",
+        "It\u2019s part of a burgeoning industry built around using AI to simulate populations and individuals for\u2026",
+        "The question is whether the clones capture the views of individual people faithfully enough to predict\u2026"
+      ],
+      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-ai-clone-economy",
+      "headline": "The AI clone economy",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "category": "Research",
+      "publishedAt": "2026-12-14T18:07:49+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.286347+00:00",
+      "quickScoop": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey.",
+      "summary": [
+        "I was asking him all about his experience getting paid to train an AI clone of\u2026",
+        "The company paying Michel to do so is a startup called Brox, which has brought on\u2026",
+        "The model is simple: Brox interviews doctors to learn how they think and prescribe (for which\u2026",
+        "It uses their answers to create an AI \u201cclone\u201d of each physician.",
+        "Then the startup charges pharmaceutical companies to interview these clones for market research; they are less\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "apple-s-ios-27-3-update-expands-siri-ai",
+      "headline": "Apple\u2019s iOS 27.3 update expands Siri AI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "category": "New Models",
+      "publishedAt": "2026-12-14T18:32:19+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.133083+00:00",
+      "quickScoop": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.",
+      "summary": [
+        "It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27\u2026",
+        "With iOS 27.3, Siri AI can now perform more actions across Apple's own apps like Messages\u2026",
+        "That means you can ask Siri to..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "publishers-say-meta-planned-book-scanning-operation-to-train",
+      "headline": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-14T15:27:04+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.133323+00:00",
+      "quickScoop": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico.",
+      "summary": [
+        "Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation\u2026",
+        "The documents surfaced after publishers and hundreds of authors sued Meta, accusing the company of copyright\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "gemini-ai-is-getting-a-muse-like-agentic-makeover",
+      "headline": "Gemini AI is getting a Muse-like agentic makeover",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "category": "New Models",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.133267+00:00",
+      "quickScoop": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here.",
+      "summary": [
+        "While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year\u2026",
+        "Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing\u2026",
+        "Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-09",
+          "headline": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Google\u2019s new Gemini transcription models are built right into the app",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "I wore Google\u2019s trendy new AI glasses for a week",
+          "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on"
+        }
+      ],
+      "followUpLabel": "Story Update",
+      "threadId": "i-wore-google-s-trendy-new-ai-glasses-for-a-week",
+      "simplerExplanation": "Google is playing a little catch-up here."
+    },
+    {
+      "id": "apple-ceo-john-ternus-says-he-uses-ai-many-times-a-day-and-n",
+      "headline": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-14T17:37:01+00:00",
+      "fetchedAt": "2026-12-14T22:11:40.133210+00:00",
+      "quickScoop": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he\u2026",
+      "summary": [
+        "But in an interview on the OMR Podcast, Ternus defended Apple's AI strategy and said he\u2026",
+        "Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "termOfTheDayCandidateIds": [],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-14",
+    "digestDate": "2026-12-14",
+    "question": "Which of these is the best definition of \"Robotics\"?",
+    "choices": [
+      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world.",
+      "A large, general-purpose AI model trained on broad data, which can then be adapted or fine-tuned for many different specific tasks.",
+      "The amount of text an AI model can consider at one time when generating a response, measured in tokens.",
+      "A type of AI trained on huge amounts of text so it can understand and generate human-like language."
+    ],
+    "correctIndex": 0,
+    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
+    "sourceTermId": "robotics"
+  },
+  "dailyActivity": {
+    "id": "pressure-test-an-idea",
+    "title": "Pressure-test an idea before committing to it",
+    "learningObjective": "How to find holes in your own plan before others do.",
+    "tryThis": "Here's my plan: [describe it]. Play devil's advocate and give me the 3 strongest objections someone might raise.",
+    "whyItWorks": "It's much easier to fix a weak plan when you find the objections yourself, in private, ahead of time.",
+    "category": "work"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-14/0.mp3",
+    "data/audio/2026-12-14/1.mp3",
+    "data/audio/2026-12-14/2.mp3",
+    "data/audio/2026-12-14/3.mp3",
+    "data/audio/2026-12-14/4.mp3",
+    "data/audio/2026-12-14/5.mp3",
+    "data/audio/2026-12-14/6.mp3"
+  ]
+}
