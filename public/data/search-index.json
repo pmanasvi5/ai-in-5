@@ -1526,5 +1526,99 @@
     "category": "Business & Work",
     "keyTerms": [],
     "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+  },
+  {
+    "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
+    "digestDate": "2026-12-16",
+    "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+  },
+  {
+    "id": "making-data-security-an-advantage-in-the-ai-era",
+    "digestDate": "2026-12-16",
+    "headline": "Making data security an advantage in the AI era",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+  },
+  {
+    "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development",
+    "digestDate": "2026-12-16",
+    "headline": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+  },
+  {
+    "id": "modernizing-enterprise-infrastructure-for-ai",
+    "digestDate": "2026-12-16",
+    "headline": "Modernizing enterprise infrastructure for AI",
+    "source": "MIT Technology Review",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+  },
+  {
+    "id": "introducing-ai-work",
+    "digestDate": "2026-12-16",
+    "headline": "Introducing AI @ Work",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+  },
+  {
+    "id": "bots-have-taken-over-the-internet-the-data-confirms-it",
+    "digestDate": "2026-12-16",
+    "headline": "Bots have taken over the internet. The data confirms it",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+  },
+  {
+    "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom",
+    "digestDate": "2026-12-16",
+    "headline": "The Download: Teaching robots to move and the AI clone economy",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+  },
+  {
+    "id": "chatgpt-s-skydive-is-a-wild-vision-of-the-ai-computer-future",
+    "digestDate": "2026-12-16",
+    "headline": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
+  },
+  {
+    "id": "ai-shopping-is-glitchy-messy-and-maybe-great-for-business",
+    "digestDate": "2026-12-16",
+    "headline": "AI shopping is glitchy, messy, and maybe great for business",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
+  },
+  {
+    "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
+    "digestDate": "2026-12-16",
+    "headline": "AI taught robots to think. Now they need to learn to move.",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
   }
 ]

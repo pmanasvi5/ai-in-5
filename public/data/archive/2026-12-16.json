@@ -1,0 +1,254 @@
+{
+  "digestDate": "2026-12-16",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-16T15:52:59.080863+00:00",
+  "lastSuccessfulUpdate": "2026-12-16T15:52:59.080871+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
+      "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T14:10:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.293179+00:00",
+      "quickScoop": "Bots have taken over the internet. The data confirms it.",
+      "summary": [
+        "The internet has never been busier, but at the same time it feels awfully lonely out\u2026",
+        "That might be because bots now outnumber humans for the first time.",
+        "That\u2019s the headline finding from Cloudflare\u2019s latest yearly review, a kind of Spotify Wrapped for the\u2026",
+        "It also shows that AI training has overtaken search engines as the driving force behind this\u2026",
+        "But the primacy of the internet\u2019s bot army is just one of its findings."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The data confirms it."
+    },
+    {
+      "id": "making-data-security-an-advantage-in-the-ai-era",
+      "headline": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.294463+00:00",
+      "quickScoop": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge\u2026",
+      "summary": [
+        "The tension is already having an impact.",
+        "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part\u2026",
+        "For businesses, the answer may lie in rethinking the role of data security.",
+        "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into\u2026",
+        "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data."
+    },
+    {
+      "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development",
+      "headline": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-16T13:13:06+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.060279+00:00",
+      "quickScoop": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.",
+      "summary": [
+        "The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies\u2026",
+        "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "modernizing-enterprise-infrastructure-for-ai",
+      "headline": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-16T13:30:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.293600+00:00",
+      "quickScoop": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+      "summary": [
+        "But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems\u2026",
+        "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they\u2019ve\u2026",
+        "DOWNLOAD THE REPORT This trajectory is happening for a few reasons.",
+        "AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences.",
+        "Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "For 15 years, cloud-first was the prevailing approach for enterprise IT."
+    },
+    {
+      "id": "introducing-ai-work",
+      "headline": "Introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T10:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.294630+00:00",
+      "quickScoop": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI.",
+      "summary": [
+        "Our journalism has dug into how the technology is being developed, who is building it, how\u2026",
+        "Starting in January, we\u2019re taking that coverage in a new direction, to help our audience incorporate\u2026",
+        "AI @ Work will bring you stories from the edge of business transformation.",
+        "We\u2019ll talk to leaders who have successfully integrated new AI technologies into their workplace.",
+        "You\u2019ll find case studies, explainers, and advice designed to ground you in your decision-making."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "In recent years that has meant we have concentrated much of our attention on AI."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "bots-have-taken-over-the-internet-the-data-confirms-it",
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.293490+00:00",
+      "quickScoop": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+      "summary": [
+        "That\u2019s the headline finding from the latest yearly review pulled together by the global internet company\u2026",
+        "Cloudflare operates one of the world\u2019s largest content delivery networks, and its position between web users\u2026",
+        "The primacy of the internet\u2019s bot army is just one of the review\u2019s findings about how\u2026",
+        "Read on to find out which viral trends really did go global, and what one thing\u2026",
+        "Send in the bots Cloudflare first revealed over the summer that, according to its own bot\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "That might be because bots now outnumber humans for the first time."
+    },
+    {
+      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom",
+      "headline": "The Download: Teaching robots to move and the AI clone economy",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-15T13:10:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.295007+00:00",
+      "quickScoop": "AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today\u2019s robots are great at planning, but they fail to execute these\u2026",
+      "summary": [
+        "To make progress in execution, most of the field has turned to imitation.",
+        "This means learning from a person who steers the robot through a task for many hours\u2026",
+        "I don\u2019t think it\u2019s enough to get us there.",
+        "Imitation teaches neither the speed nor the ability to recover from failure that real work requires.",
+        "Those come only from practice, which means reinforcement learning in simulation."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "robotics"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "AI taught robots to think."
+    },
+    {
+      "id": "chatgpt-s-skydive-is-a-wild-vision-of-the-ai-computer-future",
+      "headline": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.060330+00:00",
+      "quickScoop": "Skydive is a good listener. I'm usually averse to talking to technology when a reasonable alternative exists.",
+      "summary": [
+        "But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
+        "It's quick and almost eerie how good it is - and best of all, it's a\u2026",
+        "Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now.",
+        "You need a Pro account ($100 per month) or higher to access it, and need to\u2026",
+        "It'll also need access your microphone."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Skydive is a good listener."
+    },
+    {
+      "id": "ai-shopping-is-glitchy-messy-and-maybe-great-for-business",
+      "headline": "AI shopping is glitchy, messy, and maybe great for business",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T12:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.060373+00:00",
+      "quickScoop": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected\u2026",
+      "summary": [
+        "Until then, grocery shopping as we understand it was typically done by a store clerk, who\u2026",
+        "It seems obvious now, but at the time it was revolutionary.",
+        "Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store, the change\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee."
+    },
+    {
+      "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "category": "New Models",
+      "publishedAt": "2026-12-15T08:24:23+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.295358+00:00",
+      "quickScoop": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
+      "summary": [
+        "Each job has to be practiced on the robot\u2019s own body.",
+        "To understand why, look at the two types of thinking we employ, as described by the\u2026",
+        "System 2 is slow and thoughtful, while System 1 is fast and reactive.",
+        "Consider the task of setting a dinner table.",
+        "System 2 helps us plan out where all the plates and cutlery need to go."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough."
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "artificial-intelligence",
+    "robotics"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-16",
+    "digestDate": "2026-12-16",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
+    "choices": [
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
+      "The amount of text an AI model can consider at one time when generating a response, measured in tokens."
+    ],
+    "correctIndex": 1,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
+  },
+  "dailyActivity": {
+    "id": "creative-writing-warmup",
+    "title": "Warm up a stuck creative project",
+    "learningObjective": "How to use AI as a brainstorming partner, not a ghostwriter.",
+    "tryThis": "I'm stuck on [story/project]. Ask me 5 questions about it that might help me figure out what happens next.",
+    "whyItWorks": "Being asked good questions often unlocks ideas faster than being handed an answer outright.",
+    "category": "creative"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-16/0.mp3",
+    "data/audio/2026-12-16/1.mp3",
+    "data/audio/2026-12-16/2.mp3",
+    "data/audio/2026-12-16/3.mp3",
+    "data/audio/2026-12-16/4.mp3",
+    "data/audio/2026-12-16/5.mp3",
+    "data/audio/2026-12-16/6.mp3"
+  ]
+}

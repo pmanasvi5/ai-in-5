@@ -1,10 +1,136 @@
 {
-  "digestDate": "2026-12-15",
+  "digestDate": "2026-12-16",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-16T00:58:33.612769+00:00",
-  "lastSuccessfulUpdate": "2026-12-16T00:58:33.612777+00:00",
+  "generatedAt": "2026-12-16T15:52:59.080863+00:00",
+  "lastSuccessfulUpdate": "2026-12-16T15:52:59.080871+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
+      "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T14:10:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.293179+00:00",
+      "quickScoop": "Bots have taken over the internet. The data confirms it.",
+      "summary": [
+        "The internet has never been busier, but at the same time it feels awfully lonely out\u2026",
+        "That might be because bots now outnumber humans for the first time.",
+        "That\u2019s the headline finding from Cloudflare\u2019s latest yearly review, a kind of Spotify Wrapped for the\u2026",
+        "It also shows that AI training has overtaken search engines as the driving force behind this\u2026",
+        "But the primacy of the internet\u2019s bot army is just one of its findings."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The data confirms it."
+    },
+    {
+      "id": "making-data-security-an-advantage-in-the-ai-era",
+      "headline": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.294463+00:00",
+      "quickScoop": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge\u2026",
+      "summary": [
+        "The tension is already having an impact.",
+        "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part\u2026",
+        "For businesses, the answer may lie in rethinking the role of data security.",
+        "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into\u2026",
+        "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data."
+    },
+    {
+      "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development",
+      "headline": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-16T13:13:06+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.060279+00:00",
+      "quickScoop": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.",
+      "summary": [
+        "The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies\u2026",
+        "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "modernizing-enterprise-infrastructure-for-ai",
+      "headline": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-16T13:30:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.293600+00:00",
+      "quickScoop": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+      "summary": [
+        "But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems\u2026",
+        "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they\u2019ve\u2026",
+        "DOWNLOAD THE REPORT This trajectory is happening for a few reasons.",
+        "AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences.",
+        "Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "For 15 years, cloud-first was the prevailing approach for enterprise IT."
+    },
+    {
+      "id": "introducing-ai-work",
+      "headline": "Introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T10:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.294630+00:00",
+      "quickScoop": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI.",
+      "summary": [
+        "Our journalism has dug into how the technology is being developed, who is building it, how\u2026",
+        "Starting in January, we\u2019re taking that coverage in a new direction, to help our audience incorporate\u2026",
+        "AI @ Work will bring you stories from the edge of business transformation.",
+        "We\u2019ll talk to leaders who have successfully integrated new AI technologies into their workplace.",
+        "You\u2019ll find case studies, explainers, and advice designed to ground you in your decision-making."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "In recent years that has meant we have concentrated much of our attention on AI."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "bots-have-taken-over-the-internet-the-data-confirms-it",
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.293490+00:00",
+      "quickScoop": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+      "summary": [
+        "That\u2019s the headline finding from the latest yearly review pulled together by the global internet company\u2026",
+        "Cloudflare operates one of the world\u2019s largest content delivery networks, and its position between web users\u2026",
+        "The primacy of the internet\u2019s bot army is just one of the review\u2019s findings about how\u2026",
+        "Read on to find out which viral trends really did go global, and what one thing\u2026",
+        "Send in the bots Cloudflare first revealed over the summer that, according to its own bot\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "That might be because bots now outnumber humans for the first time."
+    },
     {
       "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom",
       "headline": "The Download: Teaching robots to move and the AI clone economy",
@@ -12,7 +138,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-15T13:10:00+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.719130+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.295007+00:00",
       "quickScoop": "AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today\u2019s robots are great at planning, but they fail to execute these\u2026",
       "summary": [
         "To make progress in execution, most of the field has turned to imitation.",
@@ -29,13 +155,53 @@
       "simplerExplanation": "AI taught robots to think."
     },
     {
+      "id": "chatgpt-s-skydive-is-a-wild-vision-of-the-ai-computer-future",
+      "headline": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.060330+00:00",
+      "quickScoop": "Skydive is a good listener. I'm usually averse to talking to technology when a reasonable alternative exists.",
+      "summary": [
+        "But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance.",
+        "It's quick and almost eerie how good it is - and best of all, it's a\u2026",
+        "Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now.",
+        "You need a Pro account ($100 per month) or higher to access it, and need to\u2026",
+        "It'll also need access your microphone."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Skydive is a good listener."
+    },
+    {
+      "id": "ai-shopping-is-glitchy-messy-and-maybe-great-for-business",
+      "headline": "AI shopping is glitchy, messy, and maybe great for business",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T12:00:00+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.060373+00:00",
+      "quickScoop": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected\u2026",
+      "summary": [
+        "Until then, grocery shopping as we understand it was typically done by a store clerk, who\u2026",
+        "It seems obvious now, but at the time it was revolutionary.",
+        "Tolbert writes in the book Beyond Piggly Wiggly: Inventing the American Self-Service Grocery Store, the change\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee."
+    },
+    {
       "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
       "headline": "AI taught robots to think. Now they need to learn to move.",
       "source": "MIT Technology Review",
       "originalUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "category": "New Models",
       "publishedAt": "2026-12-15T08:24:23+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.719608+00:00",
+      "fetchedAt": "2026-12-16T15:52:44.295358+00:00",
       "quickScoop": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
       "summary": [
         "Each job has to be practiced on the robot\u2019s own body.",
@@ -48,218 +214,41 @@
       "keyTerms": [],
       "readingTimeMinutes": 3,
       "simplerExplanation": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough."
-    },
-    {
-      "id": "the-new-york-times-reaches-ai-licensing-deal-with-google",
-      "headline": "The New York Times reaches AI licensing deal with Google",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-15T21:09:49+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.464869+00:00",
-      "quickScoop": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts\u2026",
-      "summary": [
-        "This marks the second AI licensing agreement for the NYT, which reached an AI content and\u2026",
-        "It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies'\u2026",
-        "In October, Google announced that its News AI pilot pr..."
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday."
-    },
-    {
-      "id": "public-s-new-trading-platform-is-built-around-ai",
-      "headline": "Public\u2019s new trading platform is built around AI",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-15T16:03:16+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.465207+00:00",
-      "quickScoop": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as\u2026",
-      "summary": [
-        "In an example shared by Public, traders could ask its AI assistant to \"create a live\u2026",
-        "The update comes as digital trading platforms make a push for AI trading tools, with Public\u2026"
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in."
-    },
-    {
-      "id": "ai-is-getting-smarter-and-better-at-hiding-what-it-s-up-to",
-      "headline": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "category": "New Models",
-      "publishedAt": "2026-12-15T19:00:00+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.464927+00:00",
-      "quickScoop": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI\u2026",
-      "summary": [
-        "The organization evaluated 13 AI models as agents and 27 as monitors.",
-        "It asked the agents to perform a main job and a side task that they were\u2026",
-        "At the same time, METR only told the monitors about the main task and asked them\u2026",
-        "In one test, METR gave an A..."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [
-        "ai-safety"
-      ],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions."
-    }
-  ],
-  "moreStories": [
-    {
-      "id": "muse-ai-now-has-a-windows-app",
-      "headline": "Muse AI now has a Windows app",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "category": "New Models",
-      "publishedAt": "2026-12-15T18:46:25+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.464986+00:00",
-      "quickScoop": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and\u2026",
-      "summary": [
-        "You can give the app permissions to use your PC, though they're optional.",
-        "Muse is a hit for Meta, with the company saying in October that more..."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [
-        "ai-agent"
-      ],
-      "readingTimeMinutes": 2,
-      "previousMentions": [
-        {
-          "date": "2026-12-01",
-          "headline": "Muse Charm launches this week, and it\u2019s going on sale today",
-          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
-        }
-      ],
-      "followUpLabel": "New Development",
-      "threadId": "muse-charm-launches-this-week-and-it-s-going-on-sale-today",
-      "simplerExplanation": "Meta initially promised in October that the Muse app for Windows was on the way, and\u2026"
-    },
-    {
-      "id": "wikimedia-says-its-hardware-costs-have-tripled-and-ai-bot-tr",
-      "headline": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-15T16:46:04+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.465099+00:00",
-      "quickScoop": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
-      "summary": [
-        "Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous\u2026",
-        "Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the\u2026",
-        "This has had a significant impact on the Foundation's budgeting - investment in the technology behind\u2026"
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app",
-      "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "category": "New Models",
-      "publishedAt": "2026-12-15T16:30:00+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.465153+00:00",
-      "quickScoop": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to\u2026",
-      "summary": [
-        "Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023\u2026",
-        "Now it's launching to the public in beta.",
-        "In an interview with The Verg..."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "previousMentions": [
-        {
-          "date": "2026-12-12",
-          "headline": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-        }
-      ],
-      "followUpLabel": "New Development",
-      "threadId": "the-homeview-s-first-big-update-lets-you-chat-with-ai-assist",
-      "simplerExplanation": "Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to\u2026"
-    },
-    {
-      "id": "the-download-ai-clones-of-doctors-and-not-quite-breakthrough",
-      "headline": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "category": "Research",
-      "publishedAt": "2026-12-14T13:10:00+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.720426+00:00",
-      "quickScoop": "Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
-      "summary": [
-        "But a wave of startups is betting pharma will try a cheaper and faster approach: paying\u2026",
-        "The clones are trained on interviews with real doctors.",
-        "Drug companies can then pay to poll them on everything from their preferred cancer treatments to\u2026",
-        "One startup, Brox, charges $2 million a year for its highest tier of access to clones.",
-        "The question is whether the clones capture the individual people\u2019s views faithfully enough to predict how\u2026"
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3
-    },
-    {
-      "id": "doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of",
-      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "category": "Business & Work",
-      "publishedAt": "2026-12-14T10:00:00+00:00",
-      "fetchedAt": "2026-12-16T00:58:18.720949+00:00",
-      "quickScoop": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to\u2026",
-      "summary": [
-        "The startups interview doctors in various specialties to learn how they make decisions, like how they\u2026",
-        "They use those answers to train AI models designed to respond just as each individual doctor\u2026",
-        "Pharma companies can then pay to poll the clones, which are less expensive and more accessible\u2026",
-        "It\u2019s part of a burgeoning industry built around using AI to simulate populations and individuals for\u2026",
-        "The question is whether the clones capture the views of individual people faithfully enough to predict\u2026"
-      ],
-      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3
     }
   ],
   "termOfTheDayCandidateIds": [
-    "robotics",
-    "ai-safety",
-    "ai-agent"
+    "artificial-intelligence",
+    "robotics"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-15",
-    "digestDate": "2026-12-15",
-    "question": "Which of these is the best definition of \"Robotics\"?",
+    "id": "challenge-2026-12-16",
+    "digestDate": "2026-12-16",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
     "choices": [
-      "The amount of text an AI model can consider at one time when generating a response, measured in tokens.",
-      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world.",
-      "AI models or tools whose underlying code or weights are shared publicly, so anyone can inspect, use, or build on them.",
-      "AI systems designed to take actions and make decisions on their own, with little or no step-by-step human guidance."
+      "An AI technique that determines whether a piece of text expresses a positive, negative, or neutral feeling.",
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
+      "The amount of text an AI model can consider at one time when generating a response, measured in tokens."
     ],
     "correctIndex": 1,
-    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
-    "sourceTermId": "robotics"
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
   },
   "dailyActivity": {
-    "id": "generate-practice-questions",
-    "title": "Create your own practice test",
-    "learningObjective": "How to generate targeted practice material for an exam.",
-    "tryThis": "Based on these topics I need to study: [list them], write 5 practice questions at a moderate difficulty, with an answer key.",
-    "whyItWorks": "Practice testing is one of the most effective study techniques, and AI can generate unlimited fresh questions.",
-    "category": "school"
+    "id": "creative-writing-warmup",
+    "title": "Warm up a stuck creative project",
+    "learningObjective": "How to use AI as a brainstorming partner, not a ghostwriter.",
+    "tryThis": "I'm stuck on [story/project]. Ask me 5 questions about it that might help me figure out what happens next.",
+    "whyItWorks": "Being asked good questions often unlocks ideas faster than being handed an answer outright.",
+    "category": "creative"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-15/0.mp3",
-    "data/audio/2026-12-15/1.mp3",
-    "data/audio/2026-12-15/2.mp3",
-    "data/audio/2026-12-15/3.mp3",
-    "data/audio/2026-12-15/4.mp3",
-    "data/audio/2026-12-15/5.mp3",
-    "data/audio/2026-12-15/6.mp3"
+    "data/audio/2026-12-16/0.mp3",
+    "data/audio/2026-12-16/1.mp3",
+    "data/audio/2026-12-16/2.mp3",
+    "data/audio/2026-12-16/3.mp3",
+    "data/audio/2026-12-16/4.mp3",
+    "data/audio/2026-12-16/5.mp3",
+    "data/audio/2026-12-16/6.mp3"
   ]
 }
