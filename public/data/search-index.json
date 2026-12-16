@@ -1430,5 +1430,101 @@
     "category": "Tools & Apps",
     "keyTerms": [],
     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
+  },
+  {
+    "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom",
+    "digestDate": "2026-12-15",
+    "headline": "The Download: Teaching robots to move and the AI clone economy",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "robotics"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+  },
+  {
+    "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
+    "digestDate": "2026-12-15",
+    "headline": "AI taught robots to think. Now they need to learn to move.",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+  },
+  {
+    "id": "the-new-york-times-reaches-ai-licensing-deal-with-google",
+    "digestDate": "2026-12-15",
+    "headline": "The New York Times reaches AI licensing deal with Google",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+  },
+  {
+    "id": "public-s-new-trading-platform-is-built-around-ai",
+    "digestDate": "2026-12-15",
+    "headline": "Public\u2019s new trading platform is built around AI",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+  },
+  {
+    "id": "ai-is-getting-smarter-and-better-at-hiding-what-it-s-up-to",
+    "digestDate": "2026-12-15",
+    "headline": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-safety"
+    ],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+  },
+  {
+    "id": "muse-ai-now-has-a-windows-app",
+    "digestDate": "2026-12-15",
+    "headline": "Muse AI now has a Windows app",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-agent"
+    ],
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+  },
+  {
+    "id": "wikimedia-says-its-hardware-costs-have-tripled-and-ai-bot-tr",
+    "digestDate": "2026-12-15",
+    "headline": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
+  },
+  {
+    "id": "former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app",
+    "digestDate": "2026-12-15",
+    "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+  },
+  {
+    "id": "the-download-ai-clones-of-doctors-and-not-quite-breakthrough",
+    "digestDate": "2026-12-15",
+    "headline": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+  },
+  {
+    "id": "doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of",
+    "digestDate": "2026-12-15",
+    "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "source": "MIT Technology Review",
+    "category": "Business & Work",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
   }
 ]

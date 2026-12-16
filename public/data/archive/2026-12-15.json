@@ -1,0 +1,265 @@
+{
+  "digestDate": "2026-12-15",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-16T00:58:33.612769+00:00",
+  "lastSuccessfulUpdate": "2026-12-16T00:58:33.612777+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-teaching-robots-to-move-and-the-ai-clone-econom",
+      "headline": "The Download: Teaching robots to move and the AI clone economy",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-15T13:10:00+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.719130+00:00",
+      "quickScoop": "AI taught robots to think. Now they need to learn to move. \u2014Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today\u2019s robots are great at planning, but they fail to execute these\u2026",
+      "summary": [
+        "To make progress in execution, most of the field has turned to imitation.",
+        "This means learning from a person who steers the robot through a task for many hours\u2026",
+        "I don\u2019t think it\u2019s enough to get us there.",
+        "Imitation teaches neither the speed nor the ability to recover from failure that real work requires.",
+        "Those come only from practice, which means reinforcement learning in simulation."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "robotics"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "AI taught robots to think."
+    },
+    {
+      "id": "ai-taught-robots-to-think-now-they-need-to-learn-to-move",
+      "headline": "AI taught robots to think. Now they need to learn to move.",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "category": "New Models",
+      "publishedAt": "2026-12-15T08:24:23+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.719608+00:00",
+      "quickScoop": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person.",
+      "summary": [
+        "Each job has to be practiced on the robot\u2019s own body.",
+        "To understand why, look at the two types of thinking we employ, as described by the\u2026",
+        "System 2 is slow and thoughtful, while System 1 is fast and reactive.",
+        "Consider the task of setting a dinner table.",
+        "System 2 helps us plan out where all the plates and cutlery need to go."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Today\u2019s robots are great at planning, but they fail to execute these plans reliably or fast enough."
+    },
+    {
+      "id": "the-new-york-times-reaches-ai-licensing-deal-with-google",
+      "headline": "The New York Times reaches AI licensing deal with Google",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-15T21:09:49+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.464869+00:00",
+      "quickScoop": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT 's articles, as well as include summaries and excerpts\u2026",
+      "summary": [
+        "This marks the second AI licensing agreement for the NYT, which reached an AI content and\u2026",
+        "It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity, and SpaceX, claiming the companies'\u2026",
+        "In October, Google announced that its News AI pilot pr..."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday."
+    },
+    {
+      "id": "public-s-new-trading-platform-is-built-around-ai",
+      "headline": "Public\u2019s new trading platform is built around AI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-15T16:03:16+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.465207+00:00",
+      "quickScoop": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as\u2026",
+      "summary": [
+        "In an example shared by Public, traders could ask its AI assistant to \"create a live\u2026",
+        "The update comes as digital trading platforms make a push for AI trading tools, with Public\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in."
+    },
+    {
+      "id": "ai-is-getting-smarter-and-better-at-hiding-what-it-s-up-to",
+      "headline": "AI is getting smarter \u2014 and better at hiding what it\u2019s up to",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "category": "New Models",
+      "publishedAt": "2026-12-15T19:00:00+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.464927+00:00",
+      "quickScoop": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI\u2026",
+      "summary": [
+        "The organization evaluated 13 AI models as agents and 27 as monitors.",
+        "It asked the agents to perform a main job and a side task that they were\u2026",
+        "At the same time, METR only told the monitors about the main task and asked them\u2026",
+        "In one test, METR gave an A..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-safety"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "muse-ai-now-has-a-windows-app",
+      "headline": "Muse AI now has a Windows app",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "category": "New Models",
+      "publishedAt": "2026-12-15T18:46:25+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.464986+00:00",
+      "quickScoop": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and\u2026",
+      "summary": [
+        "You can give the app permissions to use your PC, though they're optional.",
+        "Muse is a hit for Meta, with the company saying in October that more..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-agent"
+      ],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-01",
+          "headline": "Muse Charm launches this week, and it\u2019s going on sale today",
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+        }
+      ],
+      "followUpLabel": "New Development",
+      "threadId": "muse-charm-launches-this-week-and-it-s-going-on-sale-today",
+      "simplerExplanation": "Meta initially promised in October that the Muse app for Windows was on the way, and\u2026"
+    },
+    {
+      "id": "wikimedia-says-its-hardware-costs-have-tripled-and-ai-bot-tr",
+      "headline": "Wikimedia says its hardware costs have \u2018tripled,\u2019 and AI bot traffic isn\u2019t helping",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-15T16:46:04+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.465099+00:00",
+      "quickScoop": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
+      "summary": [
+        "Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous\u2026",
+        "Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the\u2026",
+        "This has had a significant impact on the Foundation's budgeting - investment in the technology behind\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app",
+      "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "category": "New Models",
+      "publishedAt": "2026-12-15T16:30:00+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.465153+00:00",
+      "quickScoop": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to\u2026",
+      "summary": [
+        "Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023\u2026",
+        "Now it's launching to the public in beta.",
+        "In an interview with The Verg..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-12",
+          "headline": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+        }
+      ],
+      "followUpLabel": "New Development",
+      "threadId": "the-homeview-s-first-big-update-lets-you-chat-with-ai-assist",
+      "simplerExplanation": "Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to\u2026"
+    },
+    {
+      "id": "the-download-ai-clones-of-doctors-and-not-quite-breakthrough",
+      "headline": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+      "category": "Research",
+      "publishedAt": "2026-12-14T13:10:00+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.720426+00:00",
+      "quickScoop": "Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research.",
+      "summary": [
+        "But a wave of startups is betting pharma will try a cheaper and faster approach: paying\u2026",
+        "The clones are trained on interviews with real doctors.",
+        "Drug companies can then pay to poll them on everything from their preferred cancer treatments to\u2026",
+        "One startup, Brox, charges $2 million a year for its highest tier of access to clones.",
+        "The question is whether the clones capture the individual people\u2019s views faithfully enough to predict how\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of",
+      "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "category": "Business & Work",
+      "publishedAt": "2026-12-14T10:00:00+00:00",
+      "fetchedAt": "2026-12-16T00:58:18.720949+00:00",
+      "quickScoop": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they\u2019ll try a cheaper and faster approach: paying to\u2026",
+      "summary": [
+        "The startups interview doctors in various specialties to learn how they make decisions, like how they\u2026",
+        "They use those answers to train AI models designed to respond just as each individual doctor\u2026",
+        "Pharma companies can then pay to poll the clones, which are less expensive and more accessible\u2026",
+        "It\u2019s part of a burgeoning industry built around using AI to simulate populations and individuals for\u2026",
+        "The question is whether the clones capture the views of individual people faithfully enough to predict\u2026"
+      ],
+      "whyItMatters": "Changes like this can ripple into jobs, hiring, and how companies operate, even outside tech.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "robotics",
+    "ai-safety",
+    "ai-agent"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-15",
+    "digestDate": "2026-12-15",
+    "question": "Which of these is the best definition of \"Robotics\"?",
+    "choices": [
+      "The amount of text an AI model can consider at one time when generating a response, measured in tokens.",
+      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world.",
+      "AI models or tools whose underlying code or weights are shared publicly, so anyone can inspect, use, or build on them.",
+      "AI systems designed to take actions and make decisions on their own, with little or no step-by-step human guidance."
+    ],
+    "correctIndex": 1,
+    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
+    "sourceTermId": "robotics"
+  },
+  "dailyActivity": {
+    "id": "generate-practice-questions",
+    "title": "Create your own practice test",
+    "learningObjective": "How to generate targeted practice material for an exam.",
+    "tryThis": "Based on these topics I need to study: [list them], write 5 practice questions at a moderate difficulty, with an answer key.",
+    "whyItWorks": "Practice testing is one of the most effective study techniques, and AI can generate unlimited fresh questions.",
+    "category": "school"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-15/0.mp3",
+    "data/audio/2026-12-15/1.mp3",
+    "data/audio/2026-12-15/2.mp3",
+    "data/audio/2026-12-15/3.mp3",
+    "data/audio/2026-12-15/4.mp3",
+    "data/audio/2026-12-15/5.mp3",
+    "data/audio/2026-12-15/6.mp3"
+  ]
+}
