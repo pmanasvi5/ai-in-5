@@ -1,0 +1,212 @@
+{
+  "digestDate": "2026-12-17",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-17T11:32:01.095946+00:00",
+  "lastSuccessfulUpdate": "2026-12-17T11:32:01.095956+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "these-10-charts-show-what-changed-in-ai-in-2026",
+      "headline": "These 10 charts show what changed in AI in 2026",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "category": "New Models",
+      "publishedAt": "2026-12-17T09:40:09+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.375168+00:00",
+      "quickScoop": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "summary": [
+        "At the same time, the AI boom continues to concentrate power among a handful of countries\u2026",
+        "AI is propping up the US economy and profoundly changing people\u2019s lives, yet the public has\u2026",
+        "Little wonder, then, that this year also saw a backlash pick up speed.",
+        "Here\u2019s what happened in AI in 2026, as captured in 10 charts.",
+        "Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "It\u2019s been a crazy year for AI."
+    },
+    {
+      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea",
+      "headline": "Why is the world so worried about China\u2019s control of rare earths?",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-17T11:00:00+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.374623+00:00",
+      "quickScoop": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence.",
+      "summary": [
+        "That\u2019s right, the international political order hinges in part on lanthanide metals\u2014did you have that on\u2026",
+        "China has built a dominant processing and refining industry, essentially controlling the market for many of\u2026",
+        "And now, the country has slowed exports of rare earths, new restrictions are set to kick\u2026",
+        "Let\u2019s dig into what\u2019s at stake in the current fight.",
+        "China\u2019s dominance in critical minerals can\u2019t be overstated."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
+      "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T14:10:00+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.375562+00:00",
+      "quickScoop": "Bots have taken over the internet. The data confirms it.",
+      "summary": [
+        "The internet has never been busier, but at the same time it feels awfully lonely out\u2026",
+        "That might be because bots now outnumber humans for the first time.",
+        "That\u2019s the headline finding from Cloudflare\u2019s latest yearly review, a kind of Spotify Wrapped for the\u2026",
+        "It also shows that AI training has overtaken search engines as the driving force behind this\u2026",
+        "But the primacy of the internet\u2019s bot army is just one of its findings."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The data confirms it."
+    },
+    {
+      "id": "making-data-security-an-advantage-in-the-ai-era",
+      "headline": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.376748+00:00",
+      "quickScoop": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge\u2026",
+      "summary": [
+        "The tension is already having an impact.",
+        "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part\u2026",
+        "For businesses, the answer may lie in rethinking the role of data security.",
+        "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into\u2026",
+        "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data."
+    },
+    {
+      "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development",
+      "headline": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-16T13:13:06+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.193144+00:00",
+      "quickScoop": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.",
+      "summary": [
+        "The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies\u2026",
+        "The attorneys general of New Mexico, Rhode Island, Kentucky, and New Hampshire filed the lawsuit in\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "modernizing-enterprise-infrastructure-for-ai",
+      "headline": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-16T13:30:00+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.375938+00:00",
+      "quickScoop": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception.",
+      "summary": [
+        "But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems\u2026",
+        "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they\u2019ve\u2026",
+        "DOWNLOAD THE REPORT This trajectory is happening for a few reasons.",
+        "AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences.",
+        "Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "For 15 years, cloud-first was the prevailing approach for enterprise IT."
+    },
+    {
+      "id": "introducing-ai-work",
+      "headline": "Introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T10:00:00+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.376900+00:00",
+      "quickScoop": "For more than 125 years, we\u2019ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI.",
+      "summary": [
+        "Our journalism has dug into how the technology is being developed, who is building it, how\u2026",
+        "Starting in January, we\u2019re taking that coverage in a new direction, to help our audience incorporate\u2026",
+        "AI @ Work will bring you stories from the edge of business transformation.",
+        "We\u2019ll talk to leaders who have successfully integrated new AI technologies into their workplace.",
+        "You\u2019ll find case studies, explainers, and advice designed to ground you in your decision-making."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "In recent years that has meant we have concentrated much of our attention on AI."
+    },
+    {
+      "id": "bots-have-taken-over-the-internet-the-data-confirms-it",
+      "headline": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "category": "New Models",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "fetchedAt": "2026-12-17T11:31:50.375840+00:00",
+      "quickScoop": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+      "summary": [
+        "That\u2019s the headline finding from the latest yearly review pulled together by the global internet company\u2026",
+        "Cloudflare operates one of the world\u2019s largest content delivery networks, and its position between web users\u2026",
+        "The primacy of the internet\u2019s bot army is just one of the review\u2019s findings about how\u2026",
+        "Read on to find out which viral trends really did go global, and what one thing\u2026",
+        "Send in the bots Cloudflare first revealed over the summer that, according to its own bot\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "That might be because bots now outnumber humans for the first time."
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "artificial-intelligence"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-17",
+    "digestDate": "2026-12-17",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
+    "choices": [
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
+      "The branch of AI focused on helping computers understand, interpret, and generate human language.",
+      "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions.",
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions."
+    ],
+    "correctIndex": 3,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
+  },
+  "dailyActivity": {
+    "id": "simplify-legal-or-technical-text",
+    "title": "Translate confusing fine print into plain English",
+    "learningObjective": "How to understand terms, contracts, or technical text before agreeing to them.",
+    "tryThis": "Explain what this actually means for me in plain English, and flag anything that seems like it could matter: [paste text].",
+    "whyItWorks": "Dense legal or technical language is often simpler than it looks once it's restated plainly \u2014 just don't skip reading it entirely.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-17/0.mp3",
+    "data/audio/2026-12-17/1.mp3",
+    "data/audio/2026-12-17/2.mp3",
+    "data/audio/2026-12-17/3.mp3",
+    "data/audio/2026-12-17/4.mp3",
+    "data/audio/2026-12-17/5.mp3",
+    "data/audio/2026-12-17/6.mp3"
+  ]
+}

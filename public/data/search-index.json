@@ -1620,5 +1620,81 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+  },
+  {
+    "id": "these-10-charts-show-what-changed-in-ai-in-2026",
+    "digestDate": "2026-12-17",
+    "headline": "These 10 charts show what changed in AI in 2026",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+  },
+  {
+    "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea",
+    "digestDate": "2026-12-17",
+    "headline": "Why is the world so worried about China\u2019s control of rare earths?",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+  },
+  {
+    "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
+    "digestDate": "2026-12-17",
+    "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
+  },
+  {
+    "id": "making-data-security-an-advantage-in-the-ai-era",
+    "digestDate": "2026-12-17",
+    "headline": "Making data security an advantage in the AI era",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+  },
+  {
+    "id": "states-sue-ai-giants-to-halt-ultrahazardous-ai-development",
+    "digestDate": "2026-12-17",
+    "headline": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+  },
+  {
+    "id": "modernizing-enterprise-infrastructure-for-ai",
+    "digestDate": "2026-12-17",
+    "headline": "Modernizing enterprise infrastructure for AI",
+    "source": "MIT Technology Review",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+  },
+  {
+    "id": "introducing-ai-work",
+    "digestDate": "2026-12-17",
+    "headline": "Introducing AI @ Work",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+  },
+  {
+    "id": "bots-have-taken-over-the-internet-the-data-confirms-it",
+    "digestDate": "2026-12-17",
+    "headline": "Bots have taken over the internet. The data confirms it",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
   }
 ]
