@@ -1,0 +1,255 @@
+{
+  "digestDate": "2026-12-18",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-18T11:03:28.530613+00:00",
+  "lastSuccessfulUpdate": "2026-12-18T11:03:28.530623+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-shocking-methane-math-of-the-data-center-development-boo",
+      "headline": "The shocking methane math of the data center development boom",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "category": "Company News",
+      "publishedAt": "2026-12-18T10:00:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.644980+00:00",
+      "quickScoop": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
+      "summary": [
+        "Developers of large data centers that are or were set to provide computing resources to Anthropic\u2026",
+        "That\u2019s according to the October figures from Cleanview, a market intelligence firm that tracks data center\u2026",
+        "Data centers powered by these engines can generate 70% more greenhouse gas pollution per megawatt-hour than\u2026",
+        "There\u2019s a growing list of proposals to use them, and if all those projects are built\u2026",
+        "Proposals that rely on reciprocating engines include one for the largest off-grid plant yet planned to\u2026"
+      ],
+      "whyItMatters": "Moves by major AI companies shape which products get built, funded, and widely adopted next.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-download-ai-s-year-in-10-charts-and-china-s-grip-on-rare",
+      "headline": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "category": "New Models",
+      "publishedAt": "2026-12-17T13:10:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.645968+00:00",
+      "quickScoop": "These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve\u2026",
+      "summary": [
+        "At the same time, the AI boom continues to concentrate power among a handful of countries\u2026",
+        "AI is propping up the US economy and profoundly changing people\u2019s lives, yet the public has\u2026",
+        "Little wonder, then, that this year also saw a backlash pick up speed.",
+        "Here are 10 charts capturing AI developments in 2026, from Nvidia\u2019s rollercoaster valuation to growing fears\u2026",
+        "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI."
+    },
+    {
+      "id": "signal-s-meredith-whittaker-warns-ai-could-end-private-messa",
+      "headline": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "category": "New Models",
+      "publishedAt": "2026-12-17T15:00:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.523556+00:00",
+      "quickScoop": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
+      "summary": [
+        "And until recently, her extensive work in both AI and secure messaging was relatively distinct.",
+        "That\u2019s all begun to change.",
+        "Four years ago, when Meredith was on the show, the biggest threat to encryption was governments\u2026",
+        "Now, it\u2019s frontier AI models, which are accessible to anyone with an internet connection and are\u2026",
+        "That data includes your credit card info, emails, calendar, and, yes, your Signal messages."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group."
+    },
+    {
+      "id": "these-10-charts-show-what-changed-in-ai-in-2026",
+      "headline": "These 10 charts show what changed in AI in 2026",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "category": "New Models",
+      "publishedAt": "2026-12-17T09:40:09+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.646909+00:00",
+      "quickScoop": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "summary": [
+        "At the same time, the AI boom continues to concentrate power among a handful of countries\u2026",
+        "AI is propping up the US economy and profoundly changing people\u2019s lives, yet the public has\u2026",
+        "Little wonder, then, that this year also saw a backlash pick up speed.",
+        "Here\u2019s what happened in AI in 2026, as captured in 10 charts.",
+        "Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "It\u2019s been a crazy year for AI."
+    },
+    {
+      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea",
+      "headline": "Why is the world so worried about China\u2019s control of rare earths?",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-17T11:00:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.646246+00:00",
+      "quickScoop": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence.",
+      "summary": [
+        "That\u2019s right, the international political order hinges in part on lanthanide metals\u2014did you have that on\u2026",
+        "China has built a dominant processing and refining industry, essentially controlling the market for many of\u2026",
+        "And now, the country has slowed exports of rare earths, new restrictions are set to kick\u2026",
+        "Let\u2019s dig into what\u2019s at stake in the current fight.",
+        "China\u2019s dominance in critical minerals can\u2019t be overstated."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "meta-s-massive-ai-data-center-is-putting-congress-new-permit",
+      "headline": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-18T02:01:55+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.519776+00:00",
+      "quickScoop": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to\u2026",
+      "summary": [
+        "The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether\u2026",
+        "Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa..."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants."
+    },
+    {
+      "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
+      "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T14:10:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.647354+00:00",
+      "quickScoop": "Bots have taken over the internet. The data confirms it.",
+      "summary": [
+        "The internet has never been busier, but at the same time it feels awfully lonely out\u2026",
+        "That might be because bots now outnumber humans for the first time.",
+        "That\u2019s the headline finding from Cloudflare\u2019s latest yearly review, a kind of Spotify Wrapped for the\u2026",
+        "It also shows that AI training has overtaken search engines as the driving force behind this\u2026",
+        "But the primacy of the internet\u2019s bot army is just one of its findings."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The data confirms it."
+    },
+    {
+      "id": "making-data-security-an-advantage-in-the-ai-era",
+      "headline": "Making data security an advantage in the AI era",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-16T13:00:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.648812+00:00",
+      "quickScoop": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge\u2026",
+      "summary": [
+        "The tension is already having an impact.",
+        "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part\u2026",
+        "For businesses, the answer may lie in rethinking the role of data security.",
+        "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into\u2026",
+        "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data."
+    },
+    {
+      "id": "congress-found-a-guy-they-re-madder-at-than-jensen-huang",
+      "headline": "Congress found a guy they\u2019re madder at than Jensen Huang",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-17T21:56:23+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.519839+00:00",
+      "quickScoop": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly\u2026",
+      "summary": [
+        "Senators on both sides of the aisle questioned his fitness for the job, told him he\u2026",
+        "Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy."
+    },
+    {
+      "id": "who-s-responsible-for-what-an-ai-agent-does-with-your-money",
+      "headline": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-17T13:30:00+00:00",
+      "fetchedAt": "2026-12-18T11:03:12.523637+00:00",
+      "quickScoop": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
+      "summary": [
+        "As users begin giving agents access to just about everything in their lives, institutions are adding\u2026",
+        "PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "ai-agent"
+      ],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "data-center",
+    "artificial-intelligence",
+    "ai-agent"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-18",
+    "digestDate": "2026-12-18",
+    "question": "Which of these is the best definition of \"AI Agent\"?",
+    "choices": [
+      "A specialized database that stores embeddings so an AI system can quickly search for the most similar pieces of information by meaning, not just exact text matches.",
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions.",
+      "A type of AI trained on huge amounts of text so it can understand and generate human-like language."
+    ],
+    "correctIndex": 2,
+    "explanation": "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions. AI agents can help people automate tasks that would otherwise require several manual steps.",
+    "sourceTermId": "ai-agent"
+  },
+  "dailyActivity": {
+    "id": "plan-a-study-schedule",
+    "title": "Plan a study schedule that actually fits your week",
+    "learningObjective": "How to turn a vague study goal into a concrete plan.",
+    "tryThis": "I have [exam/topic] in [X days] and about [Y hours] a week free. Break this into a day-by-day study plan with specific tasks.",
+    "whyItWorks": "AI is good at breaking a big, fuzzy goal into small, scheduled steps once you give it real constraints.",
+    "category": "school"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-18/0.mp3",
+    "data/audio/2026-12-18/1.mp3",
+    "data/audio/2026-12-18/2.mp3",
+    "data/audio/2026-12-18/3.mp3",
+    "data/audio/2026-12-18/4.mp3",
+    "data/audio/2026-12-18/5.mp3",
+    "data/audio/2026-12-18/6.mp3"
+  ]
+}
