@@ -1,0 +1,188 @@
+{
+  "digestDate": "2026-12-19",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-19T10:32:58.372567+00:00",
+  "lastSuccessfulUpdate": "2026-12-19T10:32:58.372575+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "the-download-changing-hollywood-s-longevity-narrative",
+      "headline": "The Download: Changing Hollywood\u2019s longevity narrative",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-18T13:10:00+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.615794+00:00",
+      "quickScoop": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "summary": [
+        "Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture\u2026",
+        "If you think about it, pretty much every film or television character who has attempted to\u2026",
+        "Maria Entraigues Alan and her husband, Gary Alan, want to change the narrative.",
+        "Their organisation is introducing influential filmmakers and screenwriters to scientists working to understand, slow, or prevent\u2026",
+        "They envision a future in which people pursuing healthy life extension are seen as heroes."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Longevity seekers are usually the bad guys."
+    },
+    {
+      "id": "the-shocking-methane-math-of-the-data-center-boom",
+      "headline": "The shocking methane math of the data center boom",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "category": "Company News",
+      "publishedAt": "2026-12-18T10:00:00+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.617255+00:00",
+      "quickScoop": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
+      "summary": [
+        "Developers of large data centers that are or were set to provide computing resources to Anthropic\u2026",
+        "That\u2019s according to the October figures from Cleanview, a market intelligence firm that tracks data center\u2026",
+        "Data centers powered by these engines can generate 70% more greenhouse gas pollution per megawatt-hour than\u2026",
+        "There\u2019s a growing list of proposals to use them, and if all those projects are built\u2026",
+        "Proposals that rely on reciprocating engines include one for the largest off-grid plant yet planned to\u2026"
+      ],
+      "whyItMatters": "Moves by major AI companies shape which products get built, funded, and widely adopted next.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-a",
+      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-18T22:37:33+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.448269+00:00",
+      "quickScoop": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+      "summary": [
+        "Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement\u2026",
+        "That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "the-download-ai-s-year-in-10-charts-and-china-s-grip-on-rare",
+      "headline": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "category": "New Models",
+      "publishedAt": "2026-12-17T13:10:00+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.618697+00:00",
+      "quickScoop": "These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve\u2026",
+      "summary": [
+        "At the same time, the AI boom continues to concentrate power among a handful of countries\u2026",
+        "AI is propping up the US economy and profoundly changing people\u2019s lives, yet the public has\u2026",
+        "Little wonder, then, that this year also saw a backlash pick up speed.",
+        "Here are 10 charts capturing AI developments in 2026, from Nvidia\u2019s rollercoaster valuation to growing fears\u2026",
+        "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI."
+    },
+    {
+      "id": "signal-s-meredith-whittaker-warns-ai-could-end-private-messa",
+      "headline": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "category": "New Models",
+      "publishedAt": "2026-12-17T15:00:00+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.454238+00:00",
+      "quickScoop": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
+      "summary": [
+        "And until recently, her extensive work in both AI and secure messaging was relatively distinct.",
+        "That\u2019s all begun to change.",
+        "Four years ago, when Meredith was on the show, the biggest threat to encryption was governments\u2026",
+        "Now, it\u2019s frontier AI models, which are accessible to anyone with an internet connection and are\u2026",
+        "That data includes your credit card info, emails, calendar, and, yes, your Signal messages."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
+      "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "category": "New Models",
+      "publishedAt": "2026-12-18T13:00:03+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.448348+00:00",
+      "quickScoop": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in\u2026",
+      "summary": [
+        "In a blog post published Thursday, the AI company said its in-house scientists used teams of\u2026",
+        "The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology."
+    },
+    {
+      "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea",
+      "headline": "Why is the world so worried about China\u2019s control of rare earths?",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-17T11:00:00+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.619093+00:00",
+      "quickScoop": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence.",
+      "summary": [
+        "That\u2019s right, the international political order hinges in part on lanthanide metals\u2014did you have that on\u2026",
+        "China has built a dominant processing and refining industry, essentially controlling the market for many of\u2026",
+        "And now, the country has slowed exports of rare earths, new restrictions are set to kick\u2026",
+        "Let\u2019s dig into what\u2019s at stake in the current fight.",
+        "China\u2019s dominance in critical minerals can\u2019t be overstated."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "artificial-intelligence"
+      ],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "data-center",
+    "artificial-intelligence"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-19",
+    "digestDate": "2026-12-19",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
+    "choices": [
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
+      "The effort to make sure an AI system's goals and behavior actually match what its human users and developers intend.",
+      "A type of generative AI that creates images by starting with random noise and gradually refining it into a clear picture, step by step."
+    ],
+    "correctIndex": 0,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
+  },
+  "dailyActivity": {
+    "id": "explain-anything-simply",
+    "title": "Make AI explain anything simply",
+    "learningObjective": "How to make difficult topics easier to understand.",
+    "tryThis": "Explain [topic] like I'm completely new to it. Use one simple analogy and one everyday example.",
+    "whyItWorks": "Giving AI clearer instructions about your level of knowledge helps it tailor the explanation instead of defaulting to jargon.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-19/0.mp3",
+    "data/audio/2026-12-19/1.mp3",
+    "data/audio/2026-12-19/2.mp3",
+    "data/audio/2026-12-19/3.mp3",
+    "data/audio/2026-12-19/4.mp3",
+    "data/audio/2026-12-19/5.mp3",
+    "data/audio/2026-12-19/6.mp3"
+  ]
+}

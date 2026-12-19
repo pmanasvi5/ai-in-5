@@ -1,19 +1,40 @@
 {
-  "digestDate": "2026-12-18",
+  "digestDate": "2026-12-19",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-18T11:03:28.530613+00:00",
-  "lastSuccessfulUpdate": "2026-12-18T11:03:28.530623+00:00",
+  "generatedAt": "2026-12-19T10:32:58.372567+00:00",
+  "lastSuccessfulUpdate": "2026-12-19T10:32:58.372575+00:00",
   "status": "ok",
   "stories": [
     {
-      "id": "the-shocking-methane-math-of-the-data-center-development-boo",
-      "headline": "The shocking methane math of the data center development boom",
+      "id": "the-download-changing-hollywood-s-longevity-narrative",
+      "headline": "The Download: Changing Hollywood\u2019s longevity narrative",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-18T13:10:00+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.615794+00:00",
+      "quickScoop": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "summary": [
+        "Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture\u2026",
+        "If you think about it, pretty much every film or television character who has attempted to\u2026",
+        "Maria Entraigues Alan and her husband, Gary Alan, want to change the narrative.",
+        "Their organisation is introducing influential filmmakers and screenwriters to scientists working to understand, slow, or prevent\u2026",
+        "They envision a future in which people pursuing healthy life extension are seen as heroes."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Longevity seekers are usually the bad guys."
+    },
+    {
+      "id": "the-shocking-methane-math-of-the-data-center-boom",
+      "headline": "The shocking methane math of the data center boom",
       "source": "MIT Technology Review",
       "originalUrl": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "category": "Company News",
       "publishedAt": "2026-12-18T10:00:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.644980+00:00",
-      "quickScoop": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
+      "fetchedAt": "2026-12-19T10:32:45.617255+00:00",
+      "quickScoop": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas.",
       "summary": [
         "Developers of large data centers that are or were set to provide computing resources to Anthropic\u2026",
         "That\u2019s according to the October figures from Cleanview, a market intelligence firm that tracks data center\u2026",
@@ -28,13 +49,30 @@
       "readingTimeMinutes": 3
     },
     {
+      "id": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-a",
+      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-18T22:37:33+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.448269+00:00",
+      "quickScoop": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+      "summary": [
+        "Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement\u2026",
+        "That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
       "id": "the-download-ai-s-year-in-10-charts-and-china-s-grip-on-rare",
       "headline": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
       "source": "MIT Technology Review",
       "originalUrl": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "category": "New Models",
       "publishedAt": "2026-12-17T13:10:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.645968+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.618697+00:00",
       "quickScoop": "These 10 charts show what changed in AI in 2026 It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve\u2026",
       "summary": [
         "At the same time, the AI boom continues to concentrate power among a handful of countries\u2026",
@@ -55,7 +93,7 @@
       "originalUrl": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "category": "New Models",
       "publishedAt": "2026-12-17T15:00:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.523556+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.454238+00:00",
       "quickScoop": "Today, I\u2019m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group.",
       "summary": [
         "And until recently, her extensive work in both AI and secure messaging was relatively distinct.",
@@ -68,27 +106,26 @@
       "keyTerms": [],
       "readingTimeMinutes": 3,
       "simplerExplanation": "Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group."
-    },
+    }
+  ],
+  "moreStories": [
     {
-      "id": "these-10-charts-show-what-changed-in-ai-in-2026",
-      "headline": "These 10 charts show what changed in AI in 2026",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "id": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
+      "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "category": "New Models",
-      "publishedAt": "2026-12-17T09:40:09+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.646909+00:00",
-      "quickScoop": "It\u2019s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+      "publishedAt": "2026-12-18T13:00:03+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.448348+00:00",
+      "quickScoop": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in\u2026",
       "summary": [
-        "At the same time, the AI boom continues to concentrate power among a handful of countries\u2026",
-        "AI is propping up the US economy and profoundly changing people\u2019s lives, yet the public has\u2026",
-        "Little wonder, then, that this year also saw a backlash pick up speed.",
-        "Here\u2019s what happened in AI in 2026, as captured in 10 charts.",
-        "Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have\u2026"
+        "In a blog post published Thursday, the AI company said its in-house scientists used teams of\u2026",
+        "The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual\u2026"
       ],
       "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "It\u2019s been a crazy year for AI."
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology."
     },
     {
       "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea",
@@ -97,7 +134,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-17T11:00:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.646246+00:00",
+      "fetchedAt": "2026-12-19T10:32:45.619093+00:00",
       "quickScoop": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence.",
       "summary": [
         "That\u2019s right, the international political order hinges in part on lanthanide metals\u2014did you have that on\u2026",
@@ -113,143 +150,39 @@
       "readingTimeMinutes": 3
     }
   ],
-  "moreStories": [
-    {
-      "id": "meta-s-massive-ai-data-center-is-putting-congress-new-permit",
-      "headline": "Meta\u2019s massive AI data center is putting Congress\u2019 new permitting law to the test",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-18T02:01:55+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.519776+00:00",
-      "quickScoop": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to\u2026",
-      "summary": [
-        "The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether\u2026",
-        "Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa..."
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [
-        "data-center"
-      ],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants."
-    },
-    {
-      "id": "the-download-the-internet-s-bot-takeover-and-introducing-ai",
-      "headline": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "category": "Safety & Security",
-      "publishedAt": "2026-12-16T14:10:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.647354+00:00",
-      "quickScoop": "Bots have taken over the internet. The data confirms it.",
-      "summary": [
-        "The internet has never been busier, but at the same time it feels awfully lonely out\u2026",
-        "That might be because bots now outnumber humans for the first time.",
-        "That\u2019s the headline finding from Cloudflare\u2019s latest yearly review, a kind of Spotify Wrapped for the\u2026",
-        "It also shows that AI training has overtaken search engines as the driving force behind this\u2026",
-        "But the primacy of the internet\u2019s bot army is just one of its findings."
-      ],
-      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "The data confirms it."
-    },
-    {
-      "id": "making-data-security-an-advantage-in-the-ai-era",
-      "headline": "Making data security an advantage in the AI era",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "category": "Safety & Security",
-      "publishedAt": "2026-12-16T13:00:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.648812+00:00",
-      "quickScoop": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge\u2026",
-      "summary": [
-        "The tension is already having an impact.",
-        "Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part\u2026",
-        "For businesses, the answer may lie in rethinking the role of data security.",
-        "Rather than treating it as a compliance benchmark that limits access, organizations can build protection into\u2026",
-        "Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can\u2026"
-      ],
-      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
-      "keyTerms": [
-        "artificial-intelligence"
-      ],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data."
-    },
-    {
-      "id": "congress-found-a-guy-they-re-madder-at-than-jensen-huang",
-      "headline": "Congress found a guy they\u2019re madder at than Jensen Huang",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-17T21:56:23+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.519839+00:00",
-      "quickScoop": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly\u2026",
-      "summary": [
-        "Senators on both sides of the aisle questioned his fitness for the job, told him he\u2026",
-        "Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen\u2026"
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy."
-    },
-    {
-      "id": "who-s-responsible-for-what-an-ai-agent-does-with-your-money",
-      "headline": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-17T13:30:00+00:00",
-      "fetchedAt": "2026-12-18T11:03:12.523637+00:00",
-      "quickScoop": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us.",
-      "summary": [
-        "As users begin giving agents access to just about everything in their lives, institutions are adding\u2026",
-        "PNC Bank, for example, is updating its terms effective December 19th to state that \"subject to\u2026"
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [
-        "ai-agent"
-      ],
-      "readingTimeMinutes": 2
-    }
-  ],
   "termOfTheDayCandidateIds": [
     "data-center",
-    "artificial-intelligence",
-    "ai-agent"
+    "artificial-intelligence"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-18",
-    "digestDate": "2026-12-18",
-    "question": "Which of these is the best definition of \"AI Agent\"?",
+    "id": "challenge-2026-12-19",
+    "digestDate": "2026-12-19",
+    "question": "Which of these is the best definition of \"Artificial Intelligence\"?",
     "choices": [
-      "A specialized database that stores embeddings so an AI system can quickly search for the most similar pieces of information by meaning, not just exact text matches.",
       "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
-      "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions.",
-      "A type of AI trained on huge amounts of text so it can understand and generate human-like language."
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
+      "The effort to make sure an AI system's goals and behavior actually match what its human users and developers intend.",
+      "A type of generative AI that creates images by starting with random noise and gradually refining it into a clear picture, step by step."
     ],
-    "correctIndex": 2,
-    "explanation": "An AI system that can work toward a goal and use tools to complete tasks, sometimes without needing step-by-step instructions. AI agents can help people automate tasks that would otherwise require several manual steps.",
-    "sourceTermId": "ai-agent"
+    "correctIndex": 0,
+    "explanation": "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions. AI is showing up in more products every year, from search engines to customer service, so understanding the basic idea helps you make sense of the news.",
+    "sourceTermId": "artificial-intelligence"
   },
   "dailyActivity": {
-    "id": "plan-a-study-schedule",
-    "title": "Plan a study schedule that actually fits your week",
-    "learningObjective": "How to turn a vague study goal into a concrete plan.",
-    "tryThis": "I have [exam/topic] in [X days] and about [Y hours] a week free. Break this into a day-by-day study plan with specific tasks.",
-    "whyItWorks": "AI is good at breaking a big, fuzzy goal into small, scheduled steps once you give it real constraints.",
-    "category": "school"
+    "id": "explain-anything-simply",
+    "title": "Make AI explain anything simply",
+    "learningObjective": "How to make difficult topics easier to understand.",
+    "tryThis": "Explain [topic] like I'm completely new to it. Use one simple analogy and one everyday example.",
+    "whyItWorks": "Giving AI clearer instructions about your level of knowledge helps it tailor the explanation instead of defaulting to jargon.",
+    "category": "everyday"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-18/0.mp3",
-    "data/audio/2026-12-18/1.mp3",
-    "data/audio/2026-12-18/2.mp3",
-    "data/audio/2026-12-18/3.mp3",
-    "data/audio/2026-12-18/4.mp3",
-    "data/audio/2026-12-18/5.mp3",
-    "data/audio/2026-12-18/6.mp3"
+    "data/audio/2026-12-19/0.mp3",
+    "data/audio/2026-12-19/1.mp3",
+    "data/audio/2026-12-19/2.mp3",
+    "data/audio/2026-12-19/3.mp3",
+    "data/audio/2026-12-19/4.mp3",
+    "data/audio/2026-12-19/5.mp3",
+    "data/audio/2026-12-19/6.mp3"
   ]
 }

@@ -1796,5 +1796,72 @@
       "ai-agent"
     ],
     "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+  },
+  {
+    "id": "the-download-changing-hollywood-s-longevity-narrative",
+    "digestDate": "2026-12-19",
+    "headline": "The Download: Changing Hollywood\u2019s longevity narrative",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+  },
+  {
+    "id": "the-shocking-methane-math-of-the-data-center-boom",
+    "digestDate": "2026-12-19",
+    "headline": "The shocking methane math of the data center boom",
+    "source": "MIT Technology Review",
+    "category": "Company News",
+    "keyTerms": [
+      "data-center"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+  },
+  {
+    "id": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-a",
+    "digestDate": "2026-12-19",
+    "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+  },
+  {
+    "id": "the-download-ai-s-year-in-10-charts-and-china-s-grip-on-rare",
+    "digestDate": "2026-12-19",
+    "headline": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+  },
+  {
+    "id": "signal-s-meredith-whittaker-warns-ai-could-end-private-messa",
+    "digestDate": "2026-12-19",
+    "headline": "Signal\u2019s Meredith Whittaker warns AI could end private messaging within two years",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+  },
+  {
+    "id": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
+    "digestDate": "2026-12-19",
+    "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+  },
+  {
+    "id": "why-is-the-world-so-worried-about-china-s-control-of-rare-ea",
+    "digestDate": "2026-12-19",
+    "headline": "Why is the world so worried about China\u2019s control of rare earths?",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "artificial-intelligence"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
   }
 ]
