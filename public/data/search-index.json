@@ -1863,5 +1863,50 @@
       "artificial-intelligence"
     ],
     "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+  },
+  {
+    "id": "the-year-ai-got-better-and-the-backlash-got-worse",
+    "digestDate": "2026-12-20",
+    "headline": "The year AI got better, and the backlash got worse",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+  },
+  {
+    "id": "the-download-changing-hollywood-s-longevity-narrative",
+    "digestDate": "2026-12-20",
+    "headline": "The Download: Changing Hollywood\u2019s longevity narrative",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+  },
+  {
+    "id": "of-course-ai-can-t-make-gta-vi",
+    "digestDate": "2026-12-20",
+    "headline": "Of course AI can\u2019t make GTA VI",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+  },
+  {
+    "id": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-a",
+    "digestDate": "2026-12-20",
+    "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+  },
+  {
+    "id": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
+    "digestDate": "2026-12-20",
+    "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
   }
 ]
