@@ -1,10 +1,84 @@
 {
-  "digestDate": "2026-12-20",
+  "digestDate": "2026-12-21",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-20T10:40:58.859455+00:00",
-  "lastSuccessfulUpdate": "2026-12-20T10:40:58.859464+00:00",
+  "generatedAt": "2026-12-21T12:47:42.461199+00:00",
+  "lastSuccessfulUpdate": "2026-12-21T12:47:42.461210+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "the-six-worst-technologies-of-2026",
+      "headline": "The six worst technologies of 2026",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "category": "New Models",
+      "publishedAt": "2026-12-21T10:00:00+00:00",
+      "fetchedAt": "2026-12-21T12:47:29.838104+00:00",
+      "quickScoop": "Hello, and welcome to MIT Technologies Review \u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings\u2026",
+      "summary": [
+        "We\u2019d also love to hear your picks... and what we might have missed.",
+        "What do you think is the top technology failing of the year?",
+        "Whether it\u2019s an app, a gadget, or a billion-dollar moonshot gone off the rails, you can\u2026",
+        "Drone delivery AMAZON \u201cIt was so loud!\u201d So exclaimed one woman after filming one of Amazon\u2019s\u2026",
+        "When it\u2019s far overhead, the five-foot-long, 78-pound drone sounds like a beehive."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Hello, and welcome to MIT Technologies Review \u2019s list of the top technological mistakes, menaces, and misfires of 2026."
+    },
+    {
+      "id": "when-we-look-at-ai-all-we-see-is-ourselves",
+      "headline": "When we look at AI all we see is ourselves",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-21T12:00:00+00:00",
+      "fetchedAt": "2026-12-21T12:47:29.562707+00:00",
+      "quickScoop": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally\u2026",
+      "summary": [
+        "It's not just the rich and famous guys.",
+        "A friend - a programmer - had used..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Most of the time, when people talk about AI, the only thing they see is themselves."
+    },
+    {
+      "id": "openai-claims-to-have-solved-another-prestigious-millennium",
+      "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-20T11:59:15+00:00",
+      "fetchedAt": "2026-12-21T12:47:29.562906+00:00",
+      "quickScoop": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+      "summary": [
+        "If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly\u2026",
+        "In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a\u2026",
+        "The conjecture is one of seven Millennium Prize problems that are widely considered s..."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "openai-says-an-experimental-ai-model-unexpectedly-trained-a",
+      "headline": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "category": "New Models",
+      "publishedAt": "2026-12-21T02:03:04+00:00",
+      "fetchedAt": "2026-12-21T12:47:29.562824+00:00",
+      "quickScoop": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\"\u2026",
+      "summary": [
+        "OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing\u2026",
+        "A team of AI agents tha..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
     {
       "id": "the-year-ai-got-better-and-the-backlash-got-worse",
       "headline": "The year AI got better, and the backlash got worse",
@@ -12,7 +86,7 @@
       "originalUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "category": "New Models",
       "publishedAt": "2026-12-19T15:00:00+00:00",
-      "fetchedAt": "2026-12-20T10:40:43.433364+00:00",
+      "fetchedAt": "2026-12-21T12:47:29.566930+00:00",
       "quickScoop": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
       "summary": [
         "And we had a lot to cover.",
@@ -24,113 +98,39 @@
       "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
       "readingTimeMinutes": 3
-    },
-    {
-      "id": "the-download-changing-hollywood-s-longevity-narrative",
-      "headline": "The Download: Changing Hollywood\u2019s longevity narrative",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-18T13:10:00+00:00",
-      "fetchedAt": "2026-12-20T10:40:43.574572+00:00",
-      "quickScoop": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "summary": [
-        "Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture\u2026",
-        "If you think about it, pretty much every film or television character who has attempted to\u2026",
-        "Maria Entraigues Alan and her husband, Gary Alan, want to change the narrative.",
-        "Their organisation is introducing influential filmmakers and screenwriters to scientists working to understand, slow, or prevent\u2026",
-        "They envision a future in which people pursuing healthy life extension are seen as heroes."
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "Longevity seekers are usually the bad guys."
-    },
-    {
-      "id": "of-course-ai-can-t-make-gta-vi",
-      "headline": "Of course AI can\u2019t make GTA VI",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "category": "New Models",
-      "publishedAt": "2026-12-19T14:00:00+00:00",
-      "fetchedAt": "2026-12-20T10:40:43.433437+00:00",
-      "quickScoop": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is\u2026",
-      "summary": [
-        "It's a testament to the powers of human ingenuity and creativity.",
-        "Yet those working in the realm of AI seem to think that the technology is capable\u2026"
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is\u2026"
-    },
-    {
-      "id": "ftc-and-doj-say-that-reverse-acquihires-need-to-go-through-a",
-      "headline": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-18T22:37:33+00:00",
-      "fetchedAt": "2026-12-20T10:40:43.433603+00:00",
-      "quickScoop": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
-      "summary": [
-        "Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement\u2026",
-        "That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on\u2026"
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
-      "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "category": "New Models",
-      "publishedAt": "2026-12-18T13:00:03+00:00",
-      "fetchedAt": "2026-12-20T10:40:43.433653+00:00",
-      "quickScoop": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in\u2026",
-      "summary": [
-        "In a blog post published Thursday, the AI company said its in-house scientists used teams of\u2026",
-        "The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual\u2026"
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology."
     }
   ],
   "moreStories": [],
   "termOfTheDayCandidateIds": [],
   "dailyChallenge": {
-    "id": "challenge-2026-12-20",
-    "digestDate": "2026-12-20",
-    "question": "Which of these is the best definition of \"Chatbot\"?",
+    "id": "challenge-2026-12-21",
+    "digestDate": "2026-12-21",
+    "question": "Which of these is the best definition of \"Tool Use\"?",
     "choices": [
-      "A large, general-purpose AI model trained on broad data, which can then be adapted or fine-tuned for many different specific tasks.",
+      "A technique that lets an AI model weigh which parts of the input are most relevant when producing each part of its output.",
       "AI systems designed to take actions and make decisions on their own, with little or no step-by-step human guidance.",
-      "A software program designed to hold a conversation with a person, often using text or voice.",
-      "A type of machine learning that uses many layers of connected calculations, loosely inspired by how neurons in the brain pass signals, to find patterns in large amounts of data."
+      "The effort to make sure an AI system's goals and behavior actually match what its human users and developers intend.",
+      "An AI model's ability to call external programs, like a calculator, search engine, or calendar app, to complete a task more reliably."
     ],
-    "correctIndex": 2,
-    "explanation": "A software program designed to hold a conversation with a person, often using text or voice. Chatbots are one of the most common, everyday ways people directly interact with AI today.",
-    "sourceTermId": "chatbot"
+    "correctIndex": 3,
+    "explanation": "An AI model's ability to call external programs, like a calculator, search engine, or calendar app, to complete a task more reliably. Tool use lets AI models go beyond their training data and interact with real, current information and systems.",
+    "sourceTermId": "tool-use"
   },
   "dailyActivity": {
-    "id": "turn-research-into-an-outline",
-    "title": "Turn scattered research into an outline",
-    "learningObjective": "How to organize research before you start writing.",
-    "tryThis": "Here's everything I've found on [topic]: [paste notes/links/quotes]. Organize this into a logical outline with headings.",
-    "whyItWorks": "Outlining first, separately from writing, usually produces clearer final work than writing and organizing at the same time.",
-    "category": "school"
+    "id": "explain-a-chart-or-data",
+    "title": "Make sense of a confusing chart or dataset",
+    "learningObjective": "How to pull the actual takeaway out of raw numbers.",
+    "tryThis": "Here's a chart/table I don't fully understand: [describe or paste it]. What's the single most important trend or takeaway here?",
+    "whyItWorks": "Asking for the single most important takeaway, rather than 'explain this,' keeps the answer focused and useful.",
+    "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-20/0.mp3",
-    "data/audio/2026-12-20/1.mp3",
-    "data/audio/2026-12-20/2.mp3",
-    "data/audio/2026-12-20/3.mp3",
-    "data/audio/2026-12-20/4.mp3",
-    "data/audio/2026-12-20/5.mp3",
-    "data/audio/2026-12-20/6.mp3"
+    "data/audio/2026-12-21/0.mp3",
+    "data/audio/2026-12-21/1.mp3",
+    "data/audio/2026-12-21/2.mp3",
+    "data/audio/2026-12-21/3.mp3",
+    "data/audio/2026-12-21/4.mp3",
+    "data/audio/2026-12-21/5.mp3",
+    "data/audio/2026-12-21/6.mp3"
   ]
 }

@@ -1908,5 +1908,50 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+  },
+  {
+    "id": "the-six-worst-technologies-of-2026",
+    "digestDate": "2026-12-21",
+    "headline": "The six worst technologies of 2026",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+  },
+  {
+    "id": "when-we-look-at-ai-all-we-see-is-ourselves",
+    "digestDate": "2026-12-21",
+    "headline": "When we look at AI all we see is ourselves",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+  },
+  {
+    "id": "openai-claims-to-have-solved-another-prestigious-millennium",
+    "digestDate": "2026-12-21",
+    "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+  },
+  {
+    "id": "openai-says-an-experimental-ai-model-unexpectedly-trained-a",
+    "digestDate": "2026-12-21",
+    "headline": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+  },
+  {
+    "id": "the-year-ai-got-better-and-the-backlash-got-worse",
+    "digestDate": "2026-12-21",
+    "headline": "The year AI got better, and the backlash got worse",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
   }
 ]
