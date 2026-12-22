@@ -1953,5 +1953,90 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+  },
+  {
+    "id": "mit-technology-review-s-most-popular-stories-of-2026",
+    "digestDate": "2026-12-22",
+    "headline": "MIT Technology Review\u2019s most popular stories of 2026",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+  },
+  {
+    "id": "ai-in-science-5-existential-questions-answered",
+    "digestDate": "2026-12-22",
+    "headline": "AI in science: 5 existential questions, answered",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+  },
+  {
+    "id": "why-biologists-sense-an-ai-reckoning-ahead",
+    "digestDate": "2026-12-22",
+    "headline": "Why biologists sense an AI reckoning ahead",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+  },
+  {
+    "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-mus",
+    "digestDate": "2026-12-22",
+    "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+  },
+  {
+    "id": "the-six-worst-technologies-of-2026",
+    "digestDate": "2026-12-22",
+    "headline": "The six worst technologies of 2026",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+  },
+  {
+    "id": "the-download-ai-s-hidden-methane-problem-and-our-hunt-for-yo",
+    "digestDate": "2026-12-22",
+    "headline": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "data-center"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+  },
+  {
+    "id": "instinct-is-the-first-ai-agent-given-access-to-amazon-listin",
+    "digestDate": "2026-12-22",
+    "headline": "Instinct is the first AI agent given access to Amazon listings",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [
+      "ai-agent"
+    ],
+    "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+  },
+  {
+    "id": "nvidia-scandal-propels-congress-to-crack-down-on-chip-export",
+    "digestDate": "2026-12-22",
+    "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+  },
+  {
+    "id": "when-we-look-at-ai-all-we-see-is-ourselves",
+    "digestDate": "2026-12-22",
+    "headline": "When we look at AI all we see is ourselves",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
   }
 ]
