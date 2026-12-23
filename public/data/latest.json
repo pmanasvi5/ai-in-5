@@ -1,10 +1,40 @@
 {
-  "digestDate": "2026-12-22",
+  "digestDate": "2026-12-23",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-22T12:30:43.828806+00:00",
-  "lastSuccessfulUpdate": "2026-12-22T12:30:43.828814+00:00",
+  "generatedAt": "2026-12-23T12:05:19.008262+00:00",
+  "lastSuccessfulUpdate": "2026-12-23T12:05:19.008272+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "the-download-the-year-s-worst-tech-and-biology-s-ai-reckonin",
+      "headline": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "category": "New Models",
+      "publishedAt": "2026-12-22T13:10:00+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.848745+00:00",
+      "quickScoop": "The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop\u2026",
+      "summary": [
+        "This year\u2019s picks range from ICE \u201ctorture gloves\u201d to brainless clones for body parts.",
+        "See what else made the naughty list. \u2014Antonio Regalado For more tech misfires, revisit last year\u2019s\u2026",
+        "Why biologists sense an AI reckoning ahead Last week, Anthropic released more than 250 scientific conjectures\u2014unproven\u2026",
+        "To some biologists, they were just AI slop.",
+        "To others, the sheer number of credible ideas was unsettling."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "previousMentions": [
+        {
+          "date": "2026-12-22",
+          "headline": "The six worst technologies of 2026",
+          "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+        }
+      ],
+      "followUpLabel": "New Development",
+      "threadId": "the-six-worst-technologies-of-2026",
+      "simplerExplanation": "The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop\u2026"
+    },
     {
       "id": "mit-technology-review-s-most-popular-stories-of-2026",
       "headline": "MIT Technology Review\u2019s most popular stories of 2026",
@@ -12,7 +42,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
       "category": "Research",
       "publishedAt": "2026-12-22T10:00:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.683029+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.850512+00:00",
       "quickScoop": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas.",
       "summary": [
         "Before we dive into whatever 2027 may hold, let\u2019s take a brief look back at the\u2026",
@@ -36,13 +66,48 @@
       "simplerExplanation": "As a newsroom covering emerging technology, we were relentlessly busy in 2026."
     },
     {
+      "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
+      "headline": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-22T22:54:35+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.661145+00:00",
+      "quickScoop": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+      "summary": [
+        "Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and\u2026",
+        "Grammarly disabled Expert Review in March, following The Verge 's reporting.",
+        "Superhuman CEO Shishir Mehrotra acknowledged the settlement in a statement to The Verge, saying: \"We've agree..."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "no-human-in-the-loop",
+      "headline": "No human in the loop",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "category": "Health & Education",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.660983+00:00",
+      "quickScoop": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its\u2026",
+      "summary": [
+        "Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and\u2026",
+        "You arrive at your local \"campus\" in the morning, sit down with your laptop, and open\u2026"
+      ],
+      "whyItMatters": "AI in health and education can directly touch care and learning for a huge number of people.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
       "id": "ai-in-science-5-existential-questions-answered",
       "headline": "AI in science: 5 existential questions, answered",
       "source": "MIT Technology Review",
       "originalUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "category": "Research",
       "publishedAt": "2026-12-22T10:00:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.682480+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.849992+00:00",
       "quickScoop": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
       "summary": [
         "Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It\u2026",
@@ -55,6 +120,45 @@
       "keyTerms": [],
       "readingTimeMinutes": 3,
       "simplerExplanation": "The first robot designed to perform scientific research all on its own was called Adam."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "mathematicians-challenge-openai-to-show-its-receipts",
+      "headline": "Mathematicians challenge OpenAI to show its receipts",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "category": "Research",
+      "publishedAt": "2026-12-22T19:43:10+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.661212+00:00",
+      "quickScoop": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know -\u2026",
+      "summary": [
+        "Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they\u2026",
+        "Now, exasperated mathemati..."
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world."
+    },
+    {
+      "id": "this-99-phone-has-a-vibe-codable-os",
+      "headline": "This $99 phone has a vibe-codable OS",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-23T10:39:56+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.661065+00:00",
+      "quickScoop": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
+      "summary": [
+        "The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating\u2026",
+        "You can tinker with that operating system, alongside building your own apps from scratch.",
+        "That's something you'll want to do with this phone, because it only comes with six apps\u2026",
+        "That means you'll need..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
     },
     {
       "id": "why-biologists-sense-an-ai-reckoning-ahead",
@@ -63,7 +167,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "category": "Research",
       "publishedAt": "2026-12-21T19:26:41+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.683593+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.851070+00:00",
       "quickScoop": "Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were \u201cnovel, unusual, or unprecedented that would, if\u2026",
       "summary": [
         "To some they were just AI slop\u2014one professor at Johns Hopkins called the conjectures \u201c trivialities\u2026",
@@ -84,7 +188,7 @@
       "originalUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-21T15:00:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.385493+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.667164+00:00",
       "quickScoop": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems.",
       "summary": [
         "I\u2019m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid\u2026",
@@ -108,36 +212,13 @@
       "simplerExplanation": "This interview has been lightly edited by length and clarity."
     },
     {
-      "id": "the-six-worst-technologies-of-2026",
-      "headline": "The six worst technologies of 2026",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "category": "New Models",
-      "publishedAt": "2026-12-21T10:00:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.685221+00:00",
-      "quickScoop": "Hello, and welcome to MIT Technology Review \u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings\u2026",
-      "summary": [
-        "We\u2019d also love to hear your picks... and what we might have missed.",
-        "What do you think is the top technology failing of the year?",
-        "Whether it\u2019s an app, a gadget, or a billion-dollar moonshot gone off the rails, you can\u2026",
-        "Drone delivery AMAZON \u201cIt was so loud!\u201d So exclaimed one woman after filming one of Amazon\u2019s\u2026",
-        "When it\u2019s far overhead, the five-foot-long, 78-pound drone sounds like a beehive."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "Hello, and welcome to MIT Technology Review \u2019s list of the top technological mistakes, menaces, and misfires of 2026."
-    }
-  ],
-  "moreStories": [
-    {
       "id": "the-download-ai-s-hidden-methane-problem-and-our-hunt-for-yo",
       "headline": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
       "source": "MIT Technology Review",
       "originalUrl": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
       "category": "New Models",
       "publishedAt": "2026-12-21T13:10:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.684178+00:00",
+      "fetchedAt": "2026-12-23T12:05:05.851667+00:00",
       "quickScoop": "The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas.",
       "summary": [
         "Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to\u2026",
@@ -151,97 +232,40 @@
         "data-center"
       ],
       "readingTimeMinutes": 3
-    },
-    {
-      "id": "instinct-is-the-first-ai-agent-given-access-to-amazon-listin",
-      "headline": "Instinct is the first AI agent given access to Amazon listings",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.385582+00:00",
-      "quickScoop": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents\u2026",
-      "summary": [
-        "It's a significant achievement for Instinct, which launched its own app earlier this month and is\u2026",
-        "While Amazon has pushed back on other AI assistant integrations over privacy and security concerns, Instinct\u2026"
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [
-        "ai-agent"
-      ],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations."
-    },
-    {
-      "id": "nvidia-scandal-propels-congress-to-crack-down-on-chip-export",
-      "headline": "Nvidia scandal propels Congress to crack down on chip exports",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-21T23:05:26+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.380164+00:00",
-      "quickScoop": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-      "summary": [
-        "The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act\u2026",
-        "It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a\u2026",
-        "Collectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment\u2026"
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "when-we-look-at-ai-all-we-see-is-ourselves",
-      "headline": "When we look at AI all we see is ourselves",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-21T12:00:00+00:00",
-      "fetchedAt": "2026-12-22T12:30:25.385657+00:00",
-      "quickScoop": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally\u2026",
-      "summary": [
-        "It's not just the rich and famous guys.",
-        "A friend - a programmer - had used..."
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "Most of the time, when people talk about AI, the only thing they see is themselves."
     }
   ],
   "termOfTheDayCandidateIds": [
-    "data-center",
-    "ai-agent"
+    "data-center"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-22",
-    "digestDate": "2026-12-22",
+    "id": "challenge-2026-12-23",
+    "digestDate": "2026-12-23",
     "question": "Which of these is the best definition of \"Data Center\"?",
     "choices": [
-      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models.",
-      "A defined way for one piece of software to request information or services from another, like a menu of actions one program offers to others.",
-      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
-      "AI models or tools whose underlying code or weights are shared publicly, so anyone can inspect, use, or build on them."
+      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
+      "The practice of carefully wording instructions to an AI system to get better, more accurate, or more useful results.",
+      "Laws and government rules that set requirements or limits on how AI systems can be built, sold, or used.",
+      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models."
     ],
-    "correctIndex": 0,
+    "correctIndex": 3,
     "explanation": "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models. The massive data center construction boom driven by AI is reshaping energy use, local economies, and environmental debates worldwide.",
     "sourceTermId": "data-center"
   },
   "dailyActivity": {
-    "id": "plan-a-workout-or-habit",
-    "title": "Build a realistic new habit plan",
-    "learningObjective": "How to make a new habit specific enough to actually stick.",
-    "tryThis": "I want to start [habit] but keep failing at it. Ask me about my actual schedule and obstacles, then suggest a realistic version I could stick to for 2 weeks.",
-    "whyItWorks": "Habits fail most often from being too ambitious \u2014 tailoring to your real constraints helps more than generic advice.",
-    "category": "everyday"
+    "id": "role-play-a-tough-conversation",
+    "title": "Rehearse a tricky conversation before you have it",
+    "learningObjective": "How to think through a hard conversation calmly in advance.",
+    "tryThis": "Play the role of [person] in a conversation where I need to [bring up a raise / address a conflict / etc.]. React realistically so I can practice.",
+    "whyItWorks": "Rehearsing out loud, even with an AI, reduces anxiety and helps you find the right words before it matters.",
+    "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-22/0.mp3",
-    "data/audio/2026-12-22/1.mp3",
-    "data/audio/2026-12-22/2.mp3",
-    "data/audio/2026-12-22/3.mp3",
-    "data/audio/2026-12-22/4.mp3",
-    "data/audio/2026-12-22/5.mp3",
-    "data/audio/2026-12-22/6.mp3"
+    "data/audio/2026-12-23/0.mp3",
+    "data/audio/2026-12-23/1.mp3",
+    "data/audio/2026-12-23/2.mp3",
+    "data/audio/2026-12-23/3.mp3",
+    "data/audio/2026-12-23/4.mp3",
+    "data/audio/2026-12-23/5.mp3",
+    "data/audio/2026-12-23/6.mp3"
   ]
 }

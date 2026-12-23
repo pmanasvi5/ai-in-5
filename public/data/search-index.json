@@ -2038,5 +2038,97 @@
     "category": "Tools & Apps",
     "keyTerms": [],
     "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
+  },
+  {
+    "id": "the-download-the-year-s-worst-tech-and-biology-s-ai-reckonin",
+    "digestDate": "2026-12-23",
+    "headline": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+  },
+  {
+    "id": "mit-technology-review-s-most-popular-stories-of-2026",
+    "digestDate": "2026-12-23",
+    "headline": "MIT Technology Review\u2019s most popular stories of 2026",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+  },
+  {
+    "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
+    "digestDate": "2026-12-23",
+    "headline": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+    "id": "no-human-in-the-loop",
+    "digestDate": "2026-12-23",
+    "headline": "No human in the loop",
+    "source": "The Verge",
+    "category": "Health & Education",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop"
+  },
+  {
+    "id": "ai-in-science-5-existential-questions-answered",
+    "digestDate": "2026-12-23",
+    "headline": "AI in science: 5 existential questions, answered",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+  },
+  {
+    "id": "mathematicians-challenge-openai-to-show-its-receipts",
+    "digestDate": "2026-12-23",
+    "headline": "Mathematicians challenge OpenAI to show its receipts",
+    "source": "The Verge",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+  },
+  {
+    "id": "this-99-phone-has-a-vibe-codable-os",
+    "digestDate": "2026-12-23",
+    "headline": "This $99 phone has a vibe-codable OS",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+  },
+  {
+    "id": "why-biologists-sense-an-ai-reckoning-ahead",
+    "digestDate": "2026-12-23",
+    "headline": "Why biologists sense an AI reckoning ahead",
+    "source": "MIT Technology Review",
+    "category": "Research",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+  },
+  {
+    "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-mus",
+    "digestDate": "2026-12-23",
+    "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+  },
+  {
+    "id": "the-download-ai-s-hidden-methane-problem-and-our-hunt-for-yo",
+    "digestDate": "2026-12-23",
+    "headline": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [
+      "data-center"
+    ],
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   }
 ]
