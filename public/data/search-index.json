@@ -2130,5 +2130,88 @@
       "data-center"
     ],
     "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+  },
+  {
+    "id": "ai-is-giving-people-an-extreme-case-of-future-shock",
+    "digestDate": "2026-12-24",
+    "headline": "AI is giving people an extreme case of future shock",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  },
+  {
+    "id": "federal-surveillance-video-could-reveal-the-truth-about-bord",
+    "digestDate": "2026-12-24",
+    "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+    "source": "MIT Technology Review",
+    "category": "Health & Education",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+  },
+  {
+    "id": "the-download-science-s-existential-ai-crisis-and-the-right-t",
+    "digestDate": "2026-12-24",
+    "headline": "The Download: Science\u2019s existential AI crisis and the right to know",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+  },
+  {
+    "id": "anthropic-s-ai-models-could-get-better-at-evading-oversight",
+    "digestDate": "2026-12-24",
+    "headline": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-safety"
+    ],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  {
+    "id": "the-download-the-year-s-worst-tech-and-biology-s-ai-reckonin",
+    "digestDate": "2026-12-24",
+    "headline": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
+    "source": "MIT Technology Review",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+  },
+  {
+    "id": "friend-s-ai-pendant-is-now-999-per-month",
+    "digestDate": "2026-12-24",
+    "headline": "Friend\u2019s AI pendant is now $999 per month",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+  },
+  {
+    "id": "claude-is-refusing-to-do-a-ton-of-math-now",
+    "digestDate": "2026-12-24",
+    "headline": "Claude is refusing to do a ton of math now",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+  },
+  {
+    "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
+    "digestDate": "2026-12-24",
+    "headline": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+  },
+  {
+    "id": "meta-is-glasslighting-me-on-smart-glasses-privacy",
+    "digestDate": "2026-12-24",
+    "headline": "Meta is glasslighting me on smart glasses privacy",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
   }
 ]

@@ -1,10 +1,93 @@
 {
-  "digestDate": "2026-12-23",
+  "digestDate": "2026-12-24",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-23T12:05:19.008262+00:00",
-  "lastSuccessfulUpdate": "2026-12-23T12:05:19.008272+00:00",
+  "generatedAt": "2026-12-24T12:14:44.788127+00:00",
+  "lastSuccessfulUpdate": "2026-12-24T12:14:44.788134+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "ai-is-giving-people-an-extreme-case-of-future-shock",
+      "headline": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-24T10:00:00+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.510432+00:00",
+      "quickScoop": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing\u2026",
+      "summary": [
+        "Following Hyman\u2019s directions, Claude\u2019s agents built out the program, identified possible speakers, drafted emails, and more.",
+        "Hyman makes one thing clear: If he didn\u2019t have AI tools, the conference would never have\u2026",
+        "He prioritizes his son above all, and his job gives him the autonomy to do so.",
+        "Using Claude enabled him to bring value into the world while also preserving his leisure and\u2026",
+        "A counterpoint\u2014perhaps the most extreme counterpoint possible\u2014to this story made headlines just a month later."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing\u2026"
+    },
+    {
+      "id": "federal-surveillance-video-could-reveal-the-truth-about-bord",
+      "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "category": "Health & Education",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.511932+00:00",
+      "quickScoop": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.",
+      "summary": [
+        "Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that\u2026",
+        "The autopsy concluded that he had died of hyperthermia.",
+        "This was the extent of the investigation into Edson\u2019s death. \u201cI trusted them with my eyes\u2026",
+        "Local authorities, he says, never mentioned that the place where his son\u2019s body was found is\u2026",
+        "This story is part of Dying on Camera, a collaboration between MIT Technology Review and Times\u2026"
+      ],
+      "whyItMatters": "AI in health and education can directly touch care and learning for a huge number of people.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "The investigator on the phone walked Ram\u00edrez through the results of the autopsy."
+    },
+    {
+      "id": "the-download-science-s-existential-ai-crisis-and-the-right-t",
+      "headline": "The Download: Science\u2019s existential AI crisis and the right to know",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-23T13:10:00+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.512274+00:00",
+      "quickScoop": "How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can\u2019t keep up.",
+      "summary": [
+        "Sociologist James Evans and philosopher Eamon Duede call this era \u201cScience After Science.\u201d The shifts are\u2026",
+        "If AI can make its own discoveries, what are humans for?",
+        "Is AI making junior scientists obsolete?",
+        "Could it be tilting the research playing field?",
+        "How can journals protect against AI slop?"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Its progress anticipates a time when machines are so advanced that even the smartest humans can\u2019t keep up."
+    },
+    {
+      "id": "anthropic-s-ai-models-could-get-better-at-evading-oversight",
+      "headline": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "category": "New Models",
+      "publishedAt": "2026-12-23T16:07:21+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.350204+00:00",
+      "quickScoop": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says\u2026",
+      "summary": [
+        "METR's assessments took place between late September and early December, during which the researchers had employee-like\u2026",
+        "The organization analyzed a swath of internal data - includi..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-safety"
+      ],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says\u2026"
+    },
     {
       "id": "the-download-the-year-s-worst-tech-and-biology-s-ai-reckonin",
       "headline": "The Download: The year\u2019s worst tech and biology\u2019s AI reckoning",
@@ -12,7 +95,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
       "category": "New Models",
       "publishedAt": "2026-12-22T13:10:00+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.848745+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.513025+00:00",
       "quickScoop": "The six worst technologies of 2026 It\u2019s time for MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop\u2026",
       "summary": [
         "This year\u2019s picks range from ICE \u201ctorture gloves\u201d to brainless clones for body parts.",
@@ -34,36 +117,53 @@
       "followUpLabel": "New Development",
       "threadId": "the-six-worst-technologies-of-2026",
       "simplerExplanation": "The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop\u2026"
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "friend-s-ai-pendant-is-now-999-per-month",
+      "headline": "Friend\u2019s AI pendant is now $999 per month",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-23T14:03:21+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.350283+00:00",
+      "quickScoop": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market\u2026",
+      "summary": [
+        "Friend has now been redesigned as a \"much more premium experience,\" according to founder Avi Schiffmann\u2026",
+        "Don't worry though - existing pendant owners get the first three months for free!",
+        "That's a whopping $750 jump from its previous price of $249, and it's worth noting that\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
     },
     {
-      "id": "mit-technology-review-s-most-popular-stories-of-2026",
-      "headline": "MIT Technology Review\u2019s most popular stories of 2026",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
-      "category": "Research",
-      "publishedAt": "2026-12-22T10:00:00+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.850512+00:00",
-      "quickScoop": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas.",
+      "id": "claude-is-refusing-to-do-a-ton-of-math-now",
+      "headline": "Claude is refusing to do a ton of math now",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "category": "New Models",
+      "publishedAt": "2026-12-23T15:13:22+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.350242+00:00",
+      "quickScoop": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
       "summary": [
-        "Before we dive into whatever 2027 may hold, let\u2019s take a brief look back at the\u2026",
-        "10 Breakthrough Technologies 2026 An icon, a legend, a staple of our newsroom.",
-        "We\u2019ve published the list for over 20 years, and readers love tearing into our carefully considered\u2026",
-        "This year, we deemed sodium-ion batteries, mechanistic interpretability, and embryo scoring as worthy items.",
-        "Don\u2019t worry: The 2027 edition is dropping on January 12, so you won\u2019t be in suspense\u2026"
+        "So capable, apparently, that the company felt compelled to throttle them.",
+        "Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as\u2026",
+        "The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which\u2026"
       ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
-      "readingTimeMinutes": 3,
+      "readingTimeMinutes": 2,
       "previousMentions": [
         {
-          "date": "2026-11-29",
-          "headline": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-          "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+          "date": "2026-12-20",
+          "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
         }
       ],
       "followUpLabel": "New Development",
-      "threadId": "the-download-innovators-under-35-nominations-are-open-and-a",
-      "simplerExplanation": "As a newsroom covering emerging technology, we were relentlessly busy in 2026."
+      "threadId": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio"
     },
     {
       "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
@@ -72,7 +172,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-22T22:54:35+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.661145+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.350444+00:00",
       "quickScoop": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
       "summary": [
         "Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and\u2026",
@@ -84,188 +184,58 @@
       "readingTimeMinutes": 2
     },
     {
-      "id": "no-human-in-the-loop",
-      "headline": "No human in the loop",
+      "id": "meta-is-glasslighting-me-on-smart-glasses-privacy",
+      "headline": "Meta is glasslighting me on smart glasses privacy",
       "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "category": "Health & Education",
-      "publishedAt": "2026-12-23T12:00:00+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.660983+00:00",
-      "quickScoop": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its\u2026",
-      "summary": [
-        "Your family is likely wealthy by any conventional definition, as tuition typically runs between $40,000 and\u2026",
-        "You arrive at your local \"campus\" in the morning, sit down with your laptop, and open\u2026"
-      ],
-      "whyItMatters": "AI in health and education can directly touch care and learning for a huge number of people.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "ai-in-science-5-existential-questions-answered",
-      "headline": "AI in science: 5 existential questions, answered",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "category": "Research",
-      "publishedAt": "2026-12-22T10:00:00+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.849992+00:00",
-      "quickScoop": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
-      "summary": [
-        "Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It\u2026",
-        "Adam was the first machine credited with making and physically testing its own discoveries.",
-        "Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers\u2026",
-        "But every headline about a grand math challenge solved or a predictive model made more precise\u2026",
-        "Sociologist James Evans and philosopher Eamon Duede call this era \u201cScience After Science.\u201d As for top-shelf\u2026"
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "The first robot designed to perform scientific research all on its own was called Adam."
-    }
-  ],
-  "moreStories": [
-    {
-      "id": "mathematicians-challenge-openai-to-show-its-receipts",
-      "headline": "Mathematicians challenge OpenAI to show its receipts",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "category": "Research",
-      "publishedAt": "2026-12-22T19:43:10+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.661212+00:00",
-      "quickScoop": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know -\u2026",
-      "summary": [
-        "Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for how they\u2026",
-        "Now, exasperated mathemati..."
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2,
-      "simplerExplanation": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world."
-    },
-    {
-      "id": "this-99-phone-has-a-vibe-codable-os",
-      "headline": "This $99 phone has a vibe-codable OS",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "originalUrl": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
       "category": "Tools & Apps",
-      "publishedAt": "2026-12-23T10:39:56+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.661065+00:00",
-      "quickScoop": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
+      "publishedAt": "2026-12-23T12:30:00+00:00",
+      "fetchedAt": "2026-12-24T12:14:28.350330+00:00",
+      "quickScoop": "This probably isn\u2019t what Meta meant by facial blurring. Last month, I got a strange email from Meta.",
       "summary": [
-        "The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating\u2026",
-        "You can tinker with that operating system, alongside building your own apps from scratch.",
-        "That's something you'll want to do with this phone, because it only comes with six apps\u2026",
-        "That means you'll need..."
+        "A spokesperson, Thomas Richards, reached out to tell me the company for years had included a\u2026",
+        "He said the feature automatically hides faces and bystander audio before it's sent to the company's\u2026",
+        "This was strange because I've been closely covering Meta's AI glasses for years, and I'd never\u2026",
+        "It was Google's new smart glasses that prompted Meta to reach out."
       ],
       "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
       "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "why-biologists-sense-an-ai-reckoning-ahead",
-      "headline": "Why biologists sense an AI reckoning ahead",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "category": "Research",
-      "publishedAt": "2026-12-21T19:26:41+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.851070+00:00",
-      "quickScoop": "Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were \u201cnovel, unusual, or unprecedented that would, if\u2026",
-      "summary": [
-        "To some they were just AI slop\u2014one professor at Johns Hopkins called the conjectures \u201c trivialities\u2026",
-        "Anthropic\u2019s competition piled on too: \u201cScience isn\u2019t bottlenecked by a shortage of unverified conjectures,\u201d a researcher\u2026",
-        "But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer\u2026",
-        "He felt a mixture of awe and anxiety about his own relevance: \u201cYou\u2019re like, okay, well\u2014great\u2026",
-        "But can I still live here?"
-      ],
-      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "Last Thursday, Anthropic released more than 250 scientific conjectures\u2014unproven hypotheses\u2014on everything from shark genes to autoimmune diseases."
-    },
-    {
-      "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-mus",
-      "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-21T15:00:00+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.667164+00:00",
-      "quickScoop": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel\u2019s show about big ideas and other problems.",
-      "summary": [
-        "I\u2019m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid\u2026",
-        "Nilay, thank you for joining us right before the holidays to talk all things Decoder from\u2026",
-        "Nilay Patel: It took me like four years to figure out how to say \u201cbig ideas\u2026",
-        "It\u2019s actually really hard to say.",
-        "GO: Because there\u2019s a pause built into it."
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "previousMentions": [
-        {
-          "date": "2026-12-08",
-          "headline": "New York Times sues SpaceX over Grok copyright infringement",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-        }
-      ],
-      "followUpLabel": "New Development",
-      "threadId": "new-york-times-sues-spacex-over-grok-copyright-infringement",
-      "simplerExplanation": "This interview has been lightly edited by length and clarity."
-    },
-    {
-      "id": "the-download-ai-s-hidden-methane-problem-and-our-hunt-for-yo",
-      "headline": "The Download: AI\u2019s hidden methane problem and our hunt for young innovators",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "category": "New Models",
-      "publishedAt": "2026-12-21T13:10:00+00:00",
-      "fetchedAt": "2026-12-23T12:05:05.851667+00:00",
-      "quickScoop": "The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas.",
-      "summary": [
-        "Data center developers set to provide computing power to Anthropic, Google, Meta, and OpenAI plan to\u2026",
-        "Data centers powered by these engines can generate 70% more greenhouse gas pollution than facilities running\u2026",
-        "If all the proposed projects are built and run near full capacity, they could generate hundreds\u2026",
-        "Here\u2019s why developers are choosing them anyway\u2014and how to cut the damage. \u2014James Temple Help us\u2026",
-        "Now, we want your help to find the class of 2027."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [
-        "data-center"
-      ],
-      "readingTimeMinutes": 3
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "This probably isn\u2019t what Meta meant by facial blurring."
     }
   ],
   "termOfTheDayCandidateIds": [
-    "data-center"
+    "ai-safety"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-23",
-    "digestDate": "2026-12-23",
-    "question": "Which of these is the best definition of \"Data Center\"?",
+    "id": "challenge-2026-12-24",
+    "digestDate": "2026-12-24",
+    "question": "Which of these is the best definition of \"AI Safety\"?",
     "choices": [
-      "Technology that lets computers do things that normally need human thinking, like understanding language, recognizing images, or making decisions.",
-      "The practice of carefully wording instructions to an AI system to get better, more accurate, or more useful results.",
-      "Laws and government rules that set requirements or limits on how AI systems can be built, sold, or used.",
-      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models."
+      "A way of building AI where a computer learns patterns from examples instead of being given step-by-step instructions by a programmer.",
+      "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want.",
+      "A specialized database that stores embeddings so an AI system can quickly search for the most similar pieces of information by meaning, not just exact text matches.",
+      "A defined way for one piece of software to request information or services from another, like a menu of actions one program offers to others."
     ],
-    "correctIndex": 3,
-    "explanation": "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models. The massive data center construction boom driven by AI is reshaping energy use, local economies, and environmental debates worldwide.",
-    "sourceTermId": "data-center"
+    "correctIndex": 1,
+    "explanation": "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want. As AI systems become more capable and widely used, AI safety research helps reduce real-world risks.",
+    "sourceTermId": "ai-safety"
   },
   "dailyActivity": {
-    "id": "role-play-a-tough-conversation",
-    "title": "Rehearse a tricky conversation before you have it",
-    "learningObjective": "How to think through a hard conversation calmly in advance.",
-    "tryThis": "Play the role of [person] in a conversation where I need to [bring up a raise / address a conflict / etc.]. React realistically so I can practice.",
-    "whyItWorks": "Rehearsing out loud, even with an AI, reduces anxiety and helps you find the right words before it matters.",
-    "category": "work"
+    "id": "simplify-legal-or-technical-text",
+    "title": "Translate confusing fine print into plain English",
+    "learningObjective": "How to understand terms, contracts, or technical text before agreeing to them.",
+    "tryThis": "Explain what this actually means for me in plain English, and flag anything that seems like it could matter: [paste text].",
+    "whyItWorks": "Dense legal or technical language is often simpler than it looks once it's restated plainly \u2014 just don't skip reading it entirely.",
+    "category": "everyday"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-23/0.mp3",
-    "data/audio/2026-12-23/1.mp3",
-    "data/audio/2026-12-23/2.mp3",
-    "data/audio/2026-12-23/3.mp3",
-    "data/audio/2026-12-23/4.mp3",
-    "data/audio/2026-12-23/5.mp3",
-    "data/audio/2026-12-23/6.mp3"
+    "data/audio/2026-12-24/0.mp3",
+    "data/audio/2026-12-24/1.mp3",
+    "data/audio/2026-12-24/2.mp3",
+    "data/audio/2026-12-24/3.mp3",
+    "data/audio/2026-12-24/4.mp3",
+    "data/audio/2026-12-24/5.mp3",
+    "data/audio/2026-12-24/6.mp3"
   ]
 }
