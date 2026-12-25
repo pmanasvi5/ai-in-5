@@ -2213,5 +2213,70 @@
     "category": "Tools & Apps",
     "keyTerms": [],
     "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+  },
+  {
+    "id": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
+    "digestDate": "2026-12-25",
+    "headline": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+  },
+  {
+    "id": "ai-is-giving-people-an-extreme-case-of-future-shock",
+    "digestDate": "2026-12-25",
+    "headline": "AI is giving people an extreme case of future shock",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  },
+  {
+    "id": "federal-surveillance-video-could-reveal-the-truth-about-bord",
+    "digestDate": "2026-12-25",
+    "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+    "source": "MIT Technology Review",
+    "category": "Health & Education",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+  },
+  {
+    "id": "the-download-science-s-existential-ai-crisis-and-the-right-t",
+    "digestDate": "2026-12-25",
+    "headline": "The Download: Science\u2019s existential AI crisis and the right to know",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+  },
+  {
+    "id": "meta-employees-knew-ai-answers-might-drive-traffic-away-from",
+    "digestDate": "2026-12-25",
+    "headline": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+  },
+  {
+    "id": "anthropic-s-ai-models-could-get-better-at-evading-oversight",
+    "digestDate": "2026-12-25",
+    "headline": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "ai-safety"
+    ],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  {
+    "id": "friend-s-ai-pendant-is-now-999-per-month",
+    "digestDate": "2026-12-25",
+    "headline": "Friend\u2019s AI pendant is now $999 per month",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
   }
 ]

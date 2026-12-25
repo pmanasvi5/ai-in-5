@@ -1,0 +1,181 @@
+{
+  "digestDate": "2026-12-25",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-25T12:00:33.245708+00:00",
+  "lastSuccessfulUpdate": "2026-12-25T12:00:33.245718+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
+      "headline": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "category": "New Models",
+      "publishedAt": "2026-12-24T18:00:00+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.468353+00:00",
+      "quickScoop": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+      "summary": [
+        "OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously\u2026",
+        "When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in\u2026",
+        "While the R1 launched as a mostly standalone AI gadget, Rabbit fou..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "ai-is-giving-people-an-extreme-case-of-future-shock",
+      "headline": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-24T10:00:00+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.584614+00:00",
+      "quickScoop": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing\u2026",
+      "summary": [
+        "Following Hyman\u2019s directions, Claude\u2019s agents built out the program, identified possible speakers, drafted emails, and more.",
+        "Hyman makes one thing clear: If he didn\u2019t have AI tools, the conference would never have\u2026",
+        "He prioritizes his son above all, and his job gives him the autonomy to do so.",
+        "Using Claude enabled him to bring value into the world while also preserving his leisure and\u2026",
+        "A counterpoint\u2014perhaps the most extreme counterpoint possible\u2014to this story made headlines just a month later."
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing\u2026"
+    },
+    {
+      "id": "federal-surveillance-video-could-reveal-the-truth-about-bord",
+      "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it.",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "category": "Health & Education",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.586469+00:00",
+      "quickScoop": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.",
+      "summary": [
+        "Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that\u2026",
+        "The autopsy concluded that he had died of hyperthermia.",
+        "This was the extent of the investigation into Edson\u2019s death. \u201cI trusted them with my eyes\u2026",
+        "Local authorities, he says, never mentioned that the place where his son\u2019s body was found is\u2026",
+        "This story is part of Dying on Camera, a collaboration between MIT Technology Review and Times\u2026"
+      ],
+      "whyItMatters": "AI in health and education can directly touch care and learning for a huge number of people.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "The investigator on the phone walked Ram\u00edrez through the results of the autopsy."
+    },
+    {
+      "id": "the-download-science-s-existential-ai-crisis-and-the-right-t",
+      "headline": "The Download: Science\u2019s existential AI crisis and the right to know",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-23T13:10:00+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.586898+00:00",
+      "quickScoop": "How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so advanced that even the smartest humans can\u2019t keep up.",
+      "summary": [
+        "Sociologist James Evans and philosopher Eamon Duede call this era \u201cScience After Science.\u201d The shifts are\u2026",
+        "If AI can make its own discoveries, what are humans for?",
+        "Is AI making junior scientists obsolete?",
+        "Could it be tilting the research playing field?",
+        "How can journals protect against AI slop?"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Its progress anticipates a time when machines are so advanced that even the smartest humans can\u2019t keep up."
+    },
+    {
+      "id": "meta-employees-knew-ai-answers-might-drive-traffic-away-from",
+      "headline": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-24T13:08:03+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.468417+00:00",
+      "quickScoop": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+      "summary": [
+        "One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta\u2026",
+        "One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "anthropic-s-ai-models-could-get-better-at-evading-oversight",
+      "headline": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "category": "New Models",
+      "publishedAt": "2026-12-23T16:07:21+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.468589+00:00",
+      "quickScoop": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says\u2026",
+      "summary": [
+        "METR's assessments took place between late September and early December, during which the researchers had employee-like\u2026",
+        "The organization analyzed a swath of internal data - includi..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "ai-safety"
+      ],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says\u2026"
+    },
+    {
+      "id": "friend-s-ai-pendant-is-now-999-per-month",
+      "headline": "Friend\u2019s AI pendant is now $999 per month",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-23T14:03:21+00:00",
+      "fetchedAt": "2026-12-25T12:00:15.468690+00:00",
+      "quickScoop": "Who can put a price on friendship? | Image: Friend AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market\u2026",
+      "summary": [
+        "Friend has now been redesigned as a \"much more premium experience,\" according to founder Avi Schiffmann\u2026",
+        "Don't worry though - existing pendant owners get the first three months for free!",
+        "That's a whopping $750 jump from its previous price of $249, and it's worth noting that\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "ai-safety"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-25",
+    "digestDate": "2026-12-25",
+    "question": "Which of these is the best definition of \"AI Safety\"?",
+    "choices": [
+      "A specialized database that stores embeddings so an AI system can quickly search for the most similar pieces of information by meaning, not just exact text matches.",
+      "A computer system made of many simple, connected parts that work together to recognize patterns, loosely modeled on how brain cells connect to each other.",
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
+      "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want."
+    ],
+    "correctIndex": 3,
+    "explanation": "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want. As AI systems become more capable and widely used, AI safety research helps reduce real-world risks.",
+    "sourceTermId": "ai-safety"
+  },
+  "dailyActivity": {
+    "id": "creative-writing-warmup",
+    "title": "Warm up a stuck creative project",
+    "learningObjective": "How to use AI as a brainstorming partner, not a ghostwriter.",
+    "tryThis": "I'm stuck on [story/project]. Ask me 5 questions about it that might help me figure out what happens next.",
+    "whyItWorks": "Being asked good questions often unlocks ideas faster than being handed an answer outright.",
+    "category": "creative"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-25/0.mp3",
+    "data/audio/2026-12-25/1.mp3",
+    "data/audio/2026-12-25/2.mp3",
+    "data/audio/2026-12-25/3.mp3",
+    "data/audio/2026-12-25/4.mp3",
+    "data/audio/2026-12-25/5.mp3",
+    "data/audio/2026-12-25/6.mp3"
+  ]
+}
