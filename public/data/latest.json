@@ -1,8 +1,8 @@
 {
-  "digestDate": "2026-12-26",
+  "digestDate": "2026-12-27",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-26T11:31:40.835252+00:00",
-  "lastSuccessfulUpdate": "2026-12-26T11:31:40.835261+00:00",
+  "generatedAt": "2026-12-27T11:39:55.462193+00:00",
+  "lastSuccessfulUpdate": "2026-12-27T11:39:55.462201+00:00",
   "status": "partial",
   "stories": [
     {
@@ -12,7 +12,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-25T12:00:00+00:00",
-      "fetchedAt": "2026-12-26T11:31:32.413121+00:00",
+      "fetchedAt": "2026-12-27T11:39:53.173515+00:00",
       "quickScoop": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
       "summary": [
         "But Huang himself wanted it - his post about being willing to come back signaled his\u2026",
@@ -33,72 +33,35 @@
       ],
       "followUpLabel": "New Development",
       "threadId": "silicon-valley-is-this-your-king"
-    },
-    {
-      "id": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul",
-      "headline": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "category": "New Models",
-      "publishedAt": "2026-12-24T18:00:00+00:00",
-      "fetchedAt": "2026-12-26T11:31:32.413185+00:00",
-      "quickScoop": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-      "summary": [
-        "OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously\u2026",
-        "When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in\u2026",
-        "While the R1 launched as a mostly standalone AI gadget, Rabbit fou..."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "meta-employees-knew-ai-answers-might-drive-traffic-away-from",
-      "headline": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-24T13:08:03+00:00",
-      "fetchedAt": "2026-12-26T11:31:32.413241+00:00",
-      "quickScoop": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
-      "summary": [
-        "One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta\u2026",
-        "One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic\u2026"
-      ],
-      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
     }
   ],
   "moreStories": [],
   "termOfTheDayCandidateIds": [],
   "dailyChallenge": {
-    "id": "challenge-2026-12-26",
-    "digestDate": "2026-12-26",
-    "question": "Which of these is the best definition of \"Fine-Tuning\"?",
+    "id": "challenge-2026-12-27",
+    "digestDate": "2026-12-27",
+    "question": "Which of these is the best definition of \"Retrieval-Augmented Generation\"?",
     "choices": [
-      "AI that can understand or create more than one type of content at once, such as text, images, audio, or video together.",
-      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
-      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
-      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models."
+      "A technique where an AI model looks up relevant information from an outside source before answering, instead of relying only on what it memorized during training.",
+      "The effort to make sure an AI system's goals and behavior actually match what its human users and developers intend.",
+      "An AI model's ability to call external programs, like a calculator, search engine, or calendar app, to complete a task more reliably.",
+      "When an AI system produces unfair or skewed results because of patterns, gaps, or imbalances in the data it was trained on."
     ],
-    "correctIndex": 1,
-    "explanation": "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task. Fine-tuning lets companies customize powerful AI models for their own needs without building one from scratch.",
-    "sourceTermId": "fine-tuning"
+    "correctIndex": 0,
+    "explanation": "A technique where an AI model looks up relevant information from an outside source before answering, instead of relying only on what it memorized during training. This technique helps AI give more accurate, up-to-date answers and reduces made-up information.",
+    "sourceTermId": "retrieval-augmented-generation"
   },
   "dailyActivity": {
-    "id": "generate-practice-questions",
-    "title": "Create your own practice test",
-    "learningObjective": "How to generate targeted practice material for an exam.",
-    "tryThis": "Based on these topics I need to study: [list them], write 5 practice questions at a moderate difficulty, with an answer key.",
-    "whyItWorks": "Practice testing is one of the most effective study techniques, and AI can generate unlimited fresh questions.",
-    "category": "school"
+    "id": "pressure-test-an-idea",
+    "title": "Pressure-test an idea before committing to it",
+    "learningObjective": "How to find holes in your own plan before others do.",
+    "tryThis": "Here's my plan: [describe it]. Play devil's advocate and give me the 3 strongest objections someone might raise.",
+    "whyItWorks": "It's much easier to fix a weak plan when you find the objections yourself, in private, ahead of time.",
+    "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-26/0.mp3",
-    "data/audio/2026-12-26/1.mp3",
-    "data/audio/2026-12-26/2.mp3",
-    "data/audio/2026-12-26/3.mp3",
-    "data/audio/2026-12-26/4.mp3"
+    "data/audio/2026-12-27/0.mp3",
+    "data/audio/2026-12-27/1.mp3",
+    "data/audio/2026-12-27/2.mp3"
   ]
 }
