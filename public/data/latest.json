@@ -1,67 +1,141 @@
 {
-  "digestDate": "2026-12-27",
+  "digestDate": "2026-12-28",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-27T11:39:55.462193+00:00",
-  "lastSuccessfulUpdate": "2026-12-27T11:39:55.462201+00:00",
-  "status": "partial",
+  "generatedAt": "2026-12-28T14:00:05.004757+00:00",
+  "lastSuccessfulUpdate": "2026-12-28T14:00:05.004766+00:00",
+  "status": "ok",
   "stories": [
     {
-      "id": "jensen-huang-and-the-dark-side-of-the-founder-myth",
-      "headline": "Jensen Huang and the dark side of the founder myth",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "category": "Policy & Regulation",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "fetchedAt": "2026-12-27T11:39:53.173515+00:00",
-      "quickScoop": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+      "id": "this-invisible-light-could-make-indoor-air-safer",
+      "headline": "This invisible light could make indoor air safer",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-28T10:00:00+00:00",
+      "fetchedAt": "2026-12-28T13:59:52.239465+00:00",
+      "quickScoop": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or\u2014if new disease-zapping lamps catch on\u2014a\u2026",
       "summary": [
-        "But Huang himself wanted it - his post about being willing to come back signaled his\u2026",
-        "Then, days later, we all watched Huang dig a deeper hole for himself in his congressional\u2026",
-        "At this point, I believe we are dealing with a man sunk so deep in delusion\u2026",
-        "Which is to say, we are dealing with a founder.",
-        "Nvidia, founded in 1993, actually..."
+        "These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air.",
+        "But as they move from lab to market, scientists disagree over whether they\u2019re actually ready for\u2026",
+        "Germicidal UV light is nothing new.",
+        "Hospitals, wastewater plants, and food processing facilities have used it for decades, but those systems employ\u2026",
+        "That\u2019s why air-disinfection systems typically confine the technology to ducts or aim it above people\u2019s heads."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs."
+    },
+    {
+      "id": "what-s-next-in-space-for-2027",
+      "headline": "What\u2019s next in space for 2027",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-28T10:00:00+00:00",
+      "fetchedAt": "2026-12-28T13:59:52.239949+00:00",
+      "quickScoop": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite.",
+      "summary": [
+        "The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size\u2026",
+        "Fittingly for this anniversary, 2027 is also poised to see quite a few firsts of its\u2026",
+        "Rebekah Reed, a former NASA official now at Harvard\u2019s Belfer Center, has her eyes set on\u2026",
+        "It will be a \u201cproof of concept\u201d year, she says, \u201cwhere we demonstrate that we can\u2026",
+        "The mission will send four astronauts into Earth orbit to practice rendezvousing and docking with moon\u2026"
       ],
       "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
       "keyTerms": [],
       "readingTimeMinutes": 3,
-      "previousMentions": [
-        {
-          "date": "2026-12-05",
-          "headline": "Silicon Valley, is this your king?",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-        }
+      "simplerExplanation": "In 2027 the world will mark 70 years since the dawn of the space age."
+    },
+    {
+      "id": "the-ai-race-to-where",
+      "headline": "The AI race to where?",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-28T12:00:00+00:00",
+      "fetchedAt": "2026-12-28T13:59:51.816455+00:00",
+      "quickScoop": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money\u2026",
+      "summary": [
+        "AI companies, investors, and politicians all need you to understand: This is urgent.",
+        "But a race to what, exactly?",
+        "It's almost comical that a concept invoked to explain so much of what happens in AI\u2026"
       ],
-      "followUpLabel": "New Development",
-      "threadId": "silicon-valley-is-this-your-king"
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough."
+    },
+    {
+      "id": "i-m-ready-to-hand-my-inbox-over-to-ai",
+      "headline": "I\u2019m ready to hand my inbox over to AI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-28T13:00:00+00:00",
+      "fetchedAt": "2026-12-28T13:59:51.816328+00:00",
+      "quickScoop": "If we can\u2019t abolish email, then let\u2019s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again.",
+      "summary": [
+        "I delete the emails, then they come right back the next day.",
+        "Managing an inbox is a chore that's rarely worth the effort.",
+        "But I think the time is near when we don't have to engage with an email\u2026",
+        "It can't come soon enough.",
+        "This summer, I noticed the AI agents I was testing were flagging a couple of interesting\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "the-year-ai-broke-our-faith-in-the-written-world",
+      "headline": "The year AI broke our faith in the written world",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "category": "New Models",
+      "publishedAt": "2026-12-28T12:30:00+00:00",
+      "fetchedAt": "2026-12-28T13:59:51.816396+00:00",
+      "quickScoop": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
+      "summary": [
+        "Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are\u2026",
+        "At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission\u2026",
+        "But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
     }
   ],
   "moreStories": [],
   "termOfTheDayCandidateIds": [],
   "dailyChallenge": {
-    "id": "challenge-2026-12-27",
-    "digestDate": "2026-12-27",
-    "question": "Which of these is the best definition of \"Retrieval-Augmented Generation\"?",
+    "id": "challenge-2026-12-28",
+    "digestDate": "2026-12-28",
+    "question": "Which of these is the best definition of \"Robotics\"?",
     "choices": [
-      "A technique where an AI model looks up relevant information from an outside source before answering, instead of relying only on what it memorized during training.",
+      "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want.",
+      "A large, general-purpose AI model trained on broad data, which can then be adapted or fine-tuned for many different specific tasks.",
       "The effort to make sure an AI system's goals and behavior actually match what its human users and developers intend.",
-      "An AI model's ability to call external programs, like a calculator, search engine, or calendar app, to complete a task more reliably.",
-      "When an AI system produces unfair or skewed results because of patterns, gaps, or imbalances in the data it was trained on."
+      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world."
     ],
-    "correctIndex": 0,
-    "explanation": "A technique where an AI model looks up relevant information from an outside source before answering, instead of relying only on what it memorized during training. This technique helps AI give more accurate, up-to-date answers and reduces made-up information.",
-    "sourceTermId": "retrieval-augmented-generation"
+    "correctIndex": 3,
+    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
+    "sourceTermId": "robotics"
   },
   "dailyActivity": {
-    "id": "pressure-test-an-idea",
-    "title": "Pressure-test an idea before committing to it",
-    "learningObjective": "How to find holes in your own plan before others do.",
-    "tryThis": "Here's my plan: [describe it]. Play devil's advocate and give me the 3 strongest objections someone might raise.",
-    "whyItWorks": "It's much easier to fix a weak plan when you find the objections yourself, in private, ahead of time.",
+    "id": "prep-for-interview",
+    "title": "Prepare for a job interview",
+    "learningObjective": "How to rehearse answers to common interview questions.",
+    "tryThis": "I'm interviewing for [role] at a [type of company]. Ask me 5 common interview questions for this role, one at a time, and give feedback on my answers.",
+    "whyItWorks": "Practicing out loud with feedback helps more than just reading generic interview tips.",
     "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-27/0.mp3",
-    "data/audio/2026-12-27/1.mp3",
-    "data/audio/2026-12-27/2.mp3"
+    "data/audio/2026-12-28/0.mp3",
+    "data/audio/2026-12-28/1.mp3",
+    "data/audio/2026-12-28/2.mp3",
+    "data/audio/2026-12-28/3.mp3",
+    "data/audio/2026-12-28/4.mp3",
+    "data/audio/2026-12-28/5.mp3",
+    "data/audio/2026-12-28/6.mp3"
   ]
 }
