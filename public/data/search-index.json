@@ -2359,5 +2359,99 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+  },
+  {
+    "id": "four-predictions-for-cybersecurity-in-2027",
+    "digestDate": "2026-12-29",
+    "headline": "Four predictions for cybersecurity in 2027",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+  },
+  {
+    "id": "a-guide-to-congress-big-plans-for-big-tech",
+    "digestDate": "2026-12-29",
+    "headline": "A guide to Congress\u2019 big plans for Big Tech",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [
+      "ai-regulation"
+    ],
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+  },
+  {
+    "id": "this-invisible-light-could-make-indoor-air-safer",
+    "digestDate": "2026-12-29",
+    "headline": "This invisible light could make indoor air safer",
+    "source": "MIT Technology Review",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"
+  },
+  {
+    "id": "what-s-next-in-space-for-2027",
+    "digestDate": "2026-12-29",
+    "headline": "What\u2019s next in space for 2027",
+    "source": "MIT Technology Review",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
+  },
+  {
+    "id": "anthropic-removes-claude-feature-that-silently-scanned-your",
+    "digestDate": "2026-12-29",
+    "headline": "Anthropic removes Claude feature that silently scanned your devices",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  {
+    "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slo",
+    "digestDate": "2026-12-29",
+    "headline": "Claude\u2019s office suite is a logical step toward workplace slopification",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "prompt"
+    ],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+  },
+  {
+    "id": "trump-refuses-to-sign-tougher-ai-export-control-bill-but-wil",
+    "digestDate": "2026-12-29",
+    "headline": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+  },
+  {
+    "id": "the-ai-race-to-where",
+    "digestDate": "2026-12-29",
+    "headline": "The AI race to where?",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
+  },
+  {
+    "id": "i-m-ready-to-hand-my-inbox-over-to-ai",
+    "digestDate": "2026-12-29",
+    "headline": "I\u2019m ready to hand my inbox over to AI",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+  },
+  {
+    "id": "the-year-ai-broke-our-faith-in-the-written-world",
+    "digestDate": "2026-12-29",
+    "headline": "The year AI broke our faith in the written world",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
   }
 ]

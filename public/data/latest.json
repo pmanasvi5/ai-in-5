@@ -1,10 +1,51 @@
 {
-  "digestDate": "2026-12-28",
+  "digestDate": "2026-12-29",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-28T14:00:05.004757+00:00",
-  "lastSuccessfulUpdate": "2026-12-28T14:00:05.004766+00:00",
+  "generatedAt": "2026-12-29T13:24:43.071299+00:00",
+  "lastSuccessfulUpdate": "2026-12-29T13:24:43.071307+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "four-predictions-for-cybersecurity-in-2027",
+      "headline": "Four predictions for cybersecurity in 2027",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-29T10:00:00+00:00",
+      "fetchedAt": "2026-12-29T13:24:24.028368+00:00",
+      "quickScoop": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune.",
+      "summary": [
+        "Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered\u2026",
+        "In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries\u2026",
+        "Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed\u2026",
+        "AI is progressing fast, and cybersecurity firms have their hands full responding to automated and AI-assisted\u2026",
+        "Existing AI models like Anthropic\u2019s Mythos are already \u201can amalgamation of every hacker, every security researcher\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Not even the world\u2019s biggest companies or government agencies were immune."
+    },
+    {
+      "id": "a-guide-to-congress-big-plans-for-big-tech",
+      "headline": "A guide to Congress\u2019 big plans for Big Tech",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.791031+00:00",
+      "quickScoop": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+      "summary": [
+        "The election was dominated by messaging about accountability and affordability, some of which was connected to\u2026",
+        "Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "ai-regulation"
+      ],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Come January 3rd, they'll get a chance to put those plans into action."
+    },
     {
       "id": "this-invisible-light-could-make-indoor-air-safer",
       "headline": "This invisible light could make indoor air safer",
@@ -12,7 +53,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
       "category": "Safety & Security",
       "publishedAt": "2026-12-28T10:00:00+00:00",
-      "fetchedAt": "2026-12-28T13:59:52.239465+00:00",
+      "fetchedAt": "2026-12-29T13:24:24.028778+00:00",
       "quickScoop": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person\u2019s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or\u2014if new disease-zapping lamps catch on\u2014a\u2026",
       "summary": [
         "These lamps, which use a light called far-UVC, could continuously scrub pathogens from indoor air.",
@@ -33,7 +74,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-28T10:00:00+00:00",
-      "fetchedAt": "2026-12-28T13:59:52.239949+00:00",
+      "fetchedAt": "2026-12-29T13:24:24.029228+00:00",
       "quickScoop": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite.",
       "summary": [
         "The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size\u2026",
@@ -48,13 +89,94 @@
       "simplerExplanation": "In 2027 the world will mark 70 years since the dawn of the space age."
     },
     {
+      "id": "anthropic-removes-claude-feature-that-silently-scanned-your",
+      "headline": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-29T11:11:29+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.791088+00:00",
+      "quickScoop": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese\u2026",
+      "summary": [
+        "Information gathered by the feature included details about hardware specifications, security software, and even user activity.",
+        "In an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slo",
+      "headline": "Claude\u2019s office suite is a logical step toward workplace slopification",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "category": "New Models",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.790967+00:00",
+      "quickScoop": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why\u2026",
+      "summary": [
+        "But something slippery nagged at me as I tried using Claude's office suite over the past\u2026",
+        "The AI office looks innocent enough.",
+        "On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included.",
+        "But Microsoft Office (Claude's Version) is a little more malleable than the enter..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "prompt"
+      ],
+      "readingTimeMinutes": 3,
+      "previousMentions": [
+        {
+          "date": "2026-12-24",
+          "headline": "Claude is refusing to do a ton of math now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        },
+        {
+          "date": "2026-12-20",
+          "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        }
+      ],
+      "followUpLabel": "Story Update",
+      "threadId": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
+      "simplerExplanation": "If you spend a lot of time with Claude at work, and I know people who do, then why\u2026"
+    },
+    {
+      "id": "trump-refuses-to-sign-tougher-ai-export-control-bill-but-wil",
+      "headline": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-28T15:13:10+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.791148+00:00",
+      "quickScoop": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
+      "summary": [
+        "In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and\u2026",
+        "It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-22",
+          "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+          "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+        }
+      ],
+      "followUpLabel": "New Development",
+      "threadId": "nvidia-scandal-propels-congress-to-crack-down-on-chip-export"
+    },
+    {
       "id": "the-ai-race-to-where",
       "headline": "The AI race to where?",
       "source": "The Verge",
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
       "category": "Safety & Security",
       "publishedAt": "2026-12-28T12:00:00+00:00",
-      "fetchedAt": "2026-12-28T13:59:51.816455+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.791328+00:00",
       "quickScoop": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money\u2026",
       "summary": [
         "AI companies, investors, and politicians all need you to understand: This is urgent.",
@@ -73,7 +195,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "category": "Tools & Apps",
       "publishedAt": "2026-12-28T13:00:00+00:00",
-      "fetchedAt": "2026-12-28T13:59:51.816328+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.791220+00:00",
       "quickScoop": "If we can\u2019t abolish email, then let\u2019s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again.",
       "summary": [
         "I delete the emails, then they come right back the next day.",
@@ -93,7 +215,7 @@
       "originalUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
       "category": "New Models",
       "publishedAt": "2026-12-28T12:30:00+00:00",
-      "fetchedAt": "2026-12-28T13:59:51.816396+00:00",
+      "fetchedAt": "2026-12-29T13:24:23.791275+00:00",
       "quickScoop": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
       "summary": [
         "Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are\u2026",
@@ -105,37 +227,39 @@
       "readingTimeMinutes": 2
     }
   ],
-  "moreStories": [],
-  "termOfTheDayCandidateIds": [],
+  "termOfTheDayCandidateIds": [
+    "ai-regulation",
+    "prompt"
+  ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-28",
-    "digestDate": "2026-12-28",
-    "question": "Which of these is the best definition of \"Robotics\"?",
+    "id": "challenge-2026-12-29",
+    "digestDate": "2026-12-29",
+    "question": "Which of these is the best definition of \"Prompt\"?",
     "choices": [
-      "The field focused on making sure AI systems behave reliably, avoid causing harm, and stay aligned with what people actually want.",
-      "A large, general-purpose AI model trained on broad data, which can then be adapted or fine-tuned for many different specific tasks.",
-      "The effort to make sure an AI system's goals and behavior actually match what its human users and developers intend.",
-      "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world."
+      "Taking an already-trained AI model and training it further on a smaller, specific set of data so it gets better at a particular task.",
+      "The practice of carefully wording instructions to an AI system to get better, more accurate, or more useful results.",
+      "The text, question, or instruction you give an AI system to tell it what you want it to do.",
+      "A computer system made of many simple, connected parts that work together to recognize patterns, loosely modeled on how brain cells connect to each other."
     ],
-    "correctIndex": 3,
-    "explanation": "The field that combines engineering and AI to build physical machines that can sense their surroundings and act in the real world. Pairing AI with robotics is extending automation from screens into physical tasks like manufacturing and logistics.",
-    "sourceTermId": "robotics"
+    "correctIndex": 2,
+    "explanation": "The text, question, or instruction you give an AI system to tell it what you want it to do. How you phrase a prompt can change the quality of an AI's response, which is why prompt writing has become its own skill.",
+    "sourceTermId": "prompt"
   },
   "dailyActivity": {
-    "id": "prep-for-interview",
-    "title": "Prepare for a job interview",
-    "learningObjective": "How to rehearse answers to common interview questions.",
-    "tryThis": "I'm interviewing for [role] at a [type of company]. Ask me 5 common interview questions for this role, one at a time, and give feedback on my answers.",
-    "whyItWorks": "Practicing out loud with feedback helps more than just reading generic interview tips.",
+    "id": "organize-a-to-do-list",
+    "title": "Turn a messy to-do list into a real plan",
+    "learningObjective": "How to prioritize tasks instead of just listing them.",
+    "tryThis": "Here's my to-do list: [paste it]. Group these into 'urgent', 'important but not urgent', and 'can wait', and suggest what to tackle first.",
+    "whyItWorks": "AI can spot patterns and dependencies in a list faster than staring at it yourself.",
     "category": "work"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-28/0.mp3",
-    "data/audio/2026-12-28/1.mp3",
-    "data/audio/2026-12-28/2.mp3",
-    "data/audio/2026-12-28/3.mp3",
-    "data/audio/2026-12-28/4.mp3",
-    "data/audio/2026-12-28/5.mp3",
-    "data/audio/2026-12-28/6.mp3"
+    "data/audio/2026-12-29/0.mp3",
+    "data/audio/2026-12-29/1.mp3",
+    "data/audio/2026-12-29/2.mp3",
+    "data/audio/2026-12-29/3.mp3",
+    "data/audio/2026-12-29/4.mp3",
+    "data/audio/2026-12-29/5.mp3",
+    "data/audio/2026-12-29/6.mp3"
   ]
 }
