@@ -1,0 +1,234 @@
+{
+  "digestDate": "2026-12-30",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-30T12:39:42.688901+00:00",
+  "lastSuccessfulUpdate": "2026-12-30T12:39:42.688909+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "here-are-the-climate-highs-and-lows-of-2026",
+      "headline": "Here are the climate highs and lows of 2026",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "category": "Research",
+      "publishedAt": "2026-12-30T10:00:00+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.348549+00:00",
+      "quickScoop": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.",
+      "summary": [
+        "But 2026 was a particularly whiplash-inducing year.",
+        "Renewable power smashed records around the world, and support for climate action is growing in many\u2026",
+        "On the other hand, a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash\u2026",
+        "Global temperatures continued to climb as well, surpassing 2 \u00b0C above preindustrial levels in November.",
+        "As the year comes to a close, our senior climate reporter Casey Crownhart and senior climate\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts."
+    },
+    {
+      "id": "four-predictions-for-cybersecurity-in-2027",
+      "headline": "Four predictions for cybersecurity in 2027",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-29T10:00:00+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.351520+00:00",
+      "quickScoop": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune.",
+      "summary": [
+        "Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered\u2026",
+        "In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries\u2026",
+        "Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed\u2026",
+        "AI is progressing fast, and cybersecurity firms have their hands full responding to automated and AI-assisted\u2026",
+        "Existing AI models like Anthropic\u2019s Mythos are already \u201can amalgamation of every hacker, every security researcher\u2026"
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Not even the world\u2019s biggest companies or government agencies were immune."
+    },
+    {
+      "id": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l",
+      "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-30T11:00:48+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.169854+00:00",
+      "quickScoop": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+      "summary": [
+        "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from\u2026",
+        "It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily\u2026",
+        "While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "the-year-ai-hacked-it-all",
+      "headline": "The year AI hacked it all",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-30T12:00:00+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.169769+00:00",
+      "quickScoop": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+      "summary": [
+        "Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure\u2026",
+        "Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web\u2026",
+        "Immediately after,..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run."
+    },
+    {
+      "id": "meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai",
+      "headline": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "Research",
+      "publishedAt": "2026-12-29T22:44:41+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.169947+00:00",
+      "quickScoop": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a\u2026",
+      "summary": [
+        "In a recording obtained by the paper, he said, \"We're such retards.",
+        "Humans are so stupid.",
+        "AI is definitely going to be better at building businesses than humans.\" The quotes have a\u2026",
+        "Recently, Zuckerberg wrote about entrepreneurship, for example, saying in his manifesto that \"everyone will have powerful..."
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "a-guide-to-congress-big-plans-for-big-tech",
+      "headline": "A guide to Congress\u2019 big plans for Big Tech",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.170181+00:00",
+      "quickScoop": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+      "summary": [
+        "The election was dominated by messaging about accountability and affordability, some of which was connected to\u2026",
+        "Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "ai-regulation"
+      ],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Come January 3rd, they'll get a chance to put those plans into action."
+    },
+    {
+      "id": "playstation-has-been-training-ai-on-your-personal-data-for-m",
+      "headline": "PlayStation has been training AI on your personal data for months",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "category": "New Models",
+      "publishedAt": "2026-12-29T13:57:14+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.170035+00:00",
+      "quickScoop": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+      "summary": [
+        "According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December\u2026",
+        "Here's the full notification that was emailed out to PlayStation users: We want to let you\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "anthropic-removes-claude-feature-that-silently-scanned-your",
+      "headline": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-29T11:11:29+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.170249+00:00",
+      "quickScoop": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese\u2026",
+      "summary": [
+        "Information gathered by the feature included details about hardware specifications, security software, and even user activity.",
+        "In an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slo",
+      "headline": "Claude\u2019s office suite is a logical step toward workplace slopification",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "category": "New Models",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "fetchedAt": "2026-12-30T12:39:28.170112+00:00",
+      "quickScoop": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why\u2026",
+      "summary": [
+        "But something slippery nagged at me as I tried using Claude's office suite over the past\u2026",
+        "The AI office looks innocent enough.",
+        "On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included.",
+        "But Microsoft Office (Claude's Version) is a little more malleable than the enter..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "prompt"
+      ],
+      "readingTimeMinutes": 3,
+      "previousMentions": [
+        {
+          "date": "2026-12-24",
+          "headline": "Claude is refusing to do a ton of math now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        },
+        {
+          "date": "2026-12-20",
+          "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        }
+      ],
+      "followUpLabel": "Story Update",
+      "threadId": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
+      "simplerExplanation": "If you spend a lot of time with Claude at work, and I know people who do, then why\u2026"
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "ai-regulation",
+    "prompt"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-30",
+    "digestDate": "2026-12-30",
+    "question": "Which of these is the best definition of \"Prompt\"?",
+    "choices": [
+      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models.",
+      "When an AI system produces unfair or skewed results because of patterns, gaps, or imbalances in the data it was trained on.",
+      "The text, question, or instruction you give an AI system to tell it what you want it to do.",
+      "Running AI models directly on a local device, like a phone or camera, instead of sending data to a remote server."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text, question, or instruction you give an AI system to tell it what you want it to do. How you phrase a prompt can change the quality of an AI's response, which is why prompt writing has become its own skill.",
+    "sourceTermId": "prompt"
+  },
+  "dailyActivity": {
+    "id": "understand-a-complex-document",
+    "title": "Get the gist of a dense document fast",
+    "learningObjective": "How to extract the key points from something long and complicated.",
+    "tryThis": "Summarize this in plain English, then list the 3 most important things I need to know or do: [paste document text].",
+    "whyItWorks": "Separating 'what it says' from 'what I need to act on' makes dense text far less overwhelming.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-30/0.mp3",
+    "data/audio/2026-12-30/1.mp3",
+    "data/audio/2026-12-30/2.mp3",
+    "data/audio/2026-12-30/3.mp3",
+    "data/audio/2026-12-30/4.mp3",
+    "data/audio/2026-12-30/5.mp3",
+    "data/audio/2026-12-30/6.mp3"
+  ]
+}
