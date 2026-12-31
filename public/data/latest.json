@@ -1,10 +1,29 @@
 {
-  "digestDate": "2026-12-30",
+  "digestDate": "2026-12-31",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2026-12-30T12:39:42.688901+00:00",
-  "lastSuccessfulUpdate": "2026-12-30T12:39:42.688909+00:00",
+  "generatedAt": "2026-12-31T12:56:31.414332+00:00",
+  "lastSuccessfulUpdate": "2026-12-31T12:56:31.414340+00:00",
   "status": "ok",
   "stories": [
+    {
+      "id": "2026-s-biggest-power-play",
+      "headline": "2026\u2019s biggest power play",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-31T12:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.941905+00:00",
+      "quickScoop": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+      "summary": [
+        "Local utility Entergy intended to build three new gas plants to meet the energy demands of\u2026",
+        "These plans were more than enough to trigger fears about how additional demand might raise electricity\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 2
+    },
     {
       "id": "here-are-the-climate-highs-and-lows-of-2026",
       "headline": "Here are the climate highs and lows of 2026",
@@ -12,7 +31,7 @@
       "originalUrl": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
       "category": "Research",
       "publishedAt": "2026-12-30T10:00:00+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.348549+00:00",
+      "fetchedAt": "2026-12-31T12:56:21.186624+00:00",
       "quickScoop": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.",
       "summary": [
         "But 2026 was a particularly whiplash-inducing year.",
@@ -27,34 +46,13 @@
       "simplerExplanation": "We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts."
     },
     {
-      "id": "four-predictions-for-cybersecurity-in-2027",
-      "headline": "Four predictions for cybersecurity in 2027",
-      "source": "MIT Technology Review",
-      "originalUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "category": "Safety & Security",
-      "publishedAt": "2026-12-29T10:00:00+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.351520+00:00",
-      "quickScoop": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune.",
-      "summary": [
-        "Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered\u2026",
-        "In December, rumors spread that AI had broken encryption that secures the internet. (While the discoveries\u2026",
-        "Most of the recent outages were resolved fairly quickly, but plenty of security experts are alarmed\u2026",
-        "AI is progressing fast, and cybersecurity firms have their hands full responding to automated and AI-assisted\u2026",
-        "Existing AI models like Anthropic\u2019s Mythos are already \u201can amalgamation of every hacker, every security researcher\u2026"
-      ],
-      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
-      "keyTerms": [],
-      "readingTimeMinutes": 3,
-      "simplerExplanation": "Not even the world\u2019s biggest companies or government agencies were immune."
-    },
-    {
       "id": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l",
       "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "source": "The Verge",
       "originalUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "category": "Tools & Apps",
       "publishedAt": "2026-12-30T11:00:48+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.169854+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942090+00:00",
       "quickScoop": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
       "summary": [
         "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from\u2026",
@@ -66,13 +64,73 @@
       "readingTimeMinutes": 2
     },
     {
+      "id": "google-s-gemini-ai-code-breach-is-being-investigated-by-the",
+      "headline": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "category": "New Models",
+      "publishedAt": "2026-12-30T14:28:47+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.941966+00:00",
+      "quickScoop": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency\u2026",
+      "summary": [
+        "In the absence of detailed information on what was stolen, speculation has spread on X and\u2026",
+        "Weights, the numerical parameters that determine how AI models achieve their outputs, would..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "parameters"
+      ],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-14",
+          "headline": "Gemini AI is getting a Muse-like agentic makeover",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+        },
+        {
+          "date": "2026-12-09",
+          "headline": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Google\u2019s new Gemini transcription models are built right into the app",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        }
+      ],
+      "followUpLabel": "Story Update",
+      "threadId": "google-s-new-gemini-transcription-models-are-built-right-int",
+      "simplerExplanation": "Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency\u2026"
+    },
+    {
+      "id": "nvidia-funded-an-explosion-of-ai-companies-now-it-might-leav",
+      "headline": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "category": "New Models",
+      "publishedAt": "2026-12-30T13:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942010+00:00",
+      "quickScoop": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+      "summary": [
+        "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta\u2026",
+        "These companies buy Nvidia chips, and Nvidia props them up.",
+        "Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave's fourth-biggest customer\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The industry was built with a great deal of support from Nvidia."
+    }
+  ],
+  "moreStories": [
+    {
       "id": "the-year-ai-hacked-it-all",
       "headline": "The year AI hacked it all",
       "source": "The Verge",
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "category": "Safety & Security",
       "publishedAt": "2026-12-30T12:00:00+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.169769+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942049+00:00",
       "quickScoop": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
       "summary": [
         "Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure\u2026",
@@ -91,7 +149,7 @@
       "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "category": "Research",
       "publishedAt": "2026-12-29T22:44:41+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.169947+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942140+00:00",
       "quickScoop": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a\u2026",
       "summary": [
         "In a recording obtained by the paper, he said, \"We're such retards.",
@@ -102,9 +160,7 @@
       "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
       "keyTerms": [],
       "readingTimeMinutes": 3
-    }
-  ],
-  "moreStories": [
+    },
     {
       "id": "a-guide-to-congress-big-plans-for-big-tech",
       "headline": "A guide to Congress\u2019 big plans for Big Tech",
@@ -112,7 +168,7 @@
       "originalUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "category": "Policy & Regulation",
       "publishedAt": "2026-12-29T13:00:00+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.170181+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942262+00:00",
       "quickScoop": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
       "summary": [
         "The election was dominated by messaging about accountability and affordability, some of which was connected to\u2026",
@@ -132,7 +188,7 @@
       "originalUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
       "category": "New Models",
       "publishedAt": "2026-12-29T13:57:14+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.170035+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942181+00:00",
       "quickScoop": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
       "summary": [
         "According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December\u2026",
@@ -141,94 +197,42 @@
       "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
       "keyTerms": [],
       "readingTimeMinutes": 2
-    },
-    {
-      "id": "anthropic-removes-claude-feature-that-silently-scanned-your",
-      "headline": "Anthropic removes Claude feature that silently scanned your devices",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-29T11:11:29+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.170249+00:00",
-      "quickScoop": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese\u2026",
-      "summary": [
-        "Information gathered by the feature included details about hardware specifications, security software, and even user activity.",
-        "In an updated Claude Support article, Anthropic said the module was a \"fraud prevention test\" that\u2026"
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slo",
-      "headline": "Claude\u2019s office suite is a logical step toward workplace slopification",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "category": "New Models",
-      "publishedAt": "2026-12-29T13:00:00+00:00",
-      "fetchedAt": "2026-12-30T12:39:28.170112+00:00",
-      "quickScoop": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why\u2026",
-      "summary": [
-        "But something slippery nagged at me as I tried using Claude's office suite over the past\u2026",
-        "The AI office looks innocent enough.",
-        "On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included.",
-        "But Microsoft Office (Claude's Version) is a little more malleable than the enter..."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [
-        "prompt"
-      ],
-      "readingTimeMinutes": 3,
-      "previousMentions": [
-        {
-          "date": "2026-12-24",
-          "headline": "Claude is refusing to do a ton of math now",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-        },
-        {
-          "date": "2026-12-20",
-          "headline": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-        }
-      ],
-      "followUpLabel": "Story Update",
-      "threadId": "anthropic-wants-scientists-to-test-claude-s-thousands-of-bio",
-      "simplerExplanation": "If you spend a lot of time with Claude at work, and I know people who do, then why\u2026"
     }
   ],
   "termOfTheDayCandidateIds": [
-    "ai-regulation",
-    "prompt"
+    "data-center",
+    "parameters",
+    "ai-regulation"
   ],
   "dailyChallenge": {
-    "id": "challenge-2026-12-30",
-    "digestDate": "2026-12-30",
-    "question": "Which of these is the best definition of \"Prompt\"?",
+    "id": "challenge-2026-12-31",
+    "digestDate": "2026-12-31",
+    "question": "Which of these is the best definition of \"Parameters\"?",
     "choices": [
-      "A large facility packed with computer servers, used to store data and run large-scale computing tasks, including training and running AI models.",
-      "When an AI system produces unfair or skewed results because of patterns, gaps, or imbalances in the data it was trained on.",
-      "The text, question, or instruction you give an AI system to tell it what you want it to do.",
-      "Running AI models directly on a local device, like a phone or camera, instead of sending data to a remote server."
+      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
+      "AI systems designed to take actions and make decisions on their own, with little or no step-by-step human guidance.",
+      "A software program designed to hold a conversation with a person, often using text or voice.",
+      "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns."
     ],
-    "correctIndex": 2,
-    "explanation": "The text, question, or instruction you give an AI system to tell it what you want it to do. How you phrase a prompt can change the quality of an AI's response, which is why prompt writing has become its own skill.",
-    "sourceTermId": "prompt"
+    "correctIndex": 3,
+    "explanation": "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns. Parameter count is one rough indicator of a model's scale and potential capability, though not the only one.",
+    "sourceTermId": "parameters"
   },
   "dailyActivity": {
-    "id": "understand-a-complex-document",
-    "title": "Get the gist of a dense document fast",
-    "learningObjective": "How to extract the key points from something long and complicated.",
-    "tryThis": "Summarize this in plain English, then list the 3 most important things I need to know or do: [paste document text].",
-    "whyItWorks": "Separating 'what it says' from 'what I need to act on' makes dense text far less overwhelming.",
+    "id": "write-better-prompts",
+    "title": "Write a prompt that actually gets what you want",
+    "learningObjective": "What makes one prompt work better than another.",
+    "tryThis": "Take a request you'd normally type in one vague sentence, and add: the audience, the format you want, and one example of 'good' output. Compare the two results.",
+    "whyItWorks": "Specifics about audience, format, and examples are usually what separates a mediocre AI answer from a great one.",
     "category": "everyday"
   },
   "audioBriefingSegments": [
-    "data/audio/2026-12-30/0.mp3",
-    "data/audio/2026-12-30/1.mp3",
-    "data/audio/2026-12-30/2.mp3",
-    "data/audio/2026-12-30/3.mp3",
-    "data/audio/2026-12-30/4.mp3",
-    "data/audio/2026-12-30/5.mp3",
-    "data/audio/2026-12-30/6.mp3"
+    "data/audio/2026-12-31/0.mp3",
+    "data/audio/2026-12-31/1.mp3",
+    "data/audio/2026-12-31/2.mp3",
+    "data/audio/2026-12-31/3.mp3",
+    "data/audio/2026-12-31/4.mp3",
+    "data/audio/2026-12-31/5.mp3",
+    "data/audio/2026-12-31/6.mp3"
   ]
 }

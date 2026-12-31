@@ -1,0 +1,238 @@
+{
+  "digestDate": "2026-12-31",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2026-12-31T12:56:31.414332+00:00",
+  "lastSuccessfulUpdate": "2026-12-31T12:56:31.414340+00:00",
+  "status": "ok",
+  "stories": [
+    {
+      "id": "2026-s-biggest-power-play",
+      "headline": "2026\u2019s biggest power play",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-31T12:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.941905+00:00",
+      "quickScoop": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+      "summary": [
+        "Local utility Entergy intended to build three new gas plants to meet the energy demands of\u2026",
+        "These plans were more than enough to trigger fears about how additional demand might raise electricity\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [
+        "data-center"
+      ],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "here-are-the-climate-highs-and-lows-of-2026",
+      "headline": "Here are the climate highs and lows of 2026",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+      "category": "Research",
+      "publishedAt": "2026-12-30T10:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:21.186624+00:00",
+      "quickScoop": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.",
+      "summary": [
+        "But 2026 was a particularly whiplash-inducing year.",
+        "Renewable power smashed records around the world, and support for climate action is growing in many\u2026",
+        "On the other hand, a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash\u2026",
+        "Global temperatures continued to climb as well, surpassing 2 \u00b0C above preindustrial levels in November.",
+        "As the year comes to a close, our senior climate reporter Casey Crownhart and senior climate\u2026"
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts."
+    },
+    {
+      "id": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l",
+      "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "category": "Tools & Apps",
+      "publishedAt": "2026-12-30T11:00:48+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942090+00:00",
+      "quickScoop": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+      "summary": [
+        "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from\u2026",
+        "It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily\u2026",
+        "While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email\u2026"
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    },
+    {
+      "id": "google-s-gemini-ai-code-breach-is-being-investigated-by-the",
+      "headline": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "category": "New Models",
+      "publishedAt": "2026-12-30T14:28:47+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.941966+00:00",
+      "quickScoop": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency\u2026",
+      "summary": [
+        "In the absence of detailed information on what was stolen, speculation has spread on X and\u2026",
+        "Weights, the numerical parameters that determine how AI models achieve their outputs, would..."
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [
+        "parameters"
+      ],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-14",
+          "headline": "Gemini AI is getting a Muse-like agentic makeover",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+        },
+        {
+          "date": "2026-12-09",
+          "headline": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        },
+        {
+          "date": "2026-12-10",
+          "headline": "Google\u2019s new Gemini transcription models are built right into the app",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        }
+      ],
+      "followUpLabel": "Story Update",
+      "threadId": "google-s-new-gemini-transcription-models-are-built-right-int",
+      "simplerExplanation": "Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency\u2026"
+    },
+    {
+      "id": "nvidia-funded-an-explosion-of-ai-companies-now-it-might-leav",
+      "headline": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "category": "New Models",
+      "publishedAt": "2026-12-30T13:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942010+00:00",
+      "quickScoop": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+      "summary": [
+        "The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta\u2026",
+        "These companies buy Nvidia chips, and Nvidia props them up.",
+        "Take CoreWeave, the poster child of the industry: Nvidia, an investor, was also CoreWeave's fourth-biggest customer\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "The industry was built with a great deal of support from Nvidia."
+    }
+  ],
+  "moreStories": [
+    {
+      "id": "the-year-ai-hacked-it-all",
+      "headline": "The year AI hacked it all",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "category": "Safety & Security",
+      "publishedAt": "2026-12-30T12:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942049+00:00",
+      "quickScoop": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+      "summary": [
+        "Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure\u2026",
+        "Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web\u2026",
+        "Immediately after,..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run."
+    },
+    {
+      "id": "meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai",
+      "headline": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "Research",
+      "publishedAt": "2026-12-29T22:44:41+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942140+00:00",
+      "quickScoop": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a\u2026",
+      "summary": [
+        "In a recording obtained by the paper, he said, \"We're such retards.",
+        "Humans are so stupid.",
+        "AI is definitely going to be better at building businesses than humans.\" The quotes have a\u2026",
+        "Recently, Zuckerberg wrote about entrepreneurship, for example, saying in his manifesto that \"everyone will have powerful..."
+      ],
+      "whyItMatters": "Research like this often takes years to reach real products, but it signals where AI is headed.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3
+    },
+    {
+      "id": "a-guide-to-congress-big-plans-for-big-tech",
+      "headline": "A guide to Congress\u2019 big plans for Big Tech",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "category": "Policy & Regulation",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942262+00:00",
+      "quickScoop": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+      "summary": [
+        "The election was dominated by messaging about accountability and affordability, some of which was connected to\u2026",
+        "Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [
+        "ai-regulation"
+      ],
+      "readingTimeMinutes": 2,
+      "simplerExplanation": "Come January 3rd, they'll get a chance to put those plans into action."
+    },
+    {
+      "id": "playstation-has-been-training-ai-on-your-personal-data-for-m",
+      "headline": "PlayStation has been training AI on your personal data for months",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "category": "New Models",
+      "publishedAt": "2026-12-29T13:57:14+00:00",
+      "fetchedAt": "2026-12-31T12:56:20.942181+00:00",
+      "quickScoop": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+      "summary": [
+        "According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December\u2026",
+        "Here's the full notification that was emailed out to PlayStation users: We want to let you\u2026"
+      ],
+      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "termOfTheDayCandidateIds": [
+    "data-center",
+    "parameters",
+    "ai-regulation"
+  ],
+  "dailyChallenge": {
+    "id": "challenge-2026-12-31",
+    "digestDate": "2026-12-31",
+    "question": "Which of these is the best definition of \"Parameters\"?",
+    "choices": [
+      "A training method where human reviewers rate an AI's responses, and the model is adjusted to produce more of the highly-rated answers.",
+      "AI systems designed to take actions and make decisions on their own, with little or no step-by-step human guidance.",
+      "A software program designed to hold a conversation with a person, often using text or voice.",
+      "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns."
+    ],
+    "correctIndex": 3,
+    "explanation": "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns. Parameter count is one rough indicator of a model's scale and potential capability, though not the only one.",
+    "sourceTermId": "parameters"
+  },
+  "dailyActivity": {
+    "id": "write-better-prompts",
+    "title": "Write a prompt that actually gets what you want",
+    "learningObjective": "What makes one prompt work better than another.",
+    "tryThis": "Take a request you'd normally type in one vague sentence, and add: the audience, the format you want, and one example of 'good' output. Compare the two results.",
+    "whyItWorks": "Specifics about audience, format, and examples are usually what separates a mediocre AI answer from a great one.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2026-12-31/0.mp3",
+    "data/audio/2026-12-31/1.mp3",
+    "data/audio/2026-12-31/2.mp3",
+    "data/audio/2026-12-31/3.mp3",
+    "data/audio/2026-12-31/4.mp3",
+    "data/audio/2026-12-31/5.mp3",
+    "data/audio/2026-12-31/6.mp3"
+  ]
+}
