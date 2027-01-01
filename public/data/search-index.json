@@ -2625,5 +2625,45 @@
     "category": "New Models",
     "keyTerms": [],
     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+    "id": "until-breathing-feels-good",
+    "digestDate": "2027-01-01",
+    "headline": "Until breathing feels good",
+    "source": "MIT Technology Review",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+  },
+  {
+    "id": "meet-the-new-tech-laws-of-2027",
+    "digestDate": "2027-01-01",
+    "headline": "Meet the new tech laws of 2027",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+  },
+  {
+    "id": "2026-s-biggest-power-play",
+    "digestDate": "2027-01-01",
+    "headline": "2026\u2019s biggest power play",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [
+      "data-center"
+    ],
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+  },
+  {
+    "id": "google-s-gemini-ai-code-breach-is-being-investigated-by-the",
+    "digestDate": "2027-01-01",
+    "headline": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+    "source": "The Verge",
+    "category": "New Models",
+    "keyTerms": [
+      "parameters"
+    ],
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
   }
 ]
