@@ -1,0 +1,128 @@
+{
+  "digestDate": "2027-01-02",
+  "editorialTimezone": "America/New_York",
+  "generatedAt": "2027-01-02T12:00:20.807347+00:00",
+  "lastSuccessfulUpdate": "2027-01-02T12:00:20.807356+00:00",
+  "status": "partial",
+  "stories": [
+    {
+      "id": "plaud-says-a-hacker-may-have-accessed-your-private-recording",
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "category": "Safety & Security",
+      "publishedAt": "2027-01-01T21:08:31+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.560086+00:00",
+      "quickScoop": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "summary": [
+        "Plaud just announced a data breach, one where a hacker actually accessed the data.",
+        "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one\u2026",
+        "It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI\u2026",
+        "On December 15th, the company says it detected a \"cybersecurity incident..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Has someone ever recorded you with a Plaud AI voice recorder?"
+    },
+    {
+      "id": "until-breathing-feels-good",
+      "headline": "Until breathing feels good",
+      "source": "MIT Technology Review",
+      "originalUrl": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "category": "Tools & Apps",
+      "publishedAt": "2027-01-01T10:00:00+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.846314+00:00",
+      "quickScoop": "\u201cPotential homicide on a farm,\u201d Huxley says from the wallscreen. \u201cThree suspects, all of them still on site. The fresh air will do you good.\u201d He signs it simultaneously, either to butter her up or because he has his daughter\u2026",
+      "summary": [
+        "Cu\u2019s lost track of his schedule, and her own, and a few other things.",
+        "She leans back in the hammock to observe her apartment: rumpled food-delivery bags in all corners\u2026",
+        "She replies with her gnarled feet: I\u2019m not depressed.",
+        "Huxley huffs a laugh, scratching his beard. \u201cNothing keeping you from coming, then.\u201d The red is\u2026",
+        "He\u2019s 43, she recalls\u2014nearly 44."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "\u201cPotential homicide on a farm,\u201d Huxley says from the wallscreen. \u201cThree suspects, all of them still on site."
+    },
+    {
+      "id": "anthropic-says-it-unintentionally-sent-chat-and-location-dat",
+      "headline": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "category": "Tools & Apps",
+      "publishedAt": "2027-01-01T16:56:47+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.560157+00:00",
+      "quickScoop": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't\u2026",
+      "summary": [
+        "Sift's website says it collects information about how users interact with a platform.",
+        "The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop\u2026",
+        "As reported by Axios, Anthropic recently removed a tool called \"Glistening..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-30",
+          "headline": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "followUpLabel": "New Development",
+      "threadId": "anthropic-removes-claude-feature-that-silently-scanned-your",
+      "simplerExplanation": "In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't\u2026"
+    },
+    {
+      "id": "meet-the-new-tech-laws-of-2027",
+      "headline": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "category": "Policy & Regulation",
+      "publishedAt": "2027-01-01T13:00:00+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.560212+00:00",
+      "quickScoop": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+      "summary": [
+        "The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier\u2026",
+        "New York's new social media rules for algorithmic feeds kick in on January 25th, but the\u2026",
+        "The rules change how the internet works in some states - and across the nation, they'll\u2026"
+      ],
+      "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2
+    }
+  ],
+  "moreStories": [],
+  "termOfTheDayCandidateIds": [],
+  "dailyChallenge": {
+    "id": "challenge-2027-01-02",
+    "digestDate": "2027-01-02",
+    "question": "Which of these is the best definition of \"Model Training\"?",
+    "choices": [
+      "The process of an already-trained AI model actually being used to produce an answer, as opposed to the earlier process of training it.",
+      "The process of feeding an AI system large amounts of data so it can learn patterns and improve at a task.",
+      "A set of step-by-step instructions a computer follows to solve a problem or complete a task.",
+      "Laws and government rules that set requirements or limits on how AI systems can be built, sold, or used."
+    ],
+    "correctIndex": 1,
+    "explanation": "The process of feeding an AI system large amounts of data so it can learn patterns and improve at a task. Training determines how capable, accurate, and safe an AI model ultimately is.",
+    "sourceTermId": "model-training"
+  },
+  "dailyActivity": {
+    "id": "practice-a-language",
+    "title": "Practice a conversation in a new language",
+    "learningObjective": "How to get low-pressure speaking/writing practice anytime.",
+    "tryThis": "Let's have a simple conversation in [language] about [everyday topic]. Correct my mistakes gently after each message.",
+    "whyItWorks": "On-demand, judgment-free practice partners are hard to find otherwise, especially for beginners.",
+    "category": "everyday"
+  },
+  "audioBriefingSegments": [
+    "data/audio/2027-01-02/0.mp3",
+    "data/audio/2027-01-02/1.mp3",
+    "data/audio/2027-01-02/2.mp3",
+    "data/audio/2027-01-02/3.mp3",
+    "data/audio/2027-01-02/4.mp3",
+    "data/audio/2027-01-02/5.mp3"
+  ]
+}

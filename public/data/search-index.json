@@ -2665,5 +2665,41 @@
       "parameters"
     ],
     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  {
+    "id": "plaud-says-a-hacker-may-have-accessed-your-private-recording",
+    "digestDate": "2027-01-02",
+    "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "source": "The Verge",
+    "category": "Safety & Security",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+  },
+  {
+    "id": "until-breathing-feels-good",
+    "digestDate": "2027-01-02",
+    "headline": "Until breathing feels good",
+    "source": "MIT Technology Review",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+  },
+  {
+    "id": "anthropic-says-it-unintentionally-sent-chat-and-location-dat",
+    "digestDate": "2027-01-02",
+    "headline": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+    "source": "The Verge",
+    "category": "Tools & Apps",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+  },
+  {
+    "id": "meet-the-new-tech-laws-of-2027",
+    "digestDate": "2027-01-02",
+    "headline": "Meet the new tech laws of 2027",
+    "source": "The Verge",
+    "category": "Policy & Regulation",
+    "keyTerms": [],
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
   }
 ]

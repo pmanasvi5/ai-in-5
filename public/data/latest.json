@@ -1,10 +1,30 @@
 {
-  "digestDate": "2027-01-01",
+  "digestDate": "2027-01-02",
   "editorialTimezone": "America/New_York",
-  "generatedAt": "2027-01-01T13:29:17.566031+00:00",
-  "lastSuccessfulUpdate": "2027-01-01T13:29:17.566040+00:00",
+  "generatedAt": "2027-01-02T12:00:20.807347+00:00",
+  "lastSuccessfulUpdate": "2027-01-02T12:00:20.807356+00:00",
   "status": "partial",
   "stories": [
+    {
+      "id": "plaud-says-a-hacker-may-have-accessed-your-private-recording",
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "category": "Safety & Security",
+      "publishedAt": "2027-01-01T21:08:31+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.560086+00:00",
+      "quickScoop": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "summary": [
+        "Plaud just announced a data breach, one where a hacker actually accessed the data.",
+        "Plaud is one of the most popular brands of standalone AI voice recorders and notetakers, one\u2026",
+        "It sells AI pins and credit-card-shaped recording devices, as well as a new set of AI\u2026",
+        "On December 15th, the company says it detected a \"cybersecurity incident..."
+      ],
+      "whyItMatters": "Safety issues like this affect how much people can trust AI with sensitive tasks and decisions.",
+      "keyTerms": [],
+      "readingTimeMinutes": 3,
+      "simplerExplanation": "Has someone ever recorded you with a Plaud AI voice recorder?"
+    },
     {
       "id": "until-breathing-feels-good",
       "headline": "Until breathing feels good",
@@ -12,7 +32,7 @@
       "originalUrl": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
       "category": "Tools & Apps",
       "publishedAt": "2027-01-01T10:00:00+00:00",
-      "fetchedAt": "2027-01-01T13:29:08.691690+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.846314+00:00",
       "quickScoop": "\u201cPotential homicide on a farm,\u201d Huxley says from the wallscreen. \u201cThree suspects, all of them still on site. The fresh air will do you good.\u201d He signs it simultaneously, either to butter her up or because he has his daughter\u2026",
       "summary": [
         "Cu\u2019s lost track of his schedule, and her own, and a few other things.",
@@ -27,13 +47,41 @@
       "simplerExplanation": "\u201cPotential homicide on a farm,\u201d Huxley says from the wallscreen. \u201cThree suspects, all of them still on site."
     },
     {
+      "id": "anthropic-says-it-unintentionally-sent-chat-and-location-dat",
+      "headline": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+      "source": "The Verge",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "category": "Tools & Apps",
+      "publishedAt": "2027-01-01T16:56:47+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.560157+00:00",
+      "quickScoop": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't\u2026",
+      "summary": [
+        "Sift's website says it collects information about how users interact with a platform.",
+        "The admission comes just days after Anthropic removed a \"Umber Finch\" module from the Claude desktop\u2026",
+        "As reported by Axios, Anthropic recently removed a tool called \"Glistening..."
+      ],
+      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
+      "keyTerms": [],
+      "readingTimeMinutes": 2,
+      "previousMentions": [
+        {
+          "date": "2026-12-30",
+          "headline": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ],
+      "followUpLabel": "New Development",
+      "threadId": "anthropic-removes-claude-feature-that-silently-scanned-your",
+      "simplerExplanation": "In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't\u2026"
+    },
+    {
       "id": "meet-the-new-tech-laws-of-2027",
       "headline": "Meet the new tech laws of 2027",
       "source": "The Verge",
       "originalUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
       "category": "Policy & Regulation",
       "publishedAt": "2027-01-01T13:00:00+00:00",
-      "fetchedAt": "2027-01-01T13:29:08.535806+00:00",
+      "fetchedAt": "2027-01-02T12:00:06.560212+00:00",
       "quickScoop": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
       "summary": [
         "The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier\u2026",
@@ -43,99 +91,38 @@
       "whyItMatters": "Rules like this shape what AI companies can do, and how much protection the public gets.",
       "keyTerms": [],
       "readingTimeMinutes": 2
-    },
-    {
-      "id": "2026-s-biggest-power-play",
-      "headline": "2026\u2019s biggest power play",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "category": "Tools & Apps",
-      "publishedAt": "2026-12-31T12:00:00+00:00",
-      "fetchedAt": "2027-01-01T13:29:08.535865+00:00",
-      "quickScoop": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
-      "summary": [
-        "Local utility Entergy intended to build three new gas plants to meet the energy demands of\u2026",
-        "These plans were more than enough to trigger fears about how additional demand might raise electricity\u2026"
-      ],
-      "whyItMatters": "Tools like this change what ordinary people and workers can do day to day, no technical skill required.",
-      "keyTerms": [
-        "data-center"
-      ],
-      "readingTimeMinutes": 2
-    },
-    {
-      "id": "google-s-gemini-ai-code-breach-is-being-investigated-by-the",
-      "headline": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge",
-      "originalUrl": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "category": "New Models",
-      "publishedAt": "2026-12-30T14:28:47+00:00",
-      "fetchedAt": "2027-01-01T13:29:08.535913+00:00",
-      "quickScoop": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency\u2026",
-      "summary": [
-        "In the absence of detailed information on what was stolen, speculation has spread on X and\u2026",
-        "Weights, the numerical parameters that determine how AI models achieve their outputs, would..."
-      ],
-      "whyItMatters": "New models like this tend to show up inside the everyday apps and tools people already use.",
-      "keyTerms": [
-        "parameters"
-      ],
-      "readingTimeMinutes": 2,
-      "previousMentions": [
-        {
-          "date": "2026-12-14",
-          "headline": "Gemini AI is getting a Muse-like agentic makeover",
-          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
-        },
-        {
-          "date": "2026-12-09",
-          "headline": "Google is rolling out its Gemini AI agent for work",
-          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
-        },
-        {
-          "date": "2026-12-10",
-          "headline": "Google\u2019s new Gemini transcription models are built right into the app",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-        }
-      ],
-      "followUpLabel": "Story Update",
-      "threadId": "google-s-new-gemini-transcription-models-are-built-right-int",
-      "simplerExplanation": "Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency\u2026"
     }
   ],
   "moreStories": [],
-  "termOfTheDayCandidateIds": [
-    "data-center",
-    "parameters"
-  ],
+  "termOfTheDayCandidateIds": [],
   "dailyChallenge": {
-    "id": "challenge-2027-01-01",
-    "digestDate": "2027-01-01",
-    "question": "Which of these is the best definition of \"Parameters\"?",
+    "id": "challenge-2027-01-02",
+    "digestDate": "2027-01-02",
+    "question": "Which of these is the best definition of \"Model Training\"?",
     "choices": [
-      "The branch of AI focused on helping computers understand, interpret, and generate human language.",
-      "A type of AI trained on huge amounts of text so it can understand and generate human-like language.",
-      "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns.",
-      "A set of step-by-step instructions a computer follows to solve a problem or complete a task."
+      "The process of an already-trained AI model actually being used to produce an answer, as opposed to the earlier process of training it.",
+      "The process of feeding an AI system large amounts of data so it can learn patterns and improve at a task.",
+      "A set of step-by-step instructions a computer follows to solve a problem or complete a task.",
+      "Laws and government rules that set requirements or limits on how AI systems can be built, sold, or used."
     ],
-    "correctIndex": 2,
-    "explanation": "The internal numerical settings a neural network adjusts during training; roughly, the \"knowledge dials\" that get tuned as the model learns. Parameter count is one rough indicator of a model's scale and potential capability, though not the only one.",
-    "sourceTermId": "parameters"
+    "correctIndex": 1,
+    "explanation": "The process of feeding an AI system large amounts of data so it can learn patterns and improve at a task. Training determines how capable, accurate, and safe an AI model ultimately is.",
+    "sourceTermId": "model-training"
   },
   "dailyActivity": {
-    "id": "write-better-prompts",
-    "title": "Write a prompt that actually gets what you want",
-    "learningObjective": "What makes one prompt work better than another.",
-    "tryThis": "Take a request you'd normally type in one vague sentence, and add: the audience, the format you want, and one example of 'good' output. Compare the two results.",
-    "whyItWorks": "Specifics about audience, format, and examples are usually what separates a mediocre AI answer from a great one.",
+    "id": "practice-a-language",
+    "title": "Practice a conversation in a new language",
+    "learningObjective": "How to get low-pressure speaking/writing practice anytime.",
+    "tryThis": "Let's have a simple conversation in [language] about [everyday topic]. Correct my mistakes gently after each message.",
+    "whyItWorks": "On-demand, judgment-free practice partners are hard to find otherwise, especially for beginners.",
     "category": "everyday"
   },
   "audioBriefingSegments": [
-    "data/audio/2027-01-01/0.mp3",
-    "data/audio/2027-01-01/1.mp3",
-    "data/audio/2027-01-01/2.mp3",
-    "data/audio/2027-01-01/3.mp3",
-    "data/audio/2027-01-01/4.mp3",
-    "data/audio/2027-01-01/5.mp3"
+    "data/audio/2027-01-02/0.mp3",
+    "data/audio/2027-01-02/1.mp3",
+    "data/audio/2027-01-02/2.mp3",
+    "data/audio/2027-01-02/3.mp3",
+    "data/audio/2027-01-02/4.mp3",
+    "data/audio/2027-01-02/5.mp3"
   ]
 }
